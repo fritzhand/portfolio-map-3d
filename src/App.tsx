@@ -6,12 +6,14 @@ import Panels from "./components/Panels";
 import TopBar from "./components/TopBar";
 import { DEBUG } from "./debug/registry";
 import { SITE, L } from "./site";
+import { useDemo } from "./demo/state";
 import { useStore } from "./state/store";
 
 const MindMapView = lazy(() => import("./views/mindmap/MindMapView"));
 const WalkView = lazy(() => import("./views/walk/WalkView"));
 const DiagView = lazy(() => import("./views/diag/DiagView"));
 const KitView = lazy(() => import("./views/kit/KitView"));
+const DemoTour = lazy(() => import("./demo/DemoTour"));
 /** ?debug adds a probe panel that measures the live 3D scene (why logos are or aren't showing). */
 const DebugProbe = DEBUG ? lazy(() => import("./debug/DebugProbe")) : null;
 const query = new URLSearchParams(window.location.search);
@@ -40,6 +42,7 @@ function MapApp() {
   const view = useStore((s) => s.view);
   const roster = useStore((s) => s.roster);
   const panel = useStore((s) => s.panel);
+  const demoOpen = useDemo((s) => s.stage !== "closed");
 
   useEffect(() => {
     const people = roster === "people";
@@ -69,6 +72,11 @@ function MapApp() {
         <NexusArrival />
       </main>
       <DetailSheet />
+      {demoOpen && (
+        <Suspense fallback={null}>
+          <DemoTour />
+        </Suspense>
+      )}
       {DebugProbe && (
         <Suspense fallback={null}>
           <DebugProbe />

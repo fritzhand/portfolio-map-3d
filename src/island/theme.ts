@@ -15,8 +15,10 @@ const SEA = {
   night: { color: '#0d1b31', foam: '#2c4a69' },
 };
 
+import { currentTheme } from '../state/theme';
+
 export function isNight(): boolean {
-  return typeof document !== 'undefined' && document.documentElement.dataset.theme === 'dark';
+  return currentTheme() === 'dark';
 }
 
 /** Put the island in the site's current theme. */
@@ -39,10 +41,16 @@ export function applyTheme(scene: any, night = isNight()): void {
   }
 }
 
-/** Follow the site's theme toggle (the data-theme attribute on <html>). */
+/** Follow the site's active theme (toggle, ?theme= link, or OS preference). */
 export function watchTheme(scene: any): () => void {
-  applyTheme(scene);
-  const obs = new MutationObserver(() => applyTheme(scene));
+  const sync = () => applyTheme(scene);
+  sync();
+  const obs = new MutationObserver(sync);
   obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-  return () => obs.disconnect();
+  const mq = typeof window !== 'undefined' ? window.matchMedia?.('(prefers-color-scheme: dark)') : null;
+  mq?.addEventListener?.('change', sync);
+  return () => {
+    obs.disconnect();
+    mq?.removeEventListener?.('change', sync);
+  };
 }

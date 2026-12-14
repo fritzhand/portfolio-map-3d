@@ -934,7 +934,7 @@ export class GlobeController<N extends GlobeNodeBase = GlobeNode> {
       // Fade toward the rim, where badges crowd in perspective; far-side badges stay hidden.
       // Dimmed (de-emphasized) badges fade toward paper but stay mostly solid, and every logo stays
       // recognizable: a selection or search steps the others back, it never blanks them (dimming.ts).
-      const dim = badgeDim(this.emphCur[i]);
+      const dim = badgeDim(this.emphCur[i], this.palette.fadeMax);
       const front = rimOp + (1 - rimOp) * smoothstep(0.08, 0.3, facing);
       const op = (vis * front + (1 - vis) * backOp) * dim.opacity;
       s.material.opacity = op;

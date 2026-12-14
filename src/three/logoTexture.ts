@@ -34,6 +34,14 @@ import { SITE } from "../site";
 import { cpuContext } from "./cpuCanvas";
 import { companyLogo, loadImage } from "./logoInfo";
 
+export type LogoTheme = "light" | "dark";
+
+/** Plate and name-label colors per theme (tokens.css --logo-plate-dark matches dark.plate). */
+export const BADGE_SKIN = {
+  light: { plate: "#ffffff", labelBg: "rgba(255,255,255,0.96)", text: "#1d1f24" },
+  dark: { plate: "#1b222b", labelBg: "rgba(21,26,33,0.94)", text: "#eef2f5" },
+} as const;
+
 /** Logical badge size; drawing happens in these units. */
 export const BADGE_W = 512;
 export const BADGE_H = 256;
@@ -128,11 +136,16 @@ function roundRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: numbe
 
 type Logo = { img: HTMLImageElement; info: LogoInfo } | null;
 
-function plateColor(logo: Logo): string {
-  if (!logo) return "#ffffff";
+function plateColor(logo: Logo, theme: LogoTheme, hasDarkCut: boolean): string {
+  if (!logo) return BADGE_SKIN[theme].plate;
+  if (theme === "dark") {
+    if (hasDarkCut || logo.info.plate === "dark") return BADGE_SKIN.dark.plate;
+    if (logo.info.plate === "self") return logo.info.bg ?? BADGE_SKIN.dark.plate;
+    return "#eef2f5";
+  }
   if (logo.info.plate === "dark") return ink();
   if (logo.info.plate === "self") return logo.info.bg ?? "#ffffff";
-  return "#ffffff";
+  return BADGE_SKIN.light.plate;
 }
 
 function fitText(ctx: CanvasRenderingContext2D, text: string, maxW: number, size: number, weight = 600): number {
@@ -145,7 +158,7 @@ function fitText(ctx: CanvasRenderingContext2D, text: string, maxW: number, size
   return s;
 }
 
-function draw(ctx: CanvasRenderingContext2D, m: Company, withLabel: boolean, logo: Logo) {
+function draw(ctx: CanvasRenderingContext2D, m: Company, withLabel: boolean, logo: Logo, theme: LogoTheme = "light") {
   const res = withLabel ? LABEL_RES : RES;
   ctx.setTransform(res, 0, 0, res, 0, 0);
   ctx.imageSmoothingQuality = "high";
@@ -160,7 +173,7 @@ function draw(ctx: CanvasRenderingContext2D, m: Company, withLabel: boolean, log
   ctx.fill();
   // plate
   roundRect(ctx, rim, rim, W - rim * 2, plateH - rim * 2, 36);
-  ctx.fillStyle = plateColor(logo);
+  ctx.fillStyle = plateColor(logo, theme, !!m.logoDark);
   ctx.fill();
 
   const pad = 34;
@@ -193,9 +206,9 @@ function draw(ctx: CanvasRenderingContext2D, m: Company, withLabel: boolean, log
   if (withLabel) {
     const y = plateH + 10;
     roundRect(ctx, 24, y, W - 48, LABEL_H - 16, 26);
-    ctx.fillStyle = "rgba(255,255,255,0.96)";
+    ctx.fillStyle = BADGE_SKIN[theme].labelBg;
     ctx.fill();
-    ctx.fillStyle = ink();
+    ctx.fillStyle = theme === "dark" ? BADGE_SKIN.dark.text : ink();
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     fitText(ctx, m.name, W - 96, 46);
@@ -208,33 +221,35 @@ function badgeSize(withLabel: boolean): [number, number] {
   return [Math.round(BADGE_W * res), Math.round((BADGE_H + (withLabel ? LABEL_H : 0)) * res)];
 }
 
-function logoReady(m: Company): Promise<Logo> {
+function logoReady(m: Company, theme: LogoTheme = "light"): Promise<Logo> {
   const fontReady = document.fonts?.ready ?? Promise.resolve();
-  return Promise.all([companyLogo(m), fontReady]).then(([logo]) => logo);
+  return Promise.all([companyLogo(m, theme), fontReady]).then(([logo]) => logo);
 }
 
 /** A cached badge texture for a company. `withLabel` adds the company name under the plate. */
-export function companyBadge(m: Company, withLabel = false): Badge {
-  const key = `${m.slug}|${withLabel ? 1 : 0}`;
+export function companyBadge(m: Company, withLabel = false, theme: LogoTheme = "light"): Badge {
+  const key = `${m.slug}|${withLabel ? 1 : 0}|${theme}`;
   const hit = cache.get(key);
   if (hit) return hit;
+  // Only the globe draws labels, in one theme at a time: release the other theme's bytes.
+  if (withLabel) cache.delete(`${m.slug}|1|${theme === "dark" ? "light" : "dark"}`);
   const [w, h] = badgeSize(withLabel);
   const texture = byteTexture(w, h);
-  bake(texture, (ctx) => draw(ctx, m, withLabel, null));
+  bake(texture, (ctx) => draw(ctx, m, withLabel, null, theme));
   const badge: Badge = { texture, aspect: w / h };
   cache.set(key, badge);
-  logoReady(m).then((logo) => bake(texture, (ctx) => draw(ctx, m, withLabel, logo)));
+  logoReady(m, theme).then((logo) => bake(texture, (ctx) => draw(ctx, m, withLabel, logo, theme)));
   return badge;
 }
 
 /** A company's finished badge on a canvas of its own (diagnostics compare upload paths with it). */
-export async function badgeCanvas(m: Company, withLabel = false): Promise<HTMLCanvasElement> {
-  const logo = await logoReady(m);
+export async function badgeCanvas(m: Company, withLabel = false, theme: LogoTheme = "light"): Promise<HTMLCanvasElement> {
+  const logo = await logoReady(m, theme);
   const [w, h] = badgeSize(withLabel);
   const canvas = document.createElement("canvas");
   canvas.width = w;
   canvas.height = h;
-  draw(canvas.getContext("2d")!, m, withLabel, logo);
+  draw(canvas.getContext("2d")!, m, withLabel, logo, theme);
   return canvas;
 }
 

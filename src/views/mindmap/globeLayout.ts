@@ -82,7 +82,7 @@ export interface GlobeLayoutOf<N extends GlobeNodeBase> {
 export type GlobeLayout = GlobeLayoutOf<GlobeNode>;
 
 export const DEFAULT_SPACING = 0.18;
-export const DEFAULT_MAX_COVERAGE = 0.72;
+export const DEFAULT_MAX_COVERAGE = 0.78;
 
 /* ---------- small vector helpers (plain tuples, no three.js) ---------- */
 
@@ -227,6 +227,57 @@ function relaxCenters(radii: number[], gap: number): Vec3[] | null {
   return null;
 }
 
+function sub(a: Vec3, b: Vec3): Vec3 {
+  return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+}
+
+/**
+ * Share the free sphere out evenly after relaxCenters separates overlapping caps, so districts
+ * distribute across the whole sphere rather than bunching on one side. Deterministic.
+ */
+function spreadCenters(start: Vec3[], radii: number[], gap: number): Vec3[] {
+  const n = start.length;
+  if (n < 3) return start;
+  const c = start.map((v) => [...v] as Vec3);
+  const sigma = 0.12;
+  for (let iter = 0; iter < 900; iter++) {
+    const rate = 0.02 * (1 - iter / 900) + 0.002;
+    const push: Vec3[] = c.map(() => [0, 0, 0]);
+    for (let i = 0; i < n; i++)
+      for (let j = i + 1; j < n; j++) {
+        const d = angleBetween(c[i], c[j]);
+        const clearance = d - radii[i] - radii[j] - gap;
+        const f = rate * Math.exp(-Math.max(0, clearance) / sigma);
+        const awayI = normalize(sub(scale(c[i], dot(c[i], c[j])), c[j]));
+        const awayJ = normalize(sub(scale(c[j], dot(c[i], c[j])), c[i]));
+        for (let k = 0; k < 3; k++) {
+          push[i][k] += awayI[k] * f;
+          push[j][k] += awayJ[k] * f;
+        }
+      }
+    for (let i = 0; i < n; i++) c[i] = normalize([c[i][0] + push[i][0], c[i][1] + push[i][1], c[i][2] + push[i][2]]);
+    for (let pass = 0; pass < 50; pass++) {
+      let worst = 0;
+      for (let i = 0; i < n; i++)
+        for (let j = i + 1; j < n; j++) {
+          const need = radii[i] + radii[j] + gap;
+          const d = angleBetween(c[i], c[j]);
+          if (d >= need) continue;
+          worst = Math.max(worst, need - d);
+          let axis = cross(c[i], c[j]);
+          if (length(axis) < 1e-9) axis = perpendicular(c[i]);
+          axis = normalize(axis);
+          const step = (need - d) / 2 + 1e-6;
+          c[i] = rotatePerp(c[i], axis, -step);
+          c[j] = rotatePerp(c[j], axis, step);
+        }
+      if (worst < 1e-9) break;
+    }
+  }
+  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) if (angleBetween(c[i], c[j]) < radii[i] + radii[j] + gap - 1e-9) return start;
+  return c;
+}
+
 /** Deterministic phase per region so neighboring sunflowers don't look identical. */
 function phaseFor(index: number): number {
   return (index * 2.399963 + 0.7) % (2 * Math.PI);
@@ -249,11 +300,16 @@ export function computeGlobeLayout(districts: District[], companies: Company[], 
     const plans = groups.map((g, i) => planCap(g.length, spacing, clearK, phaseFor(i)));
     const coverage = plans.reduce((a, p) => a + capArea(p.radius + gap / 2), 0) / (4 * Math.PI);
     if (districts.length > 1 && coverage > maxCoverage) continue;
-    const centers = relaxCenters(
+    const relaxed = relaxCenters(
       plans.map((p) => p.radius),
       gap,
     );
-    if (!centers) continue;
+    if (!relaxed) continue;
+    const centers = spreadCenters(
+      relaxed,
+      plans.map((p) => p.radius),
+      gap,
+    );
 
     const regions: GlobeRegion[] = districts.map((district, i) => ({
       district,

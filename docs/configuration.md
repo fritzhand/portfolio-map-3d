@@ -141,3 +141,52 @@ sound can each be switched off in `site.json`:
 your own pieces; `/?kit` shows every model the classic world is made of. All of it is decoration: no
 data reads it and nothing in it points at a company.
 
+
+
+## Dark mode and dark-mode logos
+
+Every map supports light and dark themes (following the visitor's OS preference by default,
+overridable from the top bar or Menu, or visit-scoped with `?theme=dark` or `?theme=light`).
+
+Logos with dark ink can disappear on dark surfaces. Generate dark-mode logo cuts automatically:
+
+```bash
+npm run logos:dark
+```
+
+`scripts/dark-logos.py` converts every logo in `site/logos/` into a dark-theme version in
+`site/logos-dark/` (lifting dark SVG strokes/fills and preparing raster marks for dark plates).
+The 3D globe badges and list cards pick up `site/logos-dark/<slug>.*` automatically when dark
+mode is active.
+
+## Guided tour and narration (opt-in)
+
+To add a narrated, interactive guided tour (accessible from the **Tour** button in the Menu,
+`?demo=1`, or `/tour`), create `site/tour.json` with chapters and steps (targeting views,
+companies, districts, panels, or UI controls via `spot`).
+
+To synthesize local, Apache-2.0 voiceover tracks using Kokoro-82M and FFmpeg:
+
+```bash
+npm run tour:voice
+```
+
+This renders normalized `-16 LUFS` MP3 files into `public/tour/voice/` and records track
+durations and content hashes in `site/tour-manifest.json`. If `site/tour.json` is omitted,
+the tour UI is not shown and adds zero runtime overhead.
+
+## Optional background music
+
+Add a `"music"` block to `site/site.json` to offer an optional ambient music toggle in the
+top bar and Menu (it stays muted until the visitor turns it on, and automatically ducks under
+guided tour narration):
+
+```json
+"music": {
+  "src": "audio/ambient.mp3",
+  "title": "Track title",
+  "artist": "Composer",
+  "license": "CC BY 4.0",
+  "url": "https://example.org/track"
+}
+```

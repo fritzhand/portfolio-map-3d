@@ -63,6 +63,8 @@ export interface Company {
   website: string | null;
   /** The logo's URL (from site/logos/<slug>.<svg|png|webp|jpg>), filled in by the catalog; null when there is none. */
   logo: string | null;
+  /** Optional dark-theme logo URL (from site/logos-dark/<slug>.<svg|png|webp|jpg>); null falls back to `logo`. */
+  logoDark?: string | null;
   /** Overrides the measured plate when the measurement picks the wrong one; usually absent. */
   logoPlate?: LogoInfo["plate"] | null;
   /** One verbatim description; null when no source gives one. Never written by the map's editors. */

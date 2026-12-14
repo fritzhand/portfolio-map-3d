@@ -12,12 +12,13 @@ import type { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 import { registerScene } from "../../debug/registry";
 import { AdaptiveDpr, budgetDpr } from "../../three/adaptiveDpr";
 import { watchContext } from "../../three/contextWatch";
+import { useThemeInEffect, type Theme } from "../../state/theme";
 import { onBadgeBaked } from "../../three/logoTexture";
 import { cloudShadowTexture } from "../../three/toon";
 import type { BadgeSprite, GlobeController } from "./controller";
 import type { GlobeNodeBase } from "./globeLayout";
 import { FatLines, SurfaceDots, applyGlassPalette, createGlassMaterial } from "./materials";
-import { watchGlobePalette } from "./palette";
+import { globePalette, watchGlobePalette } from "./palette";
 import { atmosphereTexture, coreTexture, glowTexture } from "./sceneTextures";
 
 /** The pixel ratio's ceiling and the drawing buffer's pixel budget: retina detail, bounded cost. */
@@ -61,7 +62,7 @@ function badgeMaterial(map: THREE.Texture, fadeColor: { value: THREE.Color }): T
   return m;
 }
 
-function buildObjects<N extends GlobeNodeBase>(ctl: GlobeController<N>, reduced: boolean): SceneObjects {
+function buildObjects<N extends GlobeNodeBase>(ctl: GlobeController<N>, reduced: boolean, theme: Theme): SceneObjects {
   const R = ctl.R;
   const P = ctl.palette;
 
@@ -75,7 +76,7 @@ function buildObjects<N extends GlobeNodeBase>(ctl: GlobeController<N>, reduced:
   atmosphere.renderOrder = -1;
   atmosphere.raycast = () => {};
 
-  const coreTex = coreTexture({ ink: P.ink, teal: P.teal, paper: P.paper });
+  const coreTex = coreTexture({ ink: P.ink, teal: P.teal, disc: P.disc, dark: P.dark });
   // The publisher remains a camera-facing hub stamp over the solid planet.
   const core = new THREE.Sprite(new THREE.SpriteMaterial({ map: coreTex, transparent: true, depthWrite: false, depthTest: false, opacity: 0.94 }));
   core.scale.setScalar(R * 0.62);
@@ -90,7 +91,7 @@ function buildObjects<N extends GlobeNodeBase>(ctl: GlobeController<N>, reduced:
 
   const fadeColor = { value: new THREE.Color(P.paper) };
   const sprites = ctl.layout.nodes.map((nd, i) => {
-    const badge = ctl.content.badge(nd);
+    const badge = ctl.content.badge(nd, theme);
     const s = new THREE.Sprite(badgeMaterial(badge.texture, fadeColor)) as BadgeSprite;
     s.position.copy(ctl.nodeLocal[i]).multiplyScalar(ctl.badgeR);
     s.scale.set(ctl.badgeW, ctl.badgeH, 1);
@@ -156,8 +157,12 @@ export default function GlobeScene<N extends GlobeNodeBase>({
   const invalidate = useThree((s) => s.invalidate);
   const globeRef = useRef<THREE.Group>(null);
   const controlsRef = useRef<OrbitControlsImpl>(null);
-  // Built once per controller. `reduced` only sets the initial flow speed; frame() also stops time under reduced motion.
-  const o = useMemo(() => buildObjects(ctl, reduced), [ctl]);
+  const theme = useThemeInEffect();
+  // Rebuilt when the controller or theme changes (keeps rotation, camera and selection in ctl).
+  const o = useMemo(() => {
+    Object.assign(ctl.palette, globePalette());
+    return buildObjects(ctl, reduced, theme);
+  }, [ctl, theme]);
 
   useLayoutEffect(() => {
     ctl.globe = globeRef.current;
@@ -186,7 +191,7 @@ export default function GlobeScene<N extends GlobeNodeBase>({
   useEffect(() => () => disposeObjects(o), [o]);
 
   useEffect(() => watchGlobePalette((palette) => {
-    const repaintCore = palette.ink !== ctl.palette.ink || palette.teal !== ctl.palette.teal || palette.paper !== ctl.palette.paper;
+    const repaintCore = palette.ink !== ctl.palette.ink || palette.teal !== ctl.palette.teal || palette.disc !== ctl.palette.disc || palette.dark !== ctl.palette.dark;
     Object.assign(ctl.palette, palette);
     applyGlassPalette(o.glass.material, palette);
     if (ctl.content.roster === "people") o.glass.material.uniforms.uColor.value[0].set(palette.personGlass);
@@ -194,7 +199,7 @@ export default function GlobeScene<N extends GlobeNodeBase>({
     o.atmosphere.material.opacity = atmosphereOpacity(palette.dark);
     if (repaintCore) {
       const previous = o.core.material.map;
-      const texture = coreTexture({ ink: palette.ink, teal: palette.teal, paper: palette.paper });
+      const texture = coreTexture({ ink: palette.ink, teal: palette.teal, disc: palette.disc, dark: palette.dark });
       o.core.material.map = texture;
       o.textures[1] = texture;
       previous?.dispose();

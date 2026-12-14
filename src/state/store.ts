@@ -23,6 +23,7 @@ import { isNarrow } from "../components/viewport";
 
 export type View = "mindmap" | "walk" | "list";
 export type Panel = "finder" | "districts" | "help" | null;
+export type MenuState = "visitor" | "tour" | null;
 /** Which roster the globe and the list show: the companies, or the organization's people (site.json labels.people). */
 export type Roster = "companies" | "people";
 
@@ -54,6 +55,7 @@ interface State {
   focusDistrict: DistrictSlug | null;
   query: string;
   panel: Panel;
+  menu: MenuState;
   finder: FinderState;
   fly: FlyRequest | null;
   stash: Stash;
@@ -71,6 +73,7 @@ interface State {
   focusOn: (d: DistrictSlug | null, opts?: { fly?: boolean }) => void;
   setQuery: (q: string) => void;
   openPanel: (p: Panel) => void;
+  setMenu: (m: MenuState) => void;
   setFinder: (f: Partial<FinderState>) => void;
   flyHome: () => void;
   setInputLocked: (v: boolean) => void;
@@ -164,6 +167,7 @@ export const useStore = create<State>((set, get) => ({
   focusDistrict: null,
   query: "",
   panel: null,
+  menu: null,
   finder: { service: null, industry: null, text: "" },
   fly: null,
   stash: EMPTY_STASH,
@@ -252,6 +256,7 @@ export const useStore = create<State>((set, get) => ({
   },
   setFinder: (f) => set({ finder: { ...get().finder, ...f } }),
   flyHome: () => set({ fly: { kind: "home", nonce: next() }, focusDistrict: null }),
+  setMenu: (menu) => set({ menu }),
   setInputLocked: (inputLocked) => set({ inputLocked }),
 }));
 

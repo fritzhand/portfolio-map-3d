@@ -9,6 +9,7 @@ import { L, article, count } from "../site";
 import { finderActive, useFinderResults, useStore, type FinderState } from "../state/store";
 import { DistrictIcon, LogoThumb } from "./bits";
 import { useTheme } from "./TopBar";
+import { TOUR } from "../demo/targets";
 import { isNarrow } from "./viewport";
 
 export default function Panels() {
@@ -49,6 +50,7 @@ export default function Panels() {
     <aside
       ref={ref}
       className={`panel panel-${panel}`}
+      data-tour={TOUR.panel}
       aria-labelledby="panel-title"
       onFocusCapture={() => useStore.getState().setInputLocked(true)}
       onBlurCapture={() => useStore.getState().setInputLocked(false)}

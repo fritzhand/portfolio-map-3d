@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, CircleHelp, Footprints, LayoutGrid, Moon, Network, Orbit, Search, Shapes, Sun, Waypoints, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, CircleHelp, CirclePlay, Footprints, LayoutGrid, Moon, Music, Network, Orbit, Search, Shapes, Sun, Waypoints, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { COMPANIES, HAS_FINDER, HAS_PEOPLE, PEOPLE, SITE, districtBySlug, siteFile } from "../data/catalog";
 import { LABELS } from "../data/labels";
@@ -7,7 +7,11 @@ import type { Company, Person } from "../data/types";
 import { NETWORK_NAME, NEXUS_HREF } from "../network";
 import { L } from "../site";
 import { useStore, type Roster, type View } from "../state/store";
+import { HAS_TOUR, useDemo } from "../demo/state";
+import { TOUR } from "../demo/targets";
+import { HAS_MUSIC, useMusic } from "../music";
 import { PersonThumb, LogoThumb } from "./bits";
+import SiteMenu from "./SiteMenu";
 
 const VIEWS: { id: View; label: string; Icon: typeof Network }[] = [
   { id: "mindmap", label: "Globe", Icon: Network },
@@ -26,6 +30,12 @@ export function useTheme(): [string, () => void] {
     } catch {
       /* storage blocked: the toggle still works for this visit */
     }
+    // Clear a one-visit ?theme= link parameter once the visitor toggles explicitly.
+    const url = new URL(window.location.href);
+    if (url.searchParams.has("theme")) {
+      url.searchParams.delete("theme");
+      window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+    }
     setTheme(next);
   };
   return [theme, toggle];
@@ -36,15 +46,25 @@ export default function TopBar() {
   const setView = useStore((s) => s.setView);
   const panel = useStore((s) => s.panel);
   const openPanel = useStore((s) => s.openPanel);
+  const musicOn = useMusic((s) => s.on);
+  const toggleMusic = useMusic((s) => s.toggle);
   const [theme, toggleTheme] = useTheme();
 
   return (
     <header className="topbar">
       <Brand />
 
-      <nav className="view-switch" aria-label="View">
+      <nav className="view-switch bar-wide" aria-label="View" data-tour={TOUR.views}>
         {VIEWS.map(({ id, label, Icon }) => (
-          <button key={id} type="button" className="view-switch-btn" aria-pressed={view === id} onClick={() => setView(id)} title={label}>
+          <button
+            key={id}
+            type="button"
+            className="view-switch-btn"
+            aria-pressed={view === id}
+            data-tour={id === "walk" ? TOUR.viewWalk : id === "list" ? TOUR.viewList : undefined}
+            onClick={() => setView(id)}
+            title={label}
+          >
             <Icon size={16} aria-hidden="true" />
             <span className="view-switch-label">{label}</span>
           </button>
@@ -54,27 +74,88 @@ export default function TopBar() {
       <div className="topbar-actions">
         <SearchBox />
         {HAS_FINDER && (
-          <button type="button" className="btn btn-cta" aria-label="Find a provider" aria-pressed={panel === "finder"} onClick={() => openPanel(panel === "finder" ? null : "finder")}>
+          <button
+            type="button"
+            className="btn btn-cta bar-wide"
+            data-tour={TOUR.finder}
+            aria-label="Find a provider"
+            aria-pressed={panel === "finder"}
+            onClick={() => openPanel(panel === "finder" ? null : "finder")}
+          >
             <Waypoints size={16} aria-hidden="true" />
             <span className="hide-sm">Find a provider</span>
           </button>
         )}
-        <button type="button" className="btn btn-quiet btn-icon-sm" aria-pressed={panel === "districts"} onClick={() => openPanel(panel === "districts" ? null : "districts")} aria-label={L.Districts} title={L.Districts}>
+        <button
+          type="button"
+          className="btn btn-quiet btn-icon-sm bar-wide bar-districts"
+          data-tour={TOUR.districts}
+          aria-pressed={panel === "districts"}
+          onClick={() => openPanel(panel === "districts" ? null : "districts")}
+          aria-label={L.Districts}
+          title={L.Districts}
+        >
           <Shapes size={16} aria-hidden="true" className="only-xs" />
           <span className="hide-xs">{L.Districts}</span>
         </button>
+        {HAS_TOUR && (
+          <button
+            type="button"
+            className="icon-btn bar-wide"
+            data-tour={TOUR.demo}
+            onClick={() => useDemo.getState().launch()}
+            aria-label="Take a guided tour"
+            title="Guided tour"
+          >
+            <CirclePlay size={18} aria-hidden="true" />
+          </button>
+        )}
+        {HAS_MUSIC && (
+          <button
+            type="button"
+            className="icon-btn bar-wide"
+            data-tour={TOUR.music}
+            aria-pressed={musicOn}
+            onClick={toggleMusic}
+            aria-label={musicOn ? "Pause background music" : "Play background music"}
+            title="Background music"
+          >
+            <Music size={18} aria-hidden="true" />
+          </button>
+        )}
         {/* The network's one requirement: every map links to the Nexus (src/network.ts). */}
-        <a className="icon-btn nexus-link" href={NEXUS_HREF} title={`The Nexus: every map in the ${NETWORK_NAME}`} aria-label={`Open the Nexus, the shared world of every map in the ${NETWORK_NAME}`}>
+        <a
+          className="icon-btn nexus-link bar-wide"
+          data-tour={TOUR.nexus}
+          href={NEXUS_HREF}
+          title={`The Nexus: every map in the ${NETWORK_NAME}`}
+          aria-label={`Open the Nexus, the shared world of every map in the ${NETWORK_NAME}`}
+        >
           <Orbit size={18} aria-hidden="true" />
           <span className="nexus-link-label">Nexus</span>
         </a>
-        {/* On the narrowest screens the theme toggle moves into the About panel, so the Nexus link keeps its place. */}
-        <button type="button" className="icon-btn theme-toggle" onClick={toggleTheme} aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"} title="Theme">
+        <button
+          type="button"
+          className="icon-btn theme-toggle bar-wide"
+          data-tour={TOUR.theme}
+          onClick={toggleTheme}
+          aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+          title="Theme"
+        >
           {theme === "dark" ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
         </button>
-        <button type="button" className="icon-btn" aria-pressed={panel === "help"} onClick={() => openPanel(panel === "help" ? null : "help")} aria-label="About this map" title="About this map">
+        <button
+          type="button"
+          className="icon-btn bar-wide"
+          data-tour={TOUR.about}
+          aria-pressed={panel === "help"}
+          onClick={() => openPanel(panel === "help" ? null : "help")}
+          aria-label="About this map"
+          title="About this map"
+        >
           <CircleHelp size={18} aria-hidden="true" />
         </button>
+        <SiteMenu theme={theme} toggleTheme={toggleTheme} />
       </div>
     </header>
   );
@@ -199,6 +280,7 @@ function SearchBox() {
   return (
     <div
       className={`search ${expanded ? "search-expanded" : ""}`}
+      data-tour={TOUR.search}
       ref={wrapRef}
       onBlur={(e) => {
         if (!pressing.current && !wrapRef.current?.contains(e.relatedTarget as Node | null)) collapse();

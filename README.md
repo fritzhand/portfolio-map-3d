@@ -72,7 +72,9 @@ the one the site chose.
 | Also | A shuttle on the ring street, a marina you can walk out on, a wind turbine and an observatory | Five keepsakes to find, a car to summon, synthesized sound, explorers with hats and gear |
 | Live explorers | Not yet | Yes ([Supabase Realtime](./docs/live-explorers.md)) |
 | Switch parts off | No | The village, the set pieces (all, none or a list), the keepsakes, the wildlife and the sound ([walk-world.md](./docs/walk-world.md)) |
-| To restyle it | Edit the Blender scripts and rebuild the models (`npm run art`, Blender 5). The richer look; it takes more time, and more tokens if an AI assistant does it | Edit the TypeScript. Fewer steps and fewer tokens for an AI assistant |
+| To restyle it | Edit the Blender scripts and rebuild the models (`npm run logos:dark    # generate dark-mode logo cuts in site/logos-dark/
+npm run tour:voice    # synthesize Kokoro-82M guided tour narration (requires kokoro + ffmpeg)
+npm run art`, Blender 5). The richer look; it takes more time, and more tokens if an AI assistant does it | Edit the TypeScript. Fewer steps and fewer tokens for an AI assistant |
 
 [docs/configuration.md](./docs/configuration.md#the-walk-world) has the details of each.
 
