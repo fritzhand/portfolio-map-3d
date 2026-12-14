@@ -57,7 +57,7 @@ export const AUDIENCES: Audience[] = [
     id: "events",
     name: "Conferences and summits",
     summary: "The event's floor plan as a walkable world, with a booth for each exhibitor, sponsor and vendor.",
-    examples: [],
+    examples: ["emerge-americas-2027"],
     service: "event-world",
   },
 ];

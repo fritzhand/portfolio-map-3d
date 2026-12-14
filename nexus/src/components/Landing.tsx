@@ -1,7 +1,7 @@
 /* The landing page: the framework, and the network it joins. Its hero is the live Nexus,
    drifting behind the headline; everything below is short, factual and in the third person. */
 import { useEffect, useRef, type RefObject } from "react";
-import { Briefcase, Building, CalendarDays, ChevronDown, FileSpreadsheet, Minus, Plus, Rocket, RotateCcw, type LucideIcon } from "lucide-react";
+import { Briefcase, Building, CalendarDays, ChevronDown, FileSpreadsheet, Footprints, Globe2, ListTree, Minus, Play, Plus, Rocket, RotateCcw, type LucideIcon } from "lucide-react";
 import { FRAMEWORK_REPO } from "../../../federation/protocol.ts";
 import { AUDIENCES, HERO_WORDS, PROMO_VIDEO, WHITE_GLOVE, intakeHref, isPublicGitHubForm } from "../config.ts";
 import { formatDate, plural } from "../lib/copy.ts";
@@ -33,6 +33,7 @@ const JOINING = `${FRAMEWORK_REPO}/blob/main/docs/network.md#joining`;
 const MCP_GUIDE = `${FRAMEWORK_REPO}/blob/main/docs/mcp.md`;
 /** How the builder imports companies from another app (import_companies, import_from_app). */
 const FROM_APP_GUIDE = `${MCP_GUIDE}#from-another-app-a-crm-a-database-a-spreadsheet`;
+const CUSTOM_BUILDINGS_GUIDE = `${FRAMEWORK_REPO}/blob/main/docs/custom-buildings.md`;
 const TERMS = `${FRAMEWORK_REPO}/blob/main/NETWORK.md`;
 
 /** Each audience's icon, by its id in AUDIENCES; an audience without one shows none. */
@@ -117,6 +118,9 @@ export function Landing({ route, net, engine, gl, onEnter, pickRef }: Props) {
           </a>
           <nav className="site-nav" aria-label="Sections">
             {route.sample ? <span className="sample-badge">Sample data</span> : null}
+            <a className="nav-link nav-optional" href="#example">
+              Example
+            </a>
             <a className="nav-link nav-optional" href="#network">
               Network
             </a>
@@ -156,8 +160,8 @@ export function Landing({ route, net, engine, gl, onEnter, pickRef }: Props) {
                 <button type="button" className="btn btn-orb btn-large" onClick={() => onEnter()}>
                   Browse maps <ArrowRight size={18} />
                 </button>
-                <a className="btn btn-outline btn-large" href="#get-started">
-                  Get started
+                <a className="btn btn-outline btn-large" href={EXAMPLE_MAP}>
+                  Try the example
                 </a>
               </div>
               <p className="hero-meta">
@@ -198,6 +202,54 @@ export function Landing({ route, net, engine, gl, onEnter, pickRef }: Props) {
             </div>
           </section>
         ) : null}
+
+        <section className="section" id="example" aria-labelledby="example-title">
+          <div className="container">
+            <div className="section-head">
+              <div>
+                <h2 id="example-title">One map, three ways in</h2>
+                <p className="section-lede">
+                  Explore Example Collective — fifty-four fictional startups, ten coaches, light &amp; dark themes, and a narrated guided tour.
+                </p>
+              </div>
+              <a className="btn btn-outline" href={`${EXAMPLE_MAP}?demo=1`}>
+                <Play size={16} aria-hidden="true" /> Take the guided tour
+              </a>
+            </div>
+            <ul className="ways-grid">
+              <li className="way-card">
+                <span className="way-icon" aria-hidden="true"><Globe2 size={20} /></span>
+                <h3>3D Globe &amp; Dark Mode</h3>
+                <p>
+                  Every logo orbits by district with documented partnership arcs, warm-introduction suggestions, and automatic dark-mode logo plates.
+                </p>
+                <a className="text-link way-link" href={`${EXAMPLE_MAP}?theme=dark`}>
+                  Open dark globe <ArrowRight size={16} />
+                </a>
+              </li>
+              <li className="way-card">
+                <span className="way-icon" aria-hidden="true"><Footprints size={20} /></span>
+                <h3>Walkable 3D World</h3>
+                <p>
+                  Walk a sunlit campus island on foot, explore district landmarks, or switch between Campus and Classic worlds anytime.
+                </p>
+                <a className="text-link way-link" href={`${EXAMPLE_MAP}?view=walk`}>
+                  Walk the campus <ArrowRight size={16} />
+                </a>
+              </li>
+              <li className="way-card">
+                <span className="way-icon" aria-hidden="true"><ListTree size={20} /></span>
+                <h3>Directory, Coaches &amp; Menu</h3>
+                <p>
+                  Instant search, a Provider Finder by service and industry, a separate Coaches globe, and a clean Menu drawer on every screen.
+                </p>
+                <a className="text-link way-link" href={`${EXAMPLE_MAP}?view=list`}>
+                  Browse the directory <ArrowRight size={16} />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
 
         <section className="section" id="who" aria-labelledby="who-title">
           <div className="container">
@@ -270,6 +322,7 @@ export function Landing({ route, net, engine, gl, onEnter, pickRef }: Props) {
                 <div className="setup-links" id="how">
                   <a className="text-link" href={DOCS}>Setup guide <External size={16} /></a>
                   <a className="text-link" href={MCP_GUIDE}>MCP builder <External size={16} /></a>
+                  <a className="text-link" href={CUSTOM_BUILDINGS_GUIDE}>Custom 3D buildings <External size={16} /></a>
                   <a className="text-link" href={JOINING}>Join the network <External size={16} /></a>
                 </div>
               </div>
