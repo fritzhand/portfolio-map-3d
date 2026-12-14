@@ -188,13 +188,13 @@ export function Landing({ route, net, engine, gl, onEnter, pickRef }: Props) {
             <div className="container">
               <h2 id="video-title">The network in {PROMO_VIDEO.seconds} seconds</h2>
               {/* preload="none": nothing is fetched until the visitor presses play. */}
-              <video className="promo-video" controls playsInline preload="none" poster={PROMO_VIDEO.poster} aria-labelledby="video-title" aria-describedby="video-caption">
-                <source src={PROMO_VIDEO.src} type="video/mp4" />
+              <video className="promo-video" controls playsInline preload="none" poster={/^[a-z]+:/i.test(PROMO_VIDEO.poster) ? PROMO_VIDEO.poster : `${import.meta.env.BASE_URL}${PROMO_VIDEO.poster}`} aria-labelledby="video-title" aria-describedby="video-caption">
+                <source src={/^[a-z]+:/i.test(PROMO_VIDEO.src) ? PROMO_VIDEO.src : `${import.meta.env.BASE_URL}${PROMO_VIDEO.src}`} type="video/mp4" />
               </video>
               <p className="video-meta">
                 <span id="video-caption">{PROMO_VIDEO.caption}</span>
                 {PROMO_VIDEO.portrait ? (
-                  <a className="text-link" href={PROMO_VIDEO.portrait}>
+                  <a className="text-link" href={/^[a-z]+:/i.test(PROMO_VIDEO.portrait) ? PROMO_VIDEO.portrait : `${import.meta.env.BASE_URL}${PROMO_VIDEO.portrait}`}>
                     Vertical video <ArrowRight size={16} />
                   </a>
                 ) : null}

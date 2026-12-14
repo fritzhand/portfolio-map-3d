@@ -182,11 +182,11 @@ export interface PromoVideo {
 }
 
 export const PROMO_VIDEO: PromoVideo | null = {
-  src: "https://community.embarccollective.com/promo/nexus-16x9.mp4",
-  portrait: "https://community.embarccollective.com/promo/nexus-9x16.mp4",
-  poster: "https://community.embarccollective.com/promo/nexus-cover-16x9.jpg",
-  seconds: 53,
-  caption: "Filmed from the live sites: Ambition Accelerated's walkable Florida and its portal, the Nexus, and Embarc Collective's member globe. With music.",
+  src: "promo/nexus-16x9.mp4",
+  portrait: "promo/nexus-9x16.mp4",
+  poster: "promo/nexus-cover-16x9.jpg",
+  seconds: 56,
+  caption: "Filmed from the live Nexus and Example Collective: the 3D universe, dark-mode globe, walkable campus island, unified Menu, and AI/MCP builder. Narrated with Kokoro-82M and music.",
 };
 
 /**
