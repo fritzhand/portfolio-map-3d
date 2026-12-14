@@ -1,0 +1,43 @@
+{
+  "engine": "kokoro-82m",
+  "voice": "af_heart",
+  "speed": 1.03,
+  "takes": {
+    "welcome": {
+      "seconds": 11.4,
+      "hash": "05c6c2c83c5a158d"
+    },
+    "dark-mode": {
+      "seconds": 12.3,
+      "hash": "d0bd5e3925d64f96"
+    },
+    "company-connections": {
+      "seconds": 13.88,
+      "hash": "237ecd350c6c3dfb"
+    },
+    "provider-finder": {
+      "seconds": 11.98,
+      "hash": "a3b76662c9a1cdb8"
+    },
+    "districts-index": {
+      "seconds": 7.73,
+      "hash": "64a106bc5577f8fe"
+    },
+    "coaches-globe": {
+      "seconds": 9.58,
+      "hash": "54557eeaa32250ca"
+    },
+    "walk-campus": {
+      "seconds": 11.75,
+      "hash": "4fee1b83abae6525"
+    },
+    "list-directory": {
+      "seconds": 9.75,
+      "hash": "e434504efbeaac66"
+    },
+    "nexus-closing": {
+      "seconds": 12.05,
+      "hash": "26175daad3dec5a8"
+    }
+  }
+}

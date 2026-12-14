@@ -2,10 +2,247 @@
   "_about": "The companies on the map (docs/data-contract.md). EXAMPLE DATA: every company, person and connection in this file is fictional, written for the framework's demo; websites use the reserved .example domain. Replace this file with your own records (by hand, or with `npm run import -- companies.csv`). Each record keeps its sources; the live map does not show them.",
   "companies": [
     {
+      "slug": "ampshare",
+      "name": "Ampshare",
+      "district": "climate",
+      "secondaryDistricts": [],
+      "tags": [
+        "Energy"
+      ],
+      "website": "https://ampshare.example",
+      "description": "Ampshare lets apartment residents subscribe to a share of a nearby community solar array.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Noah Grant",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "energy-sustainability"
+      ],
+      "servesIndustries": [
+        "real-estate",
+        "consumers"
+      ],
+      "businessModel": "B2B2C",
+      "keywords": [
+        "community solar",
+        "renewables",
+        "subscriptions"
+      ],
+      "providerPitch": "Community solar subscriptions for apartment buildings.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "auricle-speech",
+      "name": "Auricle Speech",
+      "district": "health",
+      "secondaryDistricts": [],
+      "tags": [
+        "Digital Health",
+        "Accessibility"
+      ],
+      "website": "https://auricle-speech.example",
+      "description": "Auricle Speech pairs speech-language therapists with interactive daily voice exercises for stroke recovery at home.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Hannah Lindholm",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Mateo Silva",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "healthcare-delivery",
+        "wellness-benefits"
+      ],
+      "servesIndustries": [
+        "healthcare",
+        "consumers"
+      ],
+      "businessModel": "B2B2C",
+      "keywords": [
+        "speech therapy",
+        "rehab",
+        "telehealth"
+      ],
+      "providerPitch": "Guided speech rehabilitation platform for outpatient therapy groups.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "beacon-buoy",
+      "name": "Beacon Buoy",
+      "district": "hardware",
+      "secondaryDistricts": [
+        "climate"
+      ],
+      "tags": [
+        "Ocean Tech",
+        "IoT"
+      ],
+      "website": "https://beacon-buoy.example",
+      "description": "Beacon Buoy builds solar-powered coastal telemetry buoys that report wave height, salinity, and port currents.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Callum Fraser",
+          "title": "CEO and Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "hardware-iot",
+        "data-analytics"
+      ],
+      "servesIndustries": [
+        "maritime",
+        "energy-utilities",
+        "government-defense"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "ocean sensors",
+        "maritime telemetry",
+        "port safety"
+      ],
+      "providerPitch": "Autonomous coastal buoys for harbor operations and marine science.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "braidworks-cnc",
+      "name": "Braidworks CNC",
+      "district": "hardware",
+      "secondaryDistricts": [],
+      "tags": [
+        "Manufacturing",
+        "Composites"
+      ],
+      "website": "https://braidworks-cnc.example",
+      "description": "Braidworks CNC produces automated carbon-fiber winding cells for short-run aerospace and marine parts.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Tomasz Zielinski",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Ingrid Solheim",
+          "title": "Lead Controls Engineer",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "hardware-iot",
+        "software-development"
+      ],
+      "servesIndustries": [
+        "manufacturing-industrial",
+        "maritime"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "composites",
+        "cnc",
+        "short-run manufacturing"
+      ],
+      "providerPitch": "Automated composite winding systems for custom structural parts.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
       "slug": "brightpath-care",
       "name": "Brightpath Care",
       "district": "health",
-      "secondaryDistricts": [],
+      "secondaryDistricts": [
+        "ai-data"
+      ],
       "tags": [
         "Healthcare"
       ],
@@ -63,6 +300,74 @@
       ]
     },
     {
+      "slug": "canopy-credits",
+      "name": "Canopy Credits",
+      "district": "climate",
+      "secondaryDistricts": [
+        "fintech"
+      ],
+      "tags": [
+        "Climate Finance",
+        "Forestry"
+      ],
+      "website": "https://canopy-credits.example",
+      "description": "Canopy Credits verifies urban tree-canopy projects with satellite lidar and issues transparent regional climate credits.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Nadia Haddad",
+          "title": "CEO and Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "energy-sustainability",
+        "research-advisory"
+      ],
+      "servesIndustries": [
+        "nonprofits",
+        "enterprise",
+        "government-defense"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "carbon verification",
+        "lidar",
+        "urban forestry"
+      ],
+      "providerPitch": "Satellite-verified urban forestry measurement and credit registry.",
+      "connections": [
+        {
+          "with": "underwrite-atlas",
+          "kind": "partnership",
+          "summary": "Underwrite Atlas incorporates Canopy Credits lidar layers into coastal parcel scoring (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
       "slug": "cellwise-labs",
       "name": "Cellwise Labs",
       "district": "health",
@@ -100,12 +405,1936 @@
         "cell biology"
       ],
       "providerPitch": null,
+      "connections": [
+        {
+          "with": "vectorloom",
+          "kind": "customer",
+          "summary": "Cellwise Labs benchmarks its assay-summary prompts with Vectorloom (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "claimcraft",
+      "name": "Claimcraft",
+      "district": "health",
+      "secondaryDistricts": [
+        "fintech"
+      ],
+      "tags": [
+        "Fintech"
+      ],
+      "website": "https://claimcraft.example",
+      "description": "Claimcraft gives small insurance agencies a portal where clients file and follow their claims.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [],
+      "leaders": [],
+      "services": [
+        "software-development",
+        "sales-cx"
+      ],
+      "servesIndustries": [
+        "insurance"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "insurtech",
+        "claims",
+        "client portal"
+      ],
+      "providerPitch": "Client claims portals for independent insurance agencies.",
       "connections": [],
       "sources": [
         {
           "kind": "org-records",
           "title": "Example data written for the portfolio-map-3d demo (fictional)",
           "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "clearledger-ops",
+      "name": "Clearledger Ops",
+      "district": "fintech",
+      "secondaryDistricts": [
+        "ai-data"
+      ],
+      "tags": [
+        "Data",
+        "Compliance"
+      ],
+      "website": "https://clearledger-ops.example",
+      "description": "Clearledger Ops turns raw warehouse tables into audit-ready governance lineage for regulated engineering teams.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Jonah Kim",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Elena Popescu",
+          "title": "VP Engineering",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "data-analytics",
+        "legal-compliance"
+      ],
+      "servesIndustries": [
+        "financial-services",
+        "healthcare",
+        "enterprise"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "data lineage",
+        "governance",
+        "audit"
+      ],
+      "providerPitch": "Automated data lineage and audit controls for regulated warehouses.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "cobalt-grippers",
+      "name": "Cobalt Grippers",
+      "district": "hardware",
+      "secondaryDistricts": [
+        "commerce"
+      ],
+      "tags": [
+        "Robotics",
+        "Automation"
+      ],
+      "website": "https://cobalt-grippers.example",
+      "description": "Cobalt Grippers designs soft tactile robot fingers that pick mixed produce and fragile parcels without bruising.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Rohan Kulkarni",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Zoe Papadopoulos",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "hardware-iot",
+        "logistics-supply-chain"
+      ],
+      "servesIndustries": [
+        "agriculture",
+        "retail-ecommerce",
+        "logistics-transportation"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "soft robotics",
+        "end effectors",
+        "fulfillment"
+      ],
+      "providerPitch": "Gentle tactile grippers for food packing and parcel fulfillment.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "coldchain-zero",
+      "name": "Coldchain Zero",
+      "district": "health",
+      "secondaryDistricts": [
+        "climate",
+        "hardware"
+      ],
+      "tags": [
+        "Energy",
+        "Supply Chain"
+      ],
+      "website": "https://coldchain-zero.example",
+      "description": "Coldchain Zero rents battery-powered refrigerated containers to food distributors.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Victor Mensah",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "logistics-supply-chain",
+        "energy-sustainability"
+      ],
+      "servesIndustries": [
+        "hospitality-food",
+        "logistics-transportation"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "cold chain",
+        "refrigeration",
+        "electrification"
+      ],
+      "providerPitch": "Electric refrigerated containers for food distribution.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "contextual",
+      "name": "Contextual",
+      "district": "ai-data",
+      "secondaryDistricts": [],
+      "tags": [
+        "AI",
+        "B2B"
+      ],
+      "website": "https://contextual.example",
+      "description": "Contextual is a search tool for company wikis that answers questions with links to the pages it read.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Rafael Silva",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        },
+        {
+          "name": "Grace Liu",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "ai-automation",
+        "software-development"
+      ],
+      "servesIndustries": [
+        "technology",
+        "enterprise"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "enterprise search",
+        "knowledge management"
+      ],
+      "providerPitch": "Question answering over a company's own documents.",
+      "connections": [
+        {
+          "with": "vectorloom",
+          "kind": "shared-founder",
+          "summary": "Contextual's founding advisor also helped launch Vectorloom's evaluation toolkit (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "covenant-check",
+      "name": "Covenant Check",
+      "district": "fintech",
+      "secondaryDistricts": [
+        "ai-data"
+      ],
+      "tags": [
+        "Regtech",
+        "Compliance"
+      ],
+      "website": "https://covenant-check.example",
+      "description": "Covenant Check automates vendor due diligence and lending covenant monitoring for regional community banks.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Simone Laurent",
+          "title": "CEO and Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "legal-compliance",
+        "finance-operations"
+      ],
+      "servesIndustries": [
+        "financial-services",
+        "insurance"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "kyb",
+        "bank compliance",
+        "lending covenants"
+      ],
+      "providerPitch": "Continuous borrower covenant and vendor risk monitoring for banks.",
+      "connections": [
+        {
+          "with": "parsewell",
+          "kind": "customer",
+          "summary": "Covenant Check parses borrower financial PDFs using Parsewell extraction models (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "datadock",
+      "name": "Datadock",
+      "district": "ai-data",
+      "secondaryDistricts": [],
+      "tags": [
+        "AI",
+        "B2B"
+      ],
+      "website": "https://datadock.example",
+      "description": "Datadock moves spreadsheets and app exports into one clean database that a small team can query.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Ines Duarte",
+          "title": "Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "data-analytics",
+        "cloud-it"
+      ],
+      "servesIndustries": [
+        "small-business",
+        "nonprofits"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "data integration",
+        "ETL",
+        "reporting"
+      ],
+      "providerPitch": "A managed data warehouse for small teams.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "fernway-pay",
+      "name": "Fernway Pay",
+      "district": "fintech",
+      "secondaryDistricts": [
+        "commerce"
+      ],
+      "tags": [
+        "Fintech"
+      ],
+      "website": "https://fernway-pay.example",
+      "description": "Fernway Pay lets contractors send an invoice by text message and get paid by card or bank transfer.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Olivia Brooks",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        },
+        {
+          "name": "Ethan Moore",
+          "title": "CTO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "payments-lending",
+        "finance-operations"
+      ],
+      "servesIndustries": [
+        "construction",
+        "small-business"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "payments",
+        "invoicing",
+        "contractors"
+      ],
+      "providerPitch": "Text-message invoicing and payments for contractors.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "ferrous-print",
+      "name": "Ferrous Print",
+      "district": "hardware",
+      "secondaryDistricts": [],
+      "tags": [
+        "Hardware"
+      ],
+      "website": "https://ferrous-print.example",
+      "description": "Ferrous Print 3D-prints replacement parts in metal for factories whose machines are no longer made.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Kwame Asante",
+          "title": "Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "hardware-iot"
+      ],
+      "servesIndustries": [
+        "manufacturing-industrial"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "additive manufacturing",
+        "spare parts",
+        "metal printing"
+      ],
+      "providerPitch": "Metal replacement parts printed on demand.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "fieldnote-voice",
+      "name": "Fieldnote Voice",
+      "district": "ai-data",
+      "secondaryDistricts": [
+        "commerce"
+      ],
+      "tags": [
+        "AI",
+        "Voice"
+      ],
+      "website": "https://fieldnote-voice.example",
+      "description": "Fieldnote Voice transcribes multilingual field service inspections into structured work orders and CRM updates.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Lucia Morales",
+          "title": "CEO and Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "ai-automation",
+        "sales-cx"
+      ],
+      "servesIndustries": [
+        "construction",
+        "real-estate",
+        "small-business"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "voice notes",
+        "field service",
+        "inspection"
+      ],
+      "providerPitch": "Hands-free voice-to-work-order capture for field technicians.",
+      "connections": [
+        {
+          "with": "retrofit-works",
+          "kind": "customer",
+          "summary": "Retrofit Works field crews dictate home-energy audits using Fieldnote Voice (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "greenrow-farms",
+      "name": "Greenrow Farms",
+      "district": "climate",
+      "secondaryDistricts": [],
+      "tags": [
+        "Agriculture"
+      ],
+      "website": "https://greenrow-farms.example",
+      "description": "Greenrow Farms grows leafy greens in stacked indoor beds lit by solar-charged batteries.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Elena Park",
+          "title": "Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [],
+      "servesIndustries": [],
+      "businessModel": "B2C",
+      "keywords": [
+        "vertical farming",
+        "agriculture",
+        "solar"
+      ],
+      "providerPitch": null,
+      "connections": [
+        {
+          "with": "kindred-grocer",
+          "kind": "customer",
+          "summary": "Greenrow Farms distributes hydroponic greens to regional grocers via Kindred Grocer (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "with": "cobalt-grippers",
+          "kind": "customer",
+          "summary": "Greenrow Farms packs leafy greens with Cobalt Grippers soft robotic arms (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "harbor-treasury",
+      "name": "Harbor Treasury",
+      "district": "fintech",
+      "secondaryDistricts": [],
+      "tags": [
+        "Treasury",
+        "B2B Fintech"
+      ],
+      "website": "https://harbor-treasury.example",
+      "description": "Harbor Treasury sweeps idle operating cash across insured accounts and forecasts weekly liquidity for growing CFO teams.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Victor Almeida",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Rachel Okafor",
+          "title": "CTO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "finance-operations",
+        "payments-lending"
+      ],
+      "servesIndustries": [
+        "startups",
+        "small-business",
+        "enterprise"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "cash management",
+        "treasury",
+        "liquidity"
+      ],
+      "providerPitch": "Automated cash sweeps and liquidity forecasting for finance teams.",
+      "connections": [
+        {
+          "with": "ledgerly",
+          "kind": "partnership",
+          "summary": "Harbor Treasury syncs daily cash-sweep balances into Ledgerly bookkeeping ledgers (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "harborview-drones",
+      "name": "Harborview Drones",
+      "district": "hardware",
+      "secondaryDistricts": [
+        "climate"
+      ],
+      "tags": [
+        "Hardware",
+        "Government + Intelligence"
+      ],
+      "website": "https://harborview-drones.example",
+      "description": "Harborview Drones inspects bridges and ship hulls with tethered underwater drones.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Owen Fitzgerald",
+          "title": "CEO and Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "hardware-iot",
+        "research-advisory"
+      ],
+      "servesIndustries": [
+        "maritime",
+        "government-defense"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "drones",
+        "inspection",
+        "maritime"
+      ],
+      "providerPitch": null,
+      "connections": [
+        {
+          "with": "beacon-buoy",
+          "kind": "partnership",
+          "summary": "Harborview Drones pairs aerial hull inspections with Beacon Buoy port-current telemetry (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "hearth-returns",
+      "name": "Hearth Returns",
+      "district": "commerce",
+      "secondaryDistricts": [
+        "fintech"
+      ],
+      "tags": [
+        "Retail Ops",
+        "Reverse Logistics"
+      ],
+      "website": "https://hearth-returns.example",
+      "description": "Hearth Returns routes online apparel exchanges through local drop-off shops to cut return shipping costs and waste.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Kendra Washington",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Samir Patel",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "logistics-supply-chain",
+        "sales-cx"
+      ],
+      "servesIndustries": [
+        "retail-ecommerce",
+        "small-business",
+        "consumers"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "returns",
+        "exchanges",
+        "reverse logistics"
+      ],
+      "providerPitch": "Box-free local drop-off and instant exchange routing for e-commerce.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "helioframe",
+      "name": "Helioframe",
+      "district": "climate",
+      "secondaryDistricts": [
+        "hardware"
+      ],
+      "tags": [
+        "Solar",
+        "Clean Energy"
+      ],
+      "website": "https://helioframe.example",
+      "description": "Helioframe builds snap-fit commercial rooftop solar racking that cuts installation labor in half for warehouse owners.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Gavin Brooks",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Ananya Deshmukh",
+          "title": "Chief Mechanical Engineer",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "energy-sustainability",
+        "real-estate-construction"
+      ],
+      "servesIndustries": [
+        "energy-utilities",
+        "real-estate",
+        "logistics-transportation"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "commercial solar",
+        "rooftop racking",
+        "clean energy"
+      ],
+      "providerPitch": "Fast-install solar mounting hardware for commercial rooftops.",
+      "connections": [
+        {
+          "with": "braidworks-cnc",
+          "kind": "partnership",
+          "summary": "Helioframe sources composite wind-deflector brackets from Braidworks CNC (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "keel-capital-tools",
+      "name": "Keel Capital Tools",
+      "district": "fintech",
+      "secondaryDistricts": [],
+      "tags": [
+        "Fintech",
+        "B2B"
+      ],
+      "website": "https://keel-capital-tools.example",
+      "description": "Keel Capital Tools keeps a startup's cap table, option grants and investor updates in one place.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Benjamin Ruiz",
+          "title": "Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "finance-operations",
+        "legal-compliance"
+      ],
+      "servesIndustries": [
+        "startups"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "cap table",
+        "equity management",
+        "investor updates"
+      ],
+      "providerPitch": "Cap table and equity management for early-stage startups.",
+      "connections": [
+        {
+          "with": "roundup-savings",
+          "kind": "investment",
+          "summary": "Keel Capital Tools backed Roundup Savings through its community seed syndicate (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "kestrel-lidar",
+      "name": "Kestrel Lidar",
+      "district": "hardware",
+      "secondaryDistricts": [
+        "ai-data"
+      ],
+      "tags": [
+        "Robotics",
+        "Sensors"
+      ],
+      "website": "https://kestrel-lidar.example",
+      "description": "Kestrel Lidar manufactures solid-state depth cameras sized for indoor delivery carts and warehouse forklifts.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Kenji Watanabe",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Freya Lind",
+          "title": "VP Photonics",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "hardware-iot",
+        "logistics-supply-chain"
+      ],
+      "servesIndustries": [
+        "logistics-transportation",
+        "manufacturing-industrial"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "solid-state lidar",
+        "depth camera",
+        "autonomy"
+      ],
+      "providerPitch": "Compact solid-state depth sensors for indoor autonomous vehicles.",
+      "connections": [
+        {
+          "with": "tern-robotics",
+          "kind": "customer",
+          "summary": "Tern Robotics equips its warehouse shuttles with Kestrel Lidar solid-state depth cameras (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "kindred-grocer",
+      "name": "Kindred Grocer",
+      "district": "commerce",
+      "secondaryDistricts": [
+        "climate"
+      ],
+      "tags": [
+        "Food Tech",
+        "Marketplace"
+      ],
+      "website": "https://kindred-grocer.example",
+      "description": "Kindred Grocer connects regional specialty farms directly with independent grocers on consolidated cold-truck routes.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Amara Diallo",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Benito Cruz",
+          "title": "Head of Logistics",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "marketplace-sourcing",
+        "logistics-supply-chain"
+      ],
+      "servesIndustries": [
+        "hospitality-food",
+        "retail-ecommerce",
+        "agriculture"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "wholesale produce",
+        "farm direct",
+        "grocers"
+      ],
+      "providerPitch": "Wholesale regional farm marketplace with shared cold delivery.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "kinship-rx",
+      "name": "Kinship Rx",
+      "district": "health",
+      "secondaryDistricts": [
+        "commerce"
+      ],
+      "tags": [
+        "Pharmacy",
+        "Patient Care"
+      ],
+      "website": "https://kinship-rx.example",
+      "description": "Kinship Rx coordinates specialty medication refills and benefits verification for independent neighborhood pharmacies.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Darius Mensah",
+          "title": "CEO and Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "healthcare-delivery",
+        "logistics-supply-chain"
+      ],
+      "servesIndustries": [
+        "healthcare",
+        "consumers"
+      ],
+      "businessModel": "B2B2C",
+      "keywords": [
+        "pharmacy",
+        "refills",
+        "prior authorization"
+      ],
+      "providerPitch": "Specialty refill coordination and payer checks for local pharmacies.",
+      "connections": [
+        {
+          "with": "fernway-pay",
+          "kind": "customer",
+          "summary": "Kinship Rx settles independent pharmacy copay payouts over Fernway Pay (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "ledgerline-health",
+      "name": "Ledgerline Health",
+      "district": "health",
+      "secondaryDistricts": [
+        "fintech"
+      ],
+      "tags": [
+        "Healthcare",
+        "Fintech"
+      ],
+      "website": "https://ledgerline-health.example",
+      "description": "Ledgerline Health reconciles insurance claims for independent clinics and flags denials before they are filed.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Samuel Okafor",
+          "title": "CEO and Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "finance-operations",
+        "data-analytics"
+      ],
+      "servesIndustries": [
+        "healthcare"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "revenue cycle",
+        "claims",
+        "billing"
+      ],
+      "providerPitch": "Claims reconciliation for independent clinics.",
+      "connections": [
+        {
+          "with": "claimcraft",
+          "kind": "partnership",
+          "summary": "Ledgerline Health integrates ClaimCraft's billing-audit API for outpatient groups (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "ledgerly",
+      "name": "Ledgerly",
+      "district": "fintech",
+      "secondaryDistricts": [],
+      "tags": [
+        "Fintech",
+        "Community Partner"
+      ],
+      "website": "https://ledgerly.example",
+      "description": "Ledgerly is a bookkeeping service for nonprofits that closes the books every month and prepares grant reports.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Fatima Haddad",
+          "title": "Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "finance-operations"
+      ],
+      "servesIndustries": [
+        "nonprofits"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "bookkeeping",
+        "nonprofit accounting",
+        "grant reporting"
+      ],
+      "providerPitch": "Monthly bookkeeping and grant reporting for nonprofits.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "local-loop-events",
+      "name": "Local Loop Events",
+      "district": "commerce",
+      "secondaryDistricts": [],
+      "tags": [
+        "Consumer",
+        "Marketplace"
+      ],
+      "website": "https://local-loop-events.example",
+      "description": "Local Loop Events organizes weekend makers' markets and sells booth space to local brands.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Diego Alvarez",
+          "title": "Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "events-engagement",
+        "marketing-advertising"
+      ],
+      "servesIndustries": [
+        "retail-ecommerce",
+        "small-business"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "markets",
+        "events",
+        "local brands"
+      ],
+      "providerPitch": "Makers' markets and booth sales for local brands.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "lumen-grid-ai",
+      "name": "Lumen Grid AI",
+      "district": "ai-data",
+      "secondaryDistricts": [
+        "climate"
+      ],
+      "tags": [
+        "AI",
+        "Energy"
+      ],
+      "website": "https://lumen-grid-ai.example",
+      "description": "Lumen Grid AI forecasts electricity demand for municipal utilities hour by hour, a week ahead.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [],
+      "leaders": [],
+      "services": [
+        "ai-automation",
+        "energy-sustainability"
+      ],
+      "servesIndustries": [
+        "energy-utilities",
+        "government-defense"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "forecasting",
+        "utilities",
+        "machine learning"
+      ],
+      "providerPitch": "Demand forecasting for municipal utilities.",
+      "connections": [
+        {
+          "with": "ampshare",
+          "kind": "partnership",
+          "summary": "Lumen Grid AI feeds 24-hour load forecasts directly into AmpShare community microgrids (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "with": "tideline-storage",
+          "kind": "partnership",
+          "summary": "Lumen Grid AI schedules off-peak charging cycles for Tideline Storage thermal batteries (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "meridian-studio",
+      "name": "Meridian Studio",
+      "district": "ai-data",
+      "secondaryDistricts": [
+        "commerce"
+      ],
+      "tags": [
+        "Creative Tech",
+        "E-Commerce"
+      ],
+      "website": "https://meridian-studio.example",
+      "description": "Meridian Studio turns single product photos into interactive 3D showroom spins for furniture and home-goods brands.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Noemi Farkas",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Jules Moreau",
+          "title": "CTO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "media-content",
+        "marketing-advertising"
+      ],
+      "servesIndustries": [
+        "retail-ecommerce",
+        "media-marketing"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "3d commerce",
+        "product visualization",
+        "showroom"
+      ],
+      "providerPitch": "Interactive 3D product spins and web showrooms for retail brands.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "microforge-pcb",
+      "name": "Microforge PCB",
+      "district": "hardware",
+      "secondaryDistricts": [],
+      "tags": [
+        "Electronics",
+        "Prototyping"
+      ],
+      "website": "https://microforge-pcb.example",
+      "description": "Microforge PCB offers 48-hour domestic prototype board assembly with automated optical testing for hardware startups.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Yuki Sato",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Andre Baptiste",
+          "title": "COO",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "hardware-iot",
+        "marketplace-sourcing"
+      ],
+      "servesIndustries": [
+        "startups",
+        "manufacturing-industrial",
+        "technology"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "pcb assembly",
+        "rapid prototyping",
+        "electronics"
+      ],
+      "providerPitch": "Rapid 48-hour PCB fabrication and test for hardware engineering teams.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "parsewell",
+      "name": "Parsewell",
+      "district": "ai-data",
+      "secondaryDistricts": [],
+      "tags": [
+        "AI",
+        "Fintech"
+      ],
+      "website": "https://parsewell.example",
+      "description": "Parsewell reads invoices, receipts and contracts and fills in the fields an accounting system needs.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Tom\u00e1s Herrera",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "ai-automation",
+        "finance-operations"
+      ],
+      "servesIndustries": [
+        "financial-services",
+        "small-business"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "document AI",
+        "OCR",
+        "invoices"
+      ],
+      "providerPitch": "Document extraction for accounting teams.",
+      "connections": [
+        {
+          "with": "fernway-pay",
+          "kind": "partnership",
+          "summary": "Parsewell and Fernway Pay offer a joint invoice-to-payment workflow (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "pawprint-supply",
+      "name": "Pawprint Supply",
+      "district": "commerce",
+      "secondaryDistricts": [],
+      "tags": [
+        "Consumer",
+        "Home + Pet"
+      ],
+      "website": "https://pawprint-supply.example",
+      "description": "Pawprint Supply delivers pet food on a schedule set by how much each pet eats.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Mia Thompson",
+          "title": "Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [],
+      "servesIndustries": [],
+      "businessModel": "B2C",
+      "keywords": [
+        "pets",
+        "subscriptions",
+        "delivery"
+      ],
+      "providerPitch": null,
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "payroll-compass",
+      "name": "Payroll Compass",
+      "district": "fintech",
+      "secondaryDistricts": [],
+      "tags": [
+        "Payroll",
+        "Workforce"
+      ],
+      "website": "https://payroll-compass.example",
+      "description": "Payroll Compass handles multi-state contractor payouts, tax filings, and instant shift advances for staffing agencies.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Devon Carter",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Mei-Ling Zhou",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "payments-lending",
+        "hr-recruiting"
+      ],
+      "servesIndustries": [
+        "small-business",
+        "hospitality-food",
+        "logistics-transportation"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "contractor payroll",
+        "instant payouts",
+        "staffing"
+      ],
+      "providerPitch": "Multi-state contractor payroll and tax automation for agencies.",
+      "connections": [
+        {
+          "with": "local-loop-events",
+          "kind": "customer",
+          "summary": "Local Loop Events pays festival staff and performers through Payroll Compass (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "pocket-sensor",
+      "name": "Pocket Sensor",
+      "district": "hardware",
+      "secondaryDistricts": [
+        "climate"
+      ],
+      "tags": [
+        "Hardware"
+      ],
+      "website": "https://pocket-sensor.example",
+      "description": "Pocket Sensor makes coin-sized wireless sensors that report temperature and humidity in storage rooms.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [],
+      "leaders": [],
+      "services": [
+        "hardware-iot",
+        "data-analytics"
+      ],
+      "servesIndustries": [
+        "hospitality-food",
+        "life-sciences",
+        "manufacturing-industrial"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "IoT",
+        "sensors",
+        "monitoring"
+      ],
+      "providerPitch": "Wireless temperature and humidity monitoring.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "pulsebridge-med",
+      "name": "Pulsebridge Med",
+      "district": "health",
+      "secondaryDistricts": [
+        "hardware"
+      ],
+      "tags": [
+        "Healthcare",
+        "Remote Monitoring"
+      ],
+      "website": "https://pulsebridge-med.example",
+      "description": "Pulsebridge Med streams cardiac recovery vitals from home wearables straight into cardiology clinic dashboards.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Dr. Linnea Holm",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Tariq Al-Mansoor",
+          "title": "CTO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "healthcare-delivery",
+        "hardware-iot"
+      ],
+      "servesIndustries": [
+        "healthcare"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "cardiology",
+        "remote patient monitoring",
+        "wearables"
+      ],
+      "providerPitch": "Remote cardiac telemetry and triage alerts for outpatient clinics.",
+      "connections": [
+        {
+          "with": "microforge-pcb",
+          "kind": "customer",
+          "summary": "Pulsebridge Med prototypes its wearable telemetry boards with Microforge PCB (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -162,6 +2391,72 @@
         "wearables"
       ],
       "providerPitch": "A sleep program employers offer as a benefit.",
+      "connections": [
+        {
+          "with": "auricle-speech",
+          "kind": "partnership",
+          "summary": "QuietMind and Auricle Speech co-refer outpatient rehab patients between clinics (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "retrofit-works",
+      "name": "Retrofit Works",
+      "district": "climate",
+      "secondaryDistricts": [],
+      "tags": [
+        "Energy",
+        "Proptech"
+      ],
+      "website": "https://retrofit-works.example",
+      "description": "Retrofit Works audits small commercial buildings and plans the insulation and heat-pump upgrades that pay back fastest.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Aisha Bello",
+          "title": "Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "energy-sustainability",
+        "real-estate-construction",
+        "research-advisory"
+      ],
+      "servesIndustries": [
+        "real-estate",
+        "small-business"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "energy audits",
+        "heat pumps",
+        "retrofits"
+      ],
+      "providerPitch": "Energy audits and retrofit plans for small commercial buildings.",
       "connections": [],
       "sources": [
         {
@@ -172,18 +2467,16 @@
       ]
     },
     {
-      "slug": "tidewater-diagnostics",
-      "name": "Tidewater Diagnostics",
-      "district": "health",
-      "secondaryDistricts": [
-        "hardware"
-      ],
+      "slug": "roundup-savings",
+      "name": "Roundup Savings",
+      "district": "fintech",
+      "secondaryDistricts": [],
       "tags": [
-        "Healthcare",
-        "Hardware"
+        "Fintech",
+        "Consumer"
       ],
-      "website": "https://tidewater-diagnostics.example",
-      "description": "Tidewater Diagnostics makes a rapid saliva test for dehydration in athletes and outdoor workers.",
+      "website": "https://roundup-savings.example",
+      "description": "Roundup Savings rounds up card purchases and moves the change into a savings goal the user picks.",
       "descriptionSource": {
         "kind": "org-records",
         "title": "Example data written for the portfolio-map-3d demo (fictional)",
@@ -191,15 +2484,34 @@
       },
       "location": null,
       "linkedin": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Chloe Adams",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        },
+        {
+          "name": "Isaac Kim",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        }
+      ],
       "leaders": [],
       "services": [],
       "servesIndustries": [],
-      "businessModel": "B2B",
+      "businessModel": "B2C",
       "keywords": [
-        "diagnostics",
-        "hydration",
-        "occupational health"
+        "savings",
+        "personal finance",
+        "budgeting"
       ],
       "providerPitch": null,
       "connections": [],
@@ -212,18 +2524,147 @@
       ]
     },
     {
-      "slug": "ledgerline-health",
-      "name": "Ledgerline Health",
-      "district": "health",
+      "slug": "saltmarsh-carbon",
+      "name": "Saltmarsh Carbon",
+      "district": "climate",
+      "secondaryDistricts": [],
+      "tags": [
+        "Energy",
+        "Agriculture"
+      ],
+      "website": "https://saltmarsh-carbon.example",
+      "description": "Saltmarsh Carbon restores coastal wetlands and measures the carbon they store with drone surveys.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-10-09"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [],
+      "leaders": [],
+      "services": [
+        "research-advisory"
+      ],
+      "servesIndustries": [
+        "government-defense",
+        "enterprise"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "blue carbon",
+        "wetlands",
+        "drones"
+      ],
+      "providerPitch": null,
+      "connections": [
+        {
+          "with": "canopy-credits",
+          "kind": "partnership",
+          "summary": "Saltmarsh Carbon and Canopy Credits publish a joint coastal-and-urban verification registry (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "sentinel-mesh",
+      "name": "Sentinel Mesh",
+      "district": "ai-data",
+      "secondaryDistricts": [],
+      "tags": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "website": "https://sentinel-mesh.example",
+      "description": "Sentinel Mesh monitors API traffic and cloud identities to stop credential abuse and anomalous data exports in real time.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Caleb Osei",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Sora Takahashi",
+          "title": "CTO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "cybersecurity",
+        "cloud-it"
+      ],
+      "servesIndustries": [
+        "technology",
+        "financial-services",
+        "enterprise"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "api security",
+        "threat detection",
+        "zero trust"
+      ],
+      "providerPitch": "Real-time API and identity threat detection for cloud teams.",
+      "connections": [
+        {
+          "with": "harbor-treasury",
+          "kind": "customer",
+          "summary": "Harbor Treasury protects its banking APIs with Sentinel Mesh anomaly detection (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "shelfmate",
+      "name": "Shelfmate",
+      "district": "commerce",
       "secondaryDistricts": [
-        "fintech"
+        "ai-data"
       ],
       "tags": [
-        "Healthcare",
-        "Fintech"
+        "eCommerce",
+        "Marketplace"
       ],
-      "website": "https://ledgerline-health.example",
-      "description": "Ledgerline Health reconciles insurance claims for independent clinics and flags denials before they are filed.",
+      "website": "https://shelfmate.example",
+      "description": "Shelfmate helps independent grocers sell online with same-day pickup from their own shelves.",
       "descriptionSource": {
         "kind": "org-records",
         "title": "Example data written for the portfolio-map-3d demo (fictional)",
@@ -233,8 +2674,17 @@
       "linkedin": null,
       "founders": [
         {
-          "name": "Samuel Okafor",
-          "title": "CEO and Founder",
+          "name": "Zoe Bennett",
+          "title": "Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-10-09"
+          }
+        },
+        {
+          "name": "Arjun Mehta",
+          "title": "Co-Founder",
           "source": {
             "kind": "org-records",
             "title": "Example data written for the portfolio-map-3d demo (fictional)",
@@ -244,20 +2694,32 @@
       ],
       "leaders": [],
       "services": [
-        "finance-operations",
-        "data-analytics"
+        "marketplace-sourcing",
+        "software-development"
       ],
       "servesIndustries": [
-        "healthcare"
+        "retail-ecommerce",
+        "small-business"
       ],
       "businessModel": "B2B",
       "keywords": [
-        "revenue cycle",
-        "claims",
-        "billing"
+        "grocery",
+        "e-commerce",
+        "pickup"
       ],
-      "providerPitch": "Claims reconciliation for independent clinics.",
-      "connections": [],
+      "providerPitch": "Online ordering and pickup for independent grocers.",
+      "connections": [
+        {
+          "with": "hearth-returns",
+          "kind": "partnership",
+          "summary": "ShelfMate restocks returned seasonal SKUs routed by Hearth Returns (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
       "sources": [
         {
           "kind": "org-records",
@@ -270,7 +2732,9 @@
       "slug": "signalforge",
       "name": "Signalforge",
       "district": "ai-data",
-      "secondaryDistricts": [],
+      "secondaryDistricts": [
+        "health"
+      ],
       "tags": [
         "AI",
         "B2B"
@@ -342,665 +2806,16 @@
       ]
     },
     {
-      "slug": "datadock",
-      "name": "Datadock",
-      "district": "ai-data",
+      "slug": "tablecraft",
+      "name": "Tablecraft",
+      "district": "commerce",
       "secondaryDistricts": [],
       "tags": [
-        "AI",
-        "B2B"
+        "Consumer",
+        "Marketing + Advertising"
       ],
-      "website": "https://datadock.example",
-      "description": "Datadock moves spreadsheets and app exports into one clean database that a small team can query.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Ines Duarte",
-          "title": "Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "data-analytics",
-        "cloud-it"
-      ],
-      "servesIndustries": [
-        "small-business",
-        "nonprofits"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "data integration",
-        "ETL",
-        "reporting"
-      ],
-      "providerPitch": "A managed data warehouse for small teams.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "parsewell",
-      "name": "Parsewell",
-      "district": "ai-data",
-      "secondaryDistricts": [],
-      "tags": [
-        "AI",
-        "Fintech"
-      ],
-      "website": "https://parsewell.example",
-      "description": "Parsewell reads invoices, receipts and contracts and fills in the fields an accounting system needs.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Tomás Herrera",
-          "title": "CEO and Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "ai-automation",
-        "finance-operations"
-      ],
-      "servesIndustries": [
-        "financial-services",
-        "small-business"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "document AI",
-        "OCR",
-        "invoices"
-      ],
-      "providerPitch": "Document extraction for accounting teams.",
-      "connections": [
-        {
-          "with": "fernway-pay",
-          "kind": "partnership",
-          "summary": "Parsewell and Fernway Pay offer a joint invoice-to-payment workflow (example connection).",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "lumen-grid-ai",
-      "name": "Lumen Grid AI",
-      "district": "ai-data",
-      "secondaryDistricts": [
-        "climate"
-      ],
-      "tags": [
-        "AI",
-        "Energy"
-      ],
-      "website": "https://lumen-grid-ai.example",
-      "description": "Lumen Grid AI forecasts electricity demand for municipal utilities hour by hour, a week ahead.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [],
-      "leaders": [],
-      "services": [
-        "ai-automation",
-        "energy-sustainability"
-      ],
-      "servesIndustries": [
-        "energy-utilities",
-        "government-defense"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "forecasting",
-        "utilities",
-        "machine learning"
-      ],
-      "providerPitch": "Demand forecasting for municipal utilities.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "contextual",
-      "name": "Contextual",
-      "district": "ai-data",
-      "secondaryDistricts": [],
-      "tags": [
-        "AI",
-        "B2B"
-      ],
-      "website": "https://contextual.example",
-      "description": "Contextual is a search tool for company wikis that answers questions with links to the pages it read.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Rafael Silva",
-          "title": "Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        },
-        {
-          "name": "Grace Liu",
-          "title": "Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "ai-automation",
-        "software-development"
-      ],
-      "servesIndustries": [
-        "technology",
-        "enterprise"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "enterprise search",
-        "knowledge management"
-      ],
-      "providerPitch": "Question answering over a company's own documents.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "greenrow-farms",
-      "name": "Greenrow Farms",
-      "district": "climate",
-      "secondaryDistricts": [],
-      "tags": [
-        "Agriculture"
-      ],
-      "website": "https://greenrow-farms.example",
-      "description": "Greenrow Farms grows leafy greens in stacked indoor beds lit by solar-charged batteries.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Elena Park",
-          "title": "Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [],
-      "servesIndustries": [],
-      "businessModel": "B2C",
-      "keywords": [
-        "vertical farming",
-        "agriculture",
-        "solar"
-      ],
-      "providerPitch": null,
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "ampshare",
-      "name": "Ampshare",
-      "district": "climate",
-      "secondaryDistricts": [],
-      "tags": [
-        "Energy"
-      ],
-      "website": "https://ampshare.example",
-      "description": "Ampshare lets apartment residents subscribe to a share of a nearby community solar array.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Noah Grant",
-          "title": "CEO and Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "energy-sustainability"
-      ],
-      "servesIndustries": [
-        "real-estate",
-        "consumers"
-      ],
-      "businessModel": "B2B2C",
-      "keywords": [
-        "community solar",
-        "renewables",
-        "subscriptions"
-      ],
-      "providerPitch": "Community solar subscriptions for apartment buildings.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "retrofit-works",
-      "name": "Retrofit Works",
-      "district": "climate",
-      "secondaryDistricts": [],
-      "tags": [
-        "Energy",
-        "Proptech"
-      ],
-      "website": "https://retrofit-works.example",
-      "description": "Retrofit Works audits small commercial buildings and plans the insulation and heat-pump upgrades that pay back fastest.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Aisha Bello",
-          "title": "Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "energy-sustainability",
-        "real-estate-construction",
-        "research-advisory"
-      ],
-      "servesIndustries": [
-        "real-estate",
-        "small-business"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "energy audits",
-        "heat pumps",
-        "retrofits"
-      ],
-      "providerPitch": "Energy audits and retrofit plans for small commercial buildings.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "saltmarsh-carbon",
-      "name": "Saltmarsh Carbon",
-      "district": "climate",
-      "secondaryDistricts": [],
-      "tags": [
-        "Energy",
-        "Agriculture"
-      ],
-      "website": "https://saltmarsh-carbon.example",
-      "description": "Saltmarsh Carbon restores coastal wetlands and measures the carbon they store with drone surveys.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [],
-      "leaders": [],
-      "services": [
-        "research-advisory"
-      ],
-      "servesIndustries": [
-        "government-defense",
-        "enterprise"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "blue carbon",
-        "wetlands",
-        "drones"
-      ],
-      "providerPitch": null,
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "coldchain-zero",
-      "name": "Coldchain Zero",
-      "district": "climate",
-      "secondaryDistricts": [],
-      "tags": [
-        "Energy",
-        "Supply Chain"
-      ],
-      "website": "https://coldchain-zero.example",
-      "description": "Coldchain Zero rents battery-powered refrigerated containers to food distributors.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Victor Mensah",
-          "title": "CEO and Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "logistics-supply-chain",
-        "energy-sustainability"
-      ],
-      "servesIndustries": [
-        "hospitality-food",
-        "logistics-transportation"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "cold chain",
-        "refrigeration",
-        "electrification"
-      ],
-      "providerPitch": "Electric refrigerated containers for food distribution.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "fernway-pay",
-      "name": "Fernway Pay",
-      "district": "fintech",
-      "secondaryDistricts": [],
-      "tags": [
-        "Fintech"
-      ],
-      "website": "https://fernway-pay.example",
-      "description": "Fernway Pay lets contractors send an invoice by text message and get paid by card or bank transfer.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Olivia Brooks",
-          "title": "CEO and Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        },
-        {
-          "name": "Ethan Moore",
-          "title": "CTO and Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "payments-lending",
-        "finance-operations"
-      ],
-      "servesIndustries": [
-        "construction",
-        "small-business"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "payments",
-        "invoicing",
-        "contractors"
-      ],
-      "providerPitch": "Text-message invoicing and payments for contractors.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "keel-capital-tools",
-      "name": "Keel Capital Tools",
-      "district": "fintech",
-      "secondaryDistricts": [],
-      "tags": [
-        "Fintech",
-        "B2B"
-      ],
-      "website": "https://keel-capital-tools.example",
-      "description": "Keel Capital Tools keeps a startup's cap table, option grants and investor updates in one place.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Benjamin Ruiz",
-          "title": "Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "finance-operations",
-        "legal-compliance"
-      ],
-      "servesIndustries": [
-        "startups"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "cap table",
-        "equity management",
-        "investor updates"
-      ],
-      "providerPitch": "Cap table and equity management for early-stage startups.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "roundup-savings",
-      "name": "Roundup Savings",
-      "district": "fintech",
-      "secondaryDistricts": [],
-      "tags": [
-        "Fintech",
-        "Consumer"
-      ],
-      "website": "https://roundup-savings.example",
-      "description": "Roundup Savings rounds up card purchases and moves the change into a savings goal the user picks.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Chloe Adams",
-          "title": "Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        },
-        {
-          "name": "Isaac Kim",
-          "title": "Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [],
-      "servesIndustries": [],
-      "businessModel": "B2C",
-      "keywords": [
-        "savings",
-        "personal finance",
-        "budgeting"
-      ],
-      "providerPitch": null,
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "claimcraft",
-      "name": "Claimcraft",
-      "district": "fintech",
-      "secondaryDistricts": [],
-      "tags": [
-        "Fintech"
-      ],
-      "website": "https://claimcraft.example",
-      "description": "Claimcraft gives small insurance agencies a portal where clients file and follow their claims.",
+      "website": "https://tablecraft.example",
+      "description": "Tablecraft is an ordering and loyalty app for neighborhood restaurants.",
       "descriptionSource": {
         "kind": "org-records",
         "title": "Example data written for the portfolio-map-3d demo (fictional)",
@@ -1012,71 +2827,31 @@
       "leaders": [],
       "services": [
         "software-development",
+        "marketing-advertising",
         "sales-cx"
       ],
       "servesIndustries": [
-        "insurance"
+        "hospitality-food"
       ],
       "businessModel": "B2B",
       "keywords": [
-        "insurtech",
-        "claims",
-        "client portal"
+        "restaurants",
+        "loyalty",
+        "online ordering"
       ],
-      "providerPitch": "Client claims portals for independent insurance agencies.",
-      "connections": [],
-      "sources": [
+      "providerPitch": "Ordering and loyalty for neighborhood restaurants.",
+      "connections": [
         {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "ledgerly",
-      "name": "Ledgerly",
-      "district": "fintech",
-      "secondaryDistricts": [],
-      "tags": [
-        "Fintech",
-        "Community Partner"
-      ],
-      "website": "https://ledgerly.example",
-      "description": "Ledgerly is a bookkeeping service for nonprofits that closes the books every month and prepares grant reports.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Fatima Haddad",
-          "title": "Founder",
+          "with": "wayfarer-pass",
+          "kind": "partnership",
+          "summary": "Tablecraft boutique dining hosts appear inside Wayfarer Pass city itineraries (example connection).",
           "source": {
             "kind": "org-records",
             "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
+            "retrieved": "2026-12-14"
           }
         }
       ],
-      "leaders": [],
-      "services": [
-        "finance-operations"
-      ],
-      "servesIndustries": [
-        "nonprofits"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "bookkeeping",
-        "nonprofit accounting",
-        "grant reporting"
-      ],
-      "providerPitch": "Monthly bookkeeping and grant reporting for nonprofits.",
-      "connections": [],
       "sources": [
         {
           "kind": "org-records",
@@ -1089,7 +2864,9 @@
       "slug": "tern-robotics",
       "name": "Tern Robotics",
       "district": "hardware",
-      "secondaryDistricts": [],
+      "secondaryDistricts": [
+        "ai-data"
+      ],
       "tags": [
         "Hardware",
         "Supply Chain"
@@ -1160,218 +2937,6 @@
       ]
     },
     {
-      "slug": "ferrous-print",
-      "name": "Ferrous Print",
-      "district": "hardware",
-      "secondaryDistricts": [],
-      "tags": [
-        "Hardware"
-      ],
-      "website": "https://ferrous-print.example",
-      "description": "Ferrous Print 3D-prints replacement parts in metal for factories whose machines are no longer made.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Kwame Asante",
-          "title": "Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "hardware-iot"
-      ],
-      "servesIndustries": [
-        "manufacturing-industrial"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "additive manufacturing",
-        "spare parts",
-        "metal printing"
-      ],
-      "providerPitch": "Metal replacement parts printed on demand.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "pocket-sensor",
-      "name": "Pocket Sensor",
-      "district": "hardware",
-      "secondaryDistricts": [],
-      "tags": [
-        "Hardware"
-      ],
-      "website": "https://pocket-sensor.example",
-      "description": "Pocket Sensor makes coin-sized wireless sensors that report temperature and humidity in storage rooms.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [],
-      "leaders": [],
-      "services": [
-        "hardware-iot",
-        "data-analytics"
-      ],
-      "servesIndustries": [
-        "hospitality-food",
-        "life-sciences",
-        "manufacturing-industrial"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "IoT",
-        "sensors",
-        "monitoring"
-      ],
-      "providerPitch": "Wireless temperature and humidity monitoring.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "harborview-drones",
-      "name": "Harborview Drones",
-      "district": "hardware",
-      "secondaryDistricts": [],
-      "tags": [
-        "Hardware",
-        "Government + Intelligence"
-      ],
-      "website": "https://harborview-drones.example",
-      "description": "Harborview Drones inspects bridges and ship hulls with tethered underwater drones.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Owen Fitzgerald",
-          "title": "CEO and Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "hardware-iot",
-        "research-advisory"
-      ],
-      "servesIndustries": [
-        "maritime",
-        "government-defense"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "drones",
-        "inspection",
-        "maritime"
-      ],
-      "providerPitch": null,
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
-      "slug": "shelfmate",
-      "name": "Shelfmate",
-      "district": "commerce",
-      "secondaryDistricts": [],
-      "tags": [
-        "eCommerce",
-        "Marketplace"
-      ],
-      "website": "https://shelfmate.example",
-      "description": "Shelfmate helps independent grocers sell online with same-day pickup from their own shelves.",
-      "descriptionSource": {
-        "kind": "org-records",
-        "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
-      },
-      "location": null,
-      "linkedin": null,
-      "founders": [
-        {
-          "name": "Zoe Bennett",
-          "title": "Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        },
-        {
-          "name": "Arjun Mehta",
-          "title": "Co-Founder",
-          "source": {
-            "kind": "org-records",
-            "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
-          }
-        }
-      ],
-      "leaders": [],
-      "services": [
-        "marketplace-sourcing",
-        "software-development"
-      ],
-      "servesIndustries": [
-        "retail-ecommerce",
-        "small-business"
-      ],
-      "businessModel": "B2B",
-      "keywords": [
-        "grocery",
-        "e-commerce",
-        "pickup"
-      ],
-      "providerPitch": "Online ordering and pickup for independent grocers.",
-      "connections": [],
-      "sources": [
-        {
-          "kind": "org-records",
-          "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
-        }
-      ]
-    },
-    {
       "slug": "threadloop",
       "name": "Threadloop",
       "district": "commerce",
@@ -1415,7 +2980,18 @@
         "apparel"
       ],
       "providerPitch": "Branded resale programs for apparel companies.",
-      "connections": [],
+      "connections": [
+        {
+          "with": "meridian-studio",
+          "kind": "customer",
+          "summary": "Threadloop renders 3D garment spin previews with Meridian Studio (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
       "sources": [
         {
           "kind": "org-records",
@@ -1425,16 +3001,83 @@
       ]
     },
     {
-      "slug": "tablecraft",
-      "name": "Tablecraft",
-      "district": "commerce",
-      "secondaryDistricts": [],
-      "tags": [
-        "Consumer",
-        "Marketing + Advertising"
+      "slug": "tideline-storage",
+      "name": "Tideline Storage",
+      "district": "climate",
+      "secondaryDistricts": [
+        "hardware"
       ],
-      "website": "https://tablecraft.example",
-      "description": "Tablecraft is an ordering and loyalty app for neighborhood restaurants.",
+      "tags": [
+        "Energy Storage",
+        "Grid"
+      ],
+      "website": "https://tideline-storage.example",
+      "description": "Tideline Storage deploys modular thermal batteries that store off-peak wind power as industrial process heat.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Bram Vermeulen",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Tessa Kowalski",
+          "title": "CTO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "energy-sustainability",
+        "hardware-iot"
+      ],
+      "servesIndustries": [
+        "manufacturing-industrial",
+        "energy-utilities"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "thermal battery",
+        "grid storage",
+        "industrial heat"
+      ],
+      "providerPitch": "Modular thermal energy storage for food and materials factories.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "tidewater-diagnostics",
+      "name": "Tidewater Diagnostics",
+      "district": "health",
+      "secondaryDistricts": [
+        "hardware"
+      ],
+      "tags": [
+        "Healthcare",
+        "Hardware"
+      ],
+      "website": "https://tidewater-diagnostics.example",
+      "description": "Tidewater Diagnostics makes a rapid saliva test for dehydration in athletes and outdoor workers.",
       "descriptionSource": {
         "kind": "org-records",
         "title": "Example data written for the portfolio-map-3d demo (fictional)",
@@ -1444,22 +3087,27 @@
       "linkedin": null,
       "founders": [],
       "leaders": [],
-      "services": [
-        "software-development",
-        "marketing-advertising",
-        "sales-cx"
-      ],
-      "servesIndustries": [
-        "hospitality-food"
-      ],
+      "services": [],
+      "servesIndustries": [],
       "businessModel": "B2B",
       "keywords": [
-        "restaurants",
-        "loyalty",
-        "online ordering"
+        "diagnostics",
+        "hydration",
+        "occupational health"
       ],
-      "providerPitch": "Ordering and loyalty for neighborhood restaurants.",
-      "connections": [],
+      "providerPitch": null,
+      "connections": [
+        {
+          "with": "coldchain-zero",
+          "kind": "customer",
+          "summary": "Tidewater Diagnostics ships temperature-sensitive lab kits in Coldchain Zero containers (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
       "sources": [
         {
           "kind": "org-records",
@@ -1469,79 +3117,323 @@
       ]
     },
     {
-      "slug": "pawprint-supply",
-      "name": "Pawprint Supply",
-      "district": "commerce",
-      "secondaryDistricts": [],
-      "tags": [
-        "Consumer",
-        "Home + Pet"
+      "slug": "underwrite-atlas",
+      "name": "Underwrite Atlas",
+      "district": "fintech",
+      "secondaryDistricts": [
+        "climate"
       ],
-      "website": "https://pawprint-supply.example",
-      "description": "Pawprint Supply delivers pet food on a schedule set by how much each pet eats.",
+      "tags": [
+        "Insurtech",
+        "Risk"
+      ],
+      "website": "https://underwrite-atlas.example",
+      "description": "Underwrite Atlas prices coastal property coverage using parcel-level flood elevation and roof resilience data.",
       "descriptionSource": {
         "kind": "org-records",
         "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
+        "retrieved": "2026-12-14"
       },
       "location": null,
       "linkedin": null,
       "founders": [
         {
-          "name": "Mia Thompson",
-          "title": "Founder",
+          "name": "Alistair Grant",
+          "title": "CEO and Co-Founder",
           "source": {
             "kind": "org-records",
             "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Camila Vargas",
+          "title": "Chief Actuary",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
           }
         }
       ],
       "leaders": [],
-      "services": [],
-      "servesIndustries": [],
-      "businessModel": "B2C",
-      "keywords": [
-        "pets",
-        "subscriptions",
-        "delivery"
+      "services": [
+        "data-analytics",
+        "finance-operations"
       ],
-      "providerPitch": null,
+      "servesIndustries": [
+        "insurance",
+        "real-estate"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "property insurance",
+        "coastal risk",
+        "actuarial"
+      ],
+      "providerPitch": "Parcel-level climate risk scoring for commercial property insurers.",
       "connections": [],
       "sources": [
         {
           "kind": "org-records",
           "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
+          "retrieved": "2026-12-14"
         }
       ]
     },
     {
-      "slug": "local-loop-events",
-      "name": "Local Loop Events",
-      "district": "commerce",
+      "slug": "vectorloom",
+      "name": "Vectorloom",
+      "district": "ai-data",
       "secondaryDistricts": [],
       "tags": [
-        "Consumer",
-        "Marketplace"
+        "AI",
+        "Developer Tools"
       ],
-      "website": "https://local-loop-events.example",
-      "description": "Local Loop Events organizes weekend makers' markets and sells booth space to local brands.",
+      "website": "https://vectorloom.example",
+      "description": "Vectorloom evaluates production LLM pipelines against domain rubrics and flags accuracy regressions before release.",
       "descriptionSource": {
         "kind": "org-records",
         "title": "Example data written for the portfolio-map-3d demo (fictional)",
-        "retrieved": "2026-10-09"
+        "retrieved": "2026-12-14"
       },
       "location": null,
       "linkedin": null,
       "founders": [
         {
-          "name": "Diego Alvarez",
-          "title": "Founder",
+          "name": "Priya Narayanan",
+          "title": "CEO and Co-Founder",
           "source": {
             "kind": "org-records",
             "title": "Example data written for the portfolio-map-3d demo (fictional)",
-            "retrieved": "2026-10-09"
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Owen Gallagher",
+          "title": "CTO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "ai-automation",
+        "software-development"
+      ],
+      "servesIndustries": [
+        "technology",
+        "enterprise",
+        "startups"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "llm evaluation",
+        "testing",
+        "observability"
+      ],
+      "providerPitch": "Automated quality and regression testing for enterprise AI teams.",
+      "connections": [],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "verbena-trials",
+      "name": "Verbena Trials",
+      "district": "health",
+      "secondaryDistricts": [
+        "ai-data"
+      ],
+      "tags": [
+        "Life Sciences",
+        "Clinical Research"
+      ],
+      "website": "https://verbena-trials.example",
+      "description": "Verbena Trials matches regional hospitals to multi-site clinical studies and automates patient eligibility screening.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Claire Beaumont",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Nikhil Subramanian",
+          "title": "Head of Data",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "healthcare-delivery",
+        "data-analytics"
+      ],
+      "servesIndustries": [
+        "healthcare",
+        "life-sciences"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "clinical trials",
+        "eligibility",
+        "biotech"
+      ],
+      "providerPitch": "Clinical trial site matching and automated screening for sponsors.",
+      "connections": [
+        {
+          "with": "clearledger-ops",
+          "kind": "customer",
+          "summary": "Verbena Trials tracks clinical screening data lineage with Clearledger Ops (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "with": "datadock",
+          "kind": "partnership",
+          "summary": "Verbena Trials and DataDock share anonymized site-readiness pipelines for research hospitals (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "watershed-iq",
+      "name": "Watershed IQ",
+      "district": "climate",
+      "secondaryDistricts": [
+        "ai-data"
+      ],
+      "tags": [
+        "Water Tech",
+        "Climate"
+      ],
+      "website": "https://watershed-iq.example",
+      "description": "Watershed IQ detects municipal pipe leaks and industrial cooling losses using acoustic flow models.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Maren Solberg",
+          "title": "CEO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        },
+        {
+          "name": "Rafael Mendoza",
+          "title": "CTO and Co-Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "leaders": [],
+      "services": [
+        "energy-sustainability",
+        "data-analytics"
+      ],
+      "servesIndustries": [
+        "energy-utilities",
+        "manufacturing-industrial",
+        "government-defense"
+      ],
+      "businessModel": "B2B",
+      "keywords": [
+        "water conservation",
+        "leak detection",
+        "municipal"
+      ],
+      "providerPitch": "Acoustic leak analytics for water utilities and industrial plants.",
+      "connections": [
+        {
+          "with": "pocket-sensor",
+          "kind": "customer",
+          "summary": "Watershed IQ embeds Pocket Sensor acoustic nodes inside municipal water mains (example connection).",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "wayfarer-pass",
+      "name": "Wayfarer Pass",
+      "district": "commerce",
+      "secondaryDistricts": [],
+      "tags": [
+        "Travel",
+        "Hospitality"
+      ],
+      "website": "https://wayfarer-pass.example",
+      "description": "Wayfarer Pass powers unified mobile ticketing and local dining perks for regional museums and boutique hotels.",
+      "descriptionSource": {
+        "kind": "org-records",
+        "title": "Example data written for the portfolio-map-3d demo (fictional)",
+        "retrieved": "2026-12-14"
+      },
+      "location": null,
+      "linkedin": null,
+      "founders": [
+        {
+          "name": "Chloe Sinclair",
+          "title": "CEO and Founder",
+          "source": {
+            "kind": "org-records",
+            "title": "Example data written for the portfolio-map-3d demo (fictional)",
+            "retrieved": "2026-12-14"
           }
         }
       ],
@@ -1551,22 +3443,23 @@
         "marketing-advertising"
       ],
       "servesIndustries": [
-        "retail-ecommerce",
-        "small-business"
+        "travel-tourism",
+        "hospitality-food",
+        "sports-entertainment"
       ],
-      "businessModel": "B2B",
+      "businessModel": "B2B2C",
       "keywords": [
-        "markets",
-        "events",
-        "local brands"
+        "destination pass",
+        "hospitality",
+        "ticketing"
       ],
-      "providerPitch": "Makers' markets and booth sales for local brands.",
+      "providerPitch": "White-label visitor passes and local perks for hotels and museums.",
       "connections": [],
       "sources": [
         {
           "kind": "org-records",
           "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
+          "retrieved": "2026-12-14"
         }
       ]
     }

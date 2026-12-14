@@ -51,13 +51,15 @@ describe("data contract", () => {
     expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" })));
   });
 
-  it("finds each company's logo file by its slug, and leaves the rest without one", () => {
-    const withLogo = COMPANIES.filter((m) => m.logo).map((m) => m.slug);
-    expect(withLogo.sort()).toEqual(["ampshare", "fernway-pay", "quietmind", "shelfmate", "signalforge", "tern-robotics"]);
+  it("finds each company's light and dark logo files by slug", () => {
+    expect(COMPANIES.length).toBeGreaterThanOrEqual(50);
+    for (const m of COMPANIES) {
+      expect(m.logo, `${m.slug} missing logo`).not.toBeNull();
+      expect(m.logoDark, `${m.slug} missing dark logo`).not.toBeNull();
+    }
     // The URL Vite serves the file at (small files inline as data URLs).
     expect(companyBySlug.get("signalforge")!.logo).toMatch(/^data:image\/svg\+xml|signalforge\.svg$/);
     expect(companyBySlug.get("shelfmate")!.logo).toMatch(/^data:image\/png|shelfmate\.png$/);
-    expect(companyBySlug.get("brightpath-care")!.logo).toBeNull();
   });
 
   it("lists a company in a district it names as secondary", () => {
@@ -96,7 +98,7 @@ describe("data contract", () => {
 
 describe("people", () => {
   it("loads every person, with a headshot or none", () => {
-    expect(PEOPLE).toHaveLength(6);
+    expect(PEOPLE).toHaveLength(10);
     for (const c of PEOPLE) {
       expect(c.name.trim()).not.toBe("");
       expect(c.title.trim()).not.toBe("");

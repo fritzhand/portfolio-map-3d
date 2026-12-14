@@ -57,13 +57,14 @@ function main() {
   }
   const opts = parseArgs(process.argv.slice(2));
   const tour = JSON.parse(readFileSync(TOUR_PATH, "utf8"));
-  const voice = tour.voice || opts.voice;
-  const speed = Number(tour.speed || opts.speed);
+  const voiceCfg = typeof tour.voice === "object" && tour.voice ? tour.voice : null;
+  const voice = voiceCfg?.voice || (typeof tour.voice === "string" ? tour.voice : opts.voice);
+  const speed = Number(voiceCfg?.speed || tour.speed || opts.speed);
   const lang = tour.lang || opts.lang;
 
   mkdirSync(OUT_DIR, { recursive: true });
-  const prev = existsSync(MANIFEST_PATH) ? JSON.parse(readFileSync(MANIFEST_PATH, "utf8")) : { tracks: {} };
-  const nextTracks = {};
+  const prev = existsSync(MANIFEST_PATH) ? JSON.parse(readFileSync(MANIFEST_PATH, "utf8")) : { takes: {} };
+  const nextTakes = {};
   let generated = 0;
 
   for (const step of tour.steps || []) {
@@ -71,10 +72,10 @@ function main() {
     if (!line) continue;
     const hash = hashLine(line, voice, speed, lang);
     const mp3 = join(OUT_DIR, `${step.id}.mp3`);
-    const cached = prev.tracks?.[step.id];
+    const cached = prev.takes?.[step.id];
 
     if (!opts.force && cached?.hash === hash && existsSync(mp3)) {
-      nextTracks[step.id] = cached;
+      nextTakes[step.id] = cached;
       continue;
     }
 
@@ -105,7 +106,7 @@ function main() {
         { stdio: ["ignore", "pipe", "inherit"] },
       );
       const seconds = probeDuration(mp3);
-      nextTracks[step.id] = { seconds, hash };
+      nextTakes[step.id] = { seconds, hash };
       generated++;
       console.log(`${seconds}s`);
     } finally {
@@ -117,10 +118,10 @@ function main() {
     engine: "kokoro-82m",
     voice,
     speed,
-    tracks: nextTracks,
+    takes: nextTakes,
   };
   writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + "\n");
-  console.log(`Tour manifest updated (${Object.keys(nextTracks).length} tracks, ${generated} generated).`);
+  console.log(`Tour manifest updated (${Object.keys(nextTakes).length} tracks, ${generated} generated).`);
 }
 
 main();

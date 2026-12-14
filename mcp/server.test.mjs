@@ -64,7 +64,7 @@ describe("the MCP server", () => {
 
   it("answers a call with JSON text", async () => {
     const status = parse(await client.callTool({ name: "get_status", arguments: {} }));
-    expect(status.counts.companies).toBe(29);
+    expect(status.counts.companies).toBe(54);
   });
 
   it("writes through the contract, and returns a refusal as the tool's error", async () => {
