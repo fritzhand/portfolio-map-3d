@@ -5,9 +5,9 @@
    - "classic" (ClassicWalk.tsx): a village world built entirely in TypeScript, with live explorers.
      No model files and no Blender, so it is the cheaper one to restyle.
 
-   Each world is its own chunk: a visit loads only the chosen one. In development, ?world=classic or
-   ?world=campus overrides the site's choice. */
-import { lazy, Suspense, useState } from "react";
+   Each world is its own chunk: a visit loads only the chosen one. Visitors can switch worlds in
+   production with the Campus | Classic toggle or via ?world=classic or ?world=campus. */
+import { lazy, Suspense, useCallback, useState } from "react";
 import { WALK_WORLD, type WalkWorldName } from "../../site";
 import { WalkBoundary, WalkFallback, hasWebGL } from "./fallback";
 import "./walk.css";
@@ -16,7 +16,7 @@ const IslandWalk = lazy(() => import("./IslandWalk"));
 const ClassicWalk = lazy(() => import("./ClassicWalk"));
 
 function chosenWorld(): WalkWorldName {
-  if (import.meta.env.DEV && typeof location !== "undefined") {
+  if (typeof location !== "undefined") {
     const w = new URLSearchParams(location.search).get("world");
     if (w === "classic" || w === "campus") return w;
   }
@@ -25,11 +25,33 @@ function chosenWorld(): WalkWorldName {
 
 export default function WalkView() {
   const [webgl] = useState(hasWebGL);
-  const [world] = useState(chosenWorld);
+  const [world, setWorld] = useState<WalkWorldName>(chosenWorld);
+
+  const pickWorld = useCallback((next: WalkWorldName) => {
+    setWorld(next);
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    if (next === WALK_WORLD) url.searchParams.delete("world");
+    else url.searchParams.set("world", next);
+    history.replaceState(null, "", url.pathname + url.search + url.hash);
+  }, []);
+
   if (!webgl) return <WalkFallback />;
   return (
     <WalkBoundary>
-      <Suspense fallback={<div className="view-loading">Loading the walkable world…</div>}>{world === "classic" ? <ClassicWalk /> : <IslandWalk />}</Suspense>
+      <div className="walk-host">
+        <Suspense fallback={<div className="view-loading">Loading the walkable world…</div>}>
+          {world === "classic" ? <ClassicWalk key="classic" /> : <IslandWalk key="campus" />}
+        </Suspense>
+        <div className="walk-world-switch" role="group" aria-label="Walk world">
+          <button type="button" className="walk-world-btn" aria-pressed={world === "campus"} onClick={() => pickWorld("campus")}>
+            Campus
+          </button>
+          <button type="button" className="walk-world-btn" aria-pressed={world === "classic"} onClick={() => pickWorld("classic")}>
+            Classic
+          </button>
+        </div>
+      </div>
     </WalkBoundary>
   );
 }

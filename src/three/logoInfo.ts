@@ -117,15 +117,22 @@ export function measureImage(img: HTMLImageElement, override?: LogoInfo["plate"]
   return { w: plate === "self" ? W : crop.w, h: plate === "self" ? H : crop.h, plate, bg: plate === "self" ? measured.bg ?? "#ffffff" : null, crop: plate === "self" ? { x: 0, y: 0, w: W, h: H } : crop };
 }
 
+/** The logo URL to draw for a company in a given theme (falls back to `c.logo`). */
+export function logoSrcFor(c: Company, theme: "light" | "dark" = "light"): string | null {
+  if (theme === "dark" && c.logoDark) return c.logoDark;
+  return c.logo;
+}
+
 /** A company's logo image and its measurements (null when it has no logo or the file fails to load). */
-export function companyLogo(c: Company): Promise<{ img: HTMLImageElement; info: LogoInfo } | null> {
-  if (!c.logo) return Promise.resolve(null);
-  const src = c.logo;
+export function companyLogo(c: Company, theme: "light" | "dark" = "light"): Promise<{ img: HTMLImageElement; info: LogoInfo } | null> {
+  const src = logoSrcFor(c, theme);
+  if (!src) return Promise.resolve(null);
+  const isDarkCut = theme === "dark" && !!c.logoDark && src === c.logoDark;
   return loadImage(src).then((img) => {
     if (!img) return null;
     let p = infos.get(src);
     if (!p) {
-      p = Promise.resolve(measureImage(img, c.logoPlate));
+      p = Promise.resolve(measureImage(img, isDarkCut ? "dark" : c.logoPlate));
       infos.set(src, p);
     }
     return p.then((info) => (info ? { img, info } : null));

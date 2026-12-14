@@ -55,7 +55,8 @@ export function atmosphereTexture(): THREE.CanvasTexture {
 export interface CoreColors {
   ink: string;
   teal: string;
-  paper: string;
+  disc: string;
+  dark: boolean;
 }
 
 /** The organization's name on up to two lines, split at the space nearest the middle. */
@@ -102,7 +103,7 @@ export function coreTexture(colors: CoreColors): THREE.CanvasTexture {
     ctx.beginPath();
     ctx.arc(cx, cy, R + 7, 0, Math.PI * 2);
     ctx.fill();
-    ctx.fillStyle = colors.paper;
+    ctx.fillStyle = colors.disc;
     ctx.beginPath();
     ctx.arc(cx, cy, R, 0, Math.PI * 2);
     ctx.fill();
@@ -124,7 +125,7 @@ export function coreTexture(colors: CoreColors): THREE.CanvasTexture {
     texture.needsUpdate = true;
   };
   paint(null);
-  const src = siteFile(SITE.org.logo);
+  const src = siteFile(colors.dark ? SITE.org.logoOnDark ?? SITE.org.logo : SITE.org.logo);
   const fonts = document.fonts?.ready ?? Promise.resolve();
   if (src) {
     const img = new Image();

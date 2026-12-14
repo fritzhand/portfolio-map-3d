@@ -36,6 +36,8 @@
   /* The one ring color of every person badge (3D badges and DOM headshots). Neutral on purpose:
      people belong to no industry, so it is not a district color. */
   --person: #3b4a5a;
+  /* Dark plate behind company logos in the dark theme (matches BADGE_SKIN.dark.plate in logoTexture.ts). */
+  --logo-plate-dark: #1b222b;
 }
 
 :root,
@@ -206,12 +208,53 @@
   --scene-awning: #d9604b;
   --scene-flag: #e9a23b;
   --scene-person: #6f8296; /* the walk world's People area: its ground ring, landmark, arch and pin heads (a lighter tint of --person, which the badge rings keep) */
+  --live: #1f9a3a;             /* live-explorers status dot */
+}
+
+/* ---- the globe's stage, per theme (src/views/mindmap/palette.ts reads these) ---- */
+:root,
+:root[data-theme="light"] {
   --mindmap-bg-top: #f7fafb;
   --mindmap-bg-bottom: #e4eef2;
+  --mindmap-paper: #f7fafb;      /* dimmed badges fade toward it */
+  --mindmap-fade-max: 0.24;      /* dimming.ts: FADE_MAX.light */
+  --mindmap-disc: #ffffff;       /* the core's disc behind the org logo */
+  --mindmap-ink: #1d1f24;
   --mindmap-line: #9aa9b4;
   --mindmap-provider: #eda100; /* potential fit: companies who could serve the selected one */
   --mindmap-client: #2a78d6;   /* potential fit: companies the selected one could serve */
   --mindmap-person-glass: #c3dbe2; /* the people globe's glass tint (one even tint, no regions) */
   --mindmap-person-stem: #8a98a6;  /* stems and surface pins under the people's badges */
-  --live: #1f9a3a;             /* live-explorers status dot */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --mindmap-bg-top: #131a22;
+    --mindmap-bg-bottom: #090c10;
+    --mindmap-paper: #0d1116;
+    --mindmap-fade-max: 0.6;
+    --mindmap-disc: #151a21;
+    --mindmap-ink: #eef2f5;
+    --mindmap-line: #6b7a87;
+    --mindmap-documented: #5cc8d8; /* 9.6:1 on the dark stage */
+    --mindmap-provider: #f2b233;   /* 10.1:1 */
+    --mindmap-client: #6aa6f2;     /* 7.5:1 */
+    --mindmap-person-glass: #4d5d6d;
+    --mindmap-person-stem: #8e9aa8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --mindmap-bg-top: #131a22;
+  --mindmap-bg-bottom: #090c10;
+  --mindmap-paper: #0d1116;
+  --mindmap-fade-max: 0.6;
+  --mindmap-disc: #151a21;
+  --mindmap-ink: #eef2f5;
+  --mindmap-line: #6b7a87;
+  --mindmap-documented: #5cc8d8;
+  --mindmap-provider: #f2b233;
+  --mindmap-client: #6aa6f2;
+  --mindmap-person-glass: #4d5d6d;
+  --mindmap-person-stem: #8e9aa8;
 }

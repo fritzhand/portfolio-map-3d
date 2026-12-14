@@ -21,7 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <!--__SITE_THEME__-->
     <script>
-      try { var t = localStorage.getItem("portfolio-map-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
+      try { var q = new URLSearchParams(location.search).get("theme"); var t = (q === "dark" || q === "light") ? q : localStorage.getItem("portfolio-map-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
     </script>
   </head>
   <body>

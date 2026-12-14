@@ -41,7 +41,7 @@ describe("the builder's tools", () => {
   it("get_status reports the example, its counts and what to do next", async () => {
     const s = await call("get_status", {});
     expect(s.example).toBe(true);
-    expect(s.counts).toMatchObject({ districts: 6, companies: 29 });
+    expect(s.counts).toMatchObject({ districts: 6, companies: 54 });
     expect(s.validation.ok).toBe(true);
     expect(s.next[0]).toMatch(/create_site/);
     expect(s.walkWorld).toBe("campus");
@@ -143,7 +143,7 @@ describe("import_companies_csv", () => {
     const r = await call("import_companies_csv", { path, source: { kind: "org-records", title: "Acme's records, exported 2026-10-10" } });
     expect(r).toMatchObject({ imported: 2, created: ["northwind-labs"], updated: [first.slug] });
     expect(companies().find((c) => c.slug === "northwind-labs").sources[0]).toEqual({ kind: "org-records", title: "Acme's records, exported 2026-10-10", retrieved: today });
-    expect(companies().length).toBe(30);
+    expect(companies().length).toBe(55);
   });
 
   it("stops at a phone number, naming the row, and writes nothing", async () => {
@@ -178,7 +178,7 @@ describe("import_companies", () => {
     const c = companies().find((x) => x.slug === "northwind-labs");
     expect(c).toMatchObject({ district: "hardware", website: "https://northwind.example", tags: ["robots", "farms"], location: null, sources: [{ ...SOURCE, retrieved: today }] });
     expect(c.founders.map((f) => [f.name, f.title])).toEqual([["Ana Ruiz", "CEO and Co-Founder"], ["Li Wei", "Founder"]]);
-    expect(companies().length).toBe(30);
+    expect(companies().length).toBe(55);
   });
 
   it("previews with dryRun: what it would create and change, and writes nothing", async () => {
@@ -223,8 +223,8 @@ describe("import_companies", () => {
     const kept = companies().filter((c) => withLogos.has(c.slug)).map((c) => ({ slug: c.slug, name: c.name, district: c.district }));
     const rows = [...kept, { name: "Northwind Labs", district: "hardware" }];
     const r = await call("import_companies", { rows, source: SOURCE, mode: "replace", dryRun: true });
-    expect(r.counts).toMatchObject({ created: 1, removed: 29 - kept.length });
-    expect(r.removed.length).toBe(29 - kept.length);
+    expect(r.counts).toMatchObject({ created: 1, removed: 54 - kept.length });
+    expect(r.removed.length).toBe(54 - kept.length);
     expect(companyFile()).toBe(before);
     await expect(call("import_companies", { rows, source: SOURCE, mode: "replace" })).rejects.toThrow(/confirm/);
   });

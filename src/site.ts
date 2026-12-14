@@ -55,6 +55,14 @@ export interface SiteConfig {
     /** The brand's dark ink: text on light plates, the dark badge plate. */
     ink: string;
   };
+  /** Optional background music (off until the visitor toggles it; ducks under guided tour narration). */
+  music?: {
+    src: string;
+    title: string;
+    artist: string;
+    license: string;
+    url?: string;
+  } | null;
   live: {
     /** Live explorers in the walk world (Supabase Realtime; the classic world only). Off unless the site turns it on. */
     enabled: boolean;

@@ -23,37 +23,83 @@
       ]
     },
     {
-      "slug": "marcus-oyelaran",
-      "name": "Marcus Oyelaran",
-      "title": "Go-to-Market Coach",
-      "summary": "I work with founders on their first sales hires, pricing and the sales process that gets them to repeatable revenue.",
+      "slug": "claire-henderson",
+      "name": "Claire Henderson",
+      "title": "Hardware & Supply Chain Coach",
+      "summary": "I work with physical-product founders on design for manufacturing, contract factories, and unit economics.",
       "bio": [
-        "I work with founders on their first sales hires, pricing and the sales process that gets them to repeatable revenue.",
+        "I work with physical-product founders on design for manufacturing, contract factories, and unit economics.",
         "This is example text for the portfolio-map-3d demo. The person is fictional."
       ],
       "linkedin": null,
       "focusAreas": [
-        "sales-cx"
+        "hardware-iot",
+        "logistics-supply-chain"
       ],
       "sources": [
         {
           "kind": "org-records",
           "title": "Example data written for the portfolio-map-3d demo (fictional)",
-          "retrieved": "2026-10-09"
+          "retrieved": "2026-12-14"
         }
       ]
     },
     {
-      "slug": "renee-castillo",
-      "name": "Renée Castillo",
-      "title": "Product Coach",
-      "summary": "I help teams decide what to build next by talking to customers and testing small versions first.",
+      "slug": "david-kaufman",
+      "name": "David Kaufman",
+      "title": "Legal & IP Coach",
+      "summary": "I help founders navigate commercial contracts, data privacy terms, and patent strategy without slowing deals down.",
       "bio": [
-        "I help teams decide what to build next by talking to customers and testing small versions first.",
+        "I help founders navigate commercial contracts, data privacy terms, and patent strategy without slowing deals down.",
         "This is example text for the portfolio-map-3d demo. The person is fictional."
       ],
       "linkedin": null,
-      "focusAreas": [],
+      "focusAreas": [
+        "legal-compliance"
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "elena-ostrowski",
+      "name": "Elena Ostrowski",
+      "title": "Design & Brand Coach",
+      "summary": "I help early teams sharpen their positioning, interface design, and visual identity before launch.",
+      "bio": [
+        "I help early teams sharpen their positioning, interface design, and visual identity before launch.",
+        "This is example text for the portfolio-map-3d demo. The person is fictional."
+      ],
+      "linkedin": null,
+      "focusAreas": [
+        "marketing-advertising",
+        "media-content"
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "grace-whitfield",
+      "name": "Grace Whitfield",
+      "title": "People & Culture Coach",
+      "summary": "I help founders write their first job descriptions, set up hiring and build a team that stays.",
+      "bio": [
+        "I help founders write their first job descriptions, set up hiring and build a team that stays.",
+        "This is example text for the portfolio-map-3d demo. The person is fictional."
+      ],
+      "linkedin": null,
+      "focusAreas": [
+        "hr-recruiting"
+      ],
       "sources": [
         {
           "kind": "org-records",
@@ -84,18 +130,59 @@
       ]
     },
     {
-      "slug": "grace-whitfield",
-      "name": "Grace Whitfield",
-      "title": "People & Culture Coach",
-      "summary": "I help founders write their first job descriptions, set up hiring and build a team that stays.",
+      "slug": "kofi-mensah-boateng",
+      "name": "Kofi Mensah-Boateng",
+      "title": "AI & Data Strategy Coach",
+      "summary": "I advise founders on data pipelines, model evaluation, and shipping AI features customers trust.",
       "bio": [
-        "I help founders write their first job descriptions, set up hiring and build a team that stays.",
+        "I advise founders on data pipelines, model evaluation, and shipping AI features customers trust.",
         "This is example text for the portfolio-map-3d demo. The person is fictional."
       ],
       "linkedin": null,
       "focusAreas": [
-        "hr-recruiting"
+        "ai-automation",
+        "data-analytics"
       ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "marcus-oyelaran",
+      "name": "Marcus Oyelaran",
+      "title": "Go-to-Market Coach",
+      "summary": "I work with founders on their first sales hires, pricing and the sales process that gets them to repeatable revenue.",
+      "bio": [
+        "I work with founders on their first sales hires, pricing and the sales process that gets them to repeatable revenue.",
+        "This is example text for the portfolio-map-3d demo. The person is fictional."
+      ],
+      "linkedin": null,
+      "focusAreas": [
+        "sales-cx"
+      ],
+      "sources": [
+        {
+          "kind": "org-records",
+          "title": "Example data written for the portfolio-map-3d demo (fictional)",
+          "retrieved": "2026-10-09"
+        }
+      ]
+    },
+    {
+      "slug": "renee-castillo",
+      "name": "Ren\u00e9e Castillo",
+      "title": "Product Coach",
+      "summary": "I help teams decide what to build next by talking to customers and testing small versions first.",
+      "bio": [
+        "I help teams decide what to build next by talking to customers and testing small versions first.",
+        "This is example text for the portfolio-map-3d demo. The person is fictional."
+      ],
+      "linkedin": null,
+      "focusAreas": [],
       "sources": [
         {
           "kind": "org-records",

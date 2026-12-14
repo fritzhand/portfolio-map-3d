@@ -56,14 +56,15 @@ describe("validateSite", () => {
 
   it("fails an email address in a description", () => {
     const errors = errorsAfter("data/companies.json", (d) => (company(d, "signalforge").description = "Signalforge answers at hello@signalforge.example."));
-    expect(errors).toEqual(['data/companies.json.companies[5].description: looks like it holds an email address (never shipped)']);
+    expect(errors).toHaveLength(1);
+    expect(errors[0]).toMatch(/^data\/companies\.json\.companies\[\d+\]\.description: looks like it holds an email address \(never shipped\)$/);
   });
 
   it("fails a phone number or a home address in any string", () => {
     expect(errorsAfter("data/people.json", (d) => (d.people[0].bio = ["Call me at (813) 555-0100."]))).toEqual(["data/people.json.people[0].bio[0]: looks like it holds a phone number (never shipped)"]);
-    expect(errorsAfter("data/companies.json", (d) => (company(d, "ledgerly").location = "545 Main St Unit 2210"))).toEqual([
-      "data/companies.json.companies[19].location: looks like a street address with a unit number (never shipped)",
-    ]);
+    const addrErrors = errorsAfter("data/companies.json", (d) => (company(d, "ledgerly").location = "545 Main St Unit 2210"));
+    expect(addrErrors).toHaveLength(1);
+    expect(addrErrors[0]).toMatch(/^data\/companies\.json\.companies\[\d+\]\.location: looks like a street address with a unit number \(never shipped\)$/);
   });
 
   it("fails a company in a district the taxonomy does not have", () => {

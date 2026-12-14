@@ -1,0 +1,162 @@
+{
+  "title": "Tour the Example Collective Map",
+  "lede": "A 70-second guided walkthrough of fifty-four fictional startups, ten coaches, and three ways to explore a community in 3D.",
+  "voice": {
+    "engine": "kokoro-82m",
+    "voice": "af_heart",
+    "speed": 1.03
+  },
+  "chapters": [
+    {
+      "id": "globe",
+      "title": "1. The 3D Globe"
+    },
+    {
+      "id": "connect",
+      "title": "2. Connections & Providers"
+    },
+    {
+      "id": "explore",
+      "title": "3. Walk, Coaches & Directory"
+    }
+  ],
+  "steps": [
+    {
+      "id": "welcome",
+      "chapter": "globe",
+      "title": "Fifty-four companies on one globe",
+      "say": "Welcome to Example Collective, a fictional startup community built with portfolio-map-3d. Every logo on this turning globe is a company, grouped into six industry districts.",
+      "spot": "globe",
+      "scene": {
+        "view": "mindmap",
+        "roster": "companies",
+        "panel": null,
+        "company": null,
+        "district": null,
+        "theme": "light"
+      }
+    },
+    {
+      "id": "dark-mode",
+      "chapter": "globe",
+      "title": "Built for dark mode",
+      "say": "Switch to dark mode anytime from the top bar or Menu. Every logo automatically swaps to a dark-mode cut on a high-contrast plate, and the connection arcs glow clearly against the midnight globe.",
+      "spot": "theme",
+      "scene": {
+        "view": "mindmap",
+        "roster": "companies",
+        "panel": null,
+        "company": null,
+        "district": "ai-data",
+        "theme": "dark"
+      },
+      "district": "ai-data"
+    },
+    {
+      "id": "company-connections",
+      "chapter": "connect",
+      "title": "Real connections and warm introductions",
+      "say": "Select any company like Signalforge to spin it to the front. Solid teal arcs show documented partnerships and customers, while dashed lines highlight potential introductions based on what each company provides and buys.",
+      "spot": "sheet",
+      "scene": {
+        "view": "mindmap",
+        "roster": "companies",
+        "panel": null,
+        "company": "signalforge",
+        "theme": "dark"
+      },
+      "company": "signalforge"
+    },
+    {
+      "id": "provider-finder",
+      "chapter": "connect",
+      "title": "Find a provider inside the community",
+      "say": "Need a specific service? Open Find a Provider to filter the entire community by capability and industry served. Matching logos stay lit on the globe while everything else steps back.",
+      "spot": "panel",
+      "scene": {
+        "view": "mindmap",
+        "roster": "companies",
+        "panel": "finder",
+        "company": null,
+        "theme": "light"
+      }
+    },
+    {
+      "id": "districts-index",
+      "chapter": "connect",
+      "title": "Jump to any district",
+      "say": "Use the Districts drawer or the search bar to hop straight to Health, AI and Data, Climate, Fintech, Hardware, or Commerce.",
+      "spot": "panel",
+      "scene": {
+        "view": "mindmap",
+        "roster": "companies",
+        "panel": "districts",
+        "company": null,
+        "district": "climate",
+        "theme": "light"
+      },
+      "district": "climate"
+    },
+    {
+      "id": "coaches-globe",
+      "chapter": "explore",
+      "title": "A dedicated globe for coaches",
+      "say": "Communities are people, too. Flip the top toggle to meet Example Collective's ten coaches on their own globe, kept separate from company links by design.",
+      "spot": "globe-switch",
+      "scene": {
+        "view": "mindmap",
+        "roster": "people",
+        "panel": null,
+        "person": "ada-lindqvist",
+        "theme": "light"
+      }
+    },
+    {
+      "id": "walk-campus",
+      "chapter": "explore",
+      "title": "Walk the 3D campus island",
+      "say": "Switch to Walk view to explore the same community on foot across a sunlit campus island, complete with district landmarks, directional signposts, and a Campus or Classic world toggle.",
+      "spot": "view-walk",
+      "scene": {
+        "view": "walk",
+        "roster": "companies",
+        "panel": null,
+        "company": null,
+        "theme": "light"
+      }
+    },
+    {
+      "id": "list-directory",
+      "chapter": "explore",
+      "title": "Fast searchable directory",
+      "say": "Prefer a classic view or keyboard navigation? The List view puts every company and coach into a fast, filterable directory with the same detail sheet.",
+      "spot": "view-list",
+      "scene": {
+        "view": "list",
+        "roster": "companies",
+        "panel": null,
+        "company": null,
+        "theme": "light"
+      }
+    },
+    {
+      "id": "nexus-closing",
+      "chapter": "explore",
+      "title": "Connected to The Nexus",
+      "say": "Every map built with this open-source framework can join The Nexus, a federated constellation of communities. Open the Menu anytime to switch views, toggle themes, or travel the network.",
+      "spot": "menu",
+      "scene": {
+        "view": "mindmap",
+        "roster": "companies",
+        "panel": null,
+        "company": null,
+        "district": null,
+        "theme": "dark"
+      },
+      "link": {
+        "href": "https://wearenexus.xyz",
+        "label": "Explore The Nexus"
+      }
+    }
+  ]
+}

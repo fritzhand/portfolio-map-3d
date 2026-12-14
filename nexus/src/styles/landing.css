@@ -716,3 +716,55 @@ a.world-pill-button {
   #content .count-metric { gap: calc(8 * var(--desktop-unit)); }
   #content .code pre { padding: calc(12 * var(--desktop-unit)) calc(96 * var(--desktop-unit)) calc(12 * var(--desktop-unit)) calc(16 * var(--desktop-unit)); }
 }
+
+/* ---------- Three ways in (Example showcase) ---------- */
+.ways-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.way-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface) 76%, transparent);
+}
+.way-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  color: var(--text);
+}
+.way-card h3 {
+  margin: 4px 0 0;
+  color: var(--text);
+  font: 500 var(--text-body) / var(--line-body) var(--heading);
+}
+.way-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font: var(--type-body);
+}
+.way-link {
+  margin-top: auto;
+  padding-top: 6px;
+  min-height: var(--touch);
+  font: var(--type-detail);
+}
+@media (max-width: 899px) {
+  .ways-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

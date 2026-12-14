@@ -18,6 +18,7 @@ function bySlug(files: Record<string, unknown>): Map<string, string> {
 }
 
 const LOGOS = bySlug(import.meta.glob("../../site/logos/*.{svg,png,webp,jpg,jpeg}", { eager: true, query: "?url", import: "default" }));
+const LOGOS_DARK = bySlug(import.meta.glob("../../site/logos-dark/*.{svg,png,webp,jpg,jpeg}", { eager: true, query: "?url", import: "default" }));
 const HEADSHOTS = bySlug(import.meta.glob("../../site/people/*.{webp,png,jpg,jpeg}", { eager: true, query: "?url", import: "default" }));
 const BRAND = new Map(
   Object.entries(import.meta.glob("../../site/brand/*.{svg,png,webp,jpg,jpeg}", { eager: true, query: "?url", import: "default" }) as Record<string, string>).map(([path, url]) => [
@@ -31,12 +32,12 @@ export function siteFile(path: string | null): string | null {
   return path ? BRAND.get(path) ?? null : null;
 }
 
-type CompanyRecord = Omit<Company, "logo">;
+type CompanyRecord = Omit<Company, "logo" | "logoDark">;
 type PersonRecord = Omit<Person, "headshot">;
 
 const byName = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name, "en", { sensitivity: "base" });
 
-export const COMPANIES: Company[] = (companiesFile.companies as unknown as CompanyRecord[]).map((c) => ({ ...c, logo: LOGOS.get(c.slug) ?? null })).sort(byName);
+export const COMPANIES: Company[] = (companiesFile.companies as unknown as CompanyRecord[]).map((c) => ({ ...c, logo: LOGOS.get(c.slug) ?? null, logoDark: LOGOS_DARK.get(c.slug) ?? null })).sort(byName);
 
 /** A person's name without a leading honorific ("Dr. Ana Ruiz" -> "Ana Ruiz"), for sorting and initials. */
 export const withoutHonorific = (name: string) => name.replace(/^\s*(dr|mr|mrs|ms|prof)\.?\s+/i, "");

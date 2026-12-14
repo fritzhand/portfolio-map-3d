@@ -92,9 +92,13 @@ describe("WHITE_GLOVE", () => {
 });
 
 describe("PROMO_VIDEO", () => {
-  it("is off, or names https files, a length and a caption", () => {
+  it("is off, or names https or public/ promo files, a length and a caption", () => {
     if (!PROMO_VIDEO) return;
-    for (const url of [PROMO_VIDEO.src, PROMO_VIDEO.poster, ...(PROMO_VIDEO.portrait ? [PROMO_VIDEO.portrait] : [])]) expect(isHttpsUrl(url), url).toBe(true);
+    for (const url of [PROMO_VIDEO.src, PROMO_VIDEO.poster, ...(PROMO_VIDEO.portrait ? [PROMO_VIDEO.portrait] : [])]) {
+      const okLocal = /^[a-z0-9][a-z0-9._/-]*$/.test(url) && !url.includes("..");
+      expect(isHttpsUrl(url) || okLocal, url).toBe(true);
+      if (okLocal) expect(readFileSync(new URL(`../public/${url}`, import.meta.url)).length, url).toBeGreaterThan(0);
+    }
     expect(PROMO_VIDEO.src).toMatch(/\.mp4$/);
     expect(Number.isInteger(PROMO_VIDEO.seconds) && PROMO_VIDEO.seconds > 0).toBe(true);
     expect(PROMO_VIDEO.caption.trim()).not.toBe("");

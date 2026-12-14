@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { EMPHASIS, badgeDim, dimmedContrast, emphasisOf, luminance } from "./dimming";
+import { readFileSync } from "node:fs";
+import { BADGE_SKIN } from "../../three/logoTexture";
+import { EMPHASIS, FADE_MAX, badgeDim, dimmedContrast, emphasisOf, luminance } from "./dimming";
 
 const INK = luminance("#1d1f24");
 const WHITE = luminance("#ffffff");
@@ -55,5 +57,27 @@ describe("badgeDim", () => {
     };
     expect(old(EMPHASIS.miss)).toBeLessThan(2);
     expect(dimmedContrast(EMPHASIS.miss, INK, WHITE, PAPER, PAPER)).toBeGreaterThan(old(EMPHASIS.miss) * 1.5);
+  });
+});
+
+describe("badgeDim on the dark stage", () => {
+  const DARK_PAPER = luminance("#0d1116");
+  const DARK_GLASS = luminance("#1a222b");
+  const D = FADE_MAX.dark;
+
+  it("keeps a dimmed logo on the dark plate at 3:1 or better, down to the darkest lifted ink", () => {
+    const plate = luminance(BADGE_SKIN.dark.plate);
+    const lifted = 0.3;
+    for (const e of Object.values(EMPHASIS)) {
+      expect(dimmedContrast(e, lifted, plate, DARK_PAPER, DARK_GLASS, D)).toBeGreaterThanOrEqual(3);
+      expect(dimmedContrast(e, luminance(BADGE_SKIN.dark.text), plate, DARK_PAPER, DARK_GLASS, D)).toBeGreaterThanOrEqual(4.5);
+    }
+  });
+
+  it("draws the same dark plate on the globe as in tokens.css", () => {
+    const css = readFileSync(new URL("../../styles/tokens.css", import.meta.url), "utf8");
+    expect(css).toContain(`--logo-plate-dark: ${BADGE_SKIN.dark.plate};`);
+    expect(css).toContain(`--mindmap-fade-max: ${FADE_MAX.light};`);
+    expect(css).toContain(`--mindmap-fade-max: ${FADE_MAX.dark};`);
   });
 });

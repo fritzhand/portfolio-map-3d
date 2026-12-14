@@ -69,7 +69,8 @@ import {
 import { useEffect, useState } from "react";
 import { districtBySlug, initials, personInitials } from "../data/catalog";
 import type { Company, DistrictSlug, LogoInfo, Person } from "../data/types";
-import { companyLogo } from "../three/logoInfo";
+import { useThemeInEffect } from "../state/theme";
+import { companyLogo, logoSrcFor } from "../three/logoInfo";
 
 /** The icons a district may name in site/taxonomy.json (`icon`), by lucide name. bits.test.ts fails on a district whose icon is not here. */
 export const DISTRICT_ICONS: Record<string, LucideIcon> = {
@@ -165,36 +166,47 @@ export function DistrictChip({ slug, short = false, onClick }: { slug: DistrictS
 }
 
 /** A company's logo measurements once its image has loaded (null until then, or when it has none). */
-function useLogoInfo(company: Company): LogoInfo | null {
+function useLogoInfo(company: Company, theme: "light" | "dark"): LogoInfo | null {
   const [info, setInfo] = useState<LogoInfo | null>(null);
   useEffect(() => {
     let live = true;
     setInfo(null);
-    companyLogo(company).then((l) => live && setInfo(l?.info ?? null));
+    companyLogo(company, theme).then((l) => live && setInfo(l?.info ?? null));
     return () => {
       live = false;
     };
-  }, [company]);
+  }, [company, theme]);
   return info;
 }
 
 /** The company's logo on its plate, or a monogram in the district color. */
 export function LogoThumb({ company, size = 44 }: { company: Company; size?: number }) {
+  const theme = useThemeInEffect();
   const d = districtBySlug.get(company.district)!;
-  const info = useLogoInfo(company);
-  if (!company.logo) {
+  const info = useLogoInfo(company, theme);
+  const src = logoSrcFor(company, theme);
+  if (!src) {
     return (
       <span className="logo-thumb logo-thumb-mono" style={{ width: size * 1.6, height: size, background: d.color }} aria-hidden="true">
         {initials(company.name)}
       </span>
     );
   }
-  const bg = info?.plate === "dark" ? "var(--brand-ink)" : info?.plate === "self" ? info.bg ?? "#fff" : "#fff";
+  const darkPlate = theme === "dark" && (!!company.logoDark || info?.plate === "dark");
+  const bg = darkPlate
+    ? "var(--logo-plate-dark)"
+    : info?.plate === "dark"
+      ? "var(--brand-ink)"
+      : info?.plate === "self"
+        ? info.bg ?? "#fff"
+        : theme === "dark"
+          ? "#eef2f5"
+          : "#fff";
   // Opaque ("self") logos carry their own background, so they fill the frame edge to edge.
   const compact = !!info && info.plate !== "self" && info.w / info.h < 1.6;
   return (
     <span className={`logo-thumb ${compact ? "is-compact" : ""}`} style={{ width: size * 1.6, height: size, background: bg, borderColor: d.color }} aria-hidden="true">
-      <img src={company.logo} alt="" loading="lazy" decoding="async" />
+      <img src={src} alt="" loading="lazy" decoding="async" />
     </span>
   );
 }

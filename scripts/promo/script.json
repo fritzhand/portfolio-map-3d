@@ -1,0 +1,187 @@
+{
+  "voice": {
+    "engine": "kokoro-82m",
+    "voice": "af_heart",
+    "speed": 1.04
+  },
+  "music": "nexus/public/music/ai-signal.mp3",
+  "productions": {
+    "flagship": {
+      "title": "The Nexus \u2014 Portfolio Map 3D",
+      "formats": [
+        "16x9",
+        "9x16"
+      ],
+      "beats": [
+        {
+          "id": "flag-01-hook",
+          "clip": "nexus-universe",
+          "eyebrow": "THE NEXUS",
+          "headline": "Directories don't have to be spreadsheets.",
+          "sub": "An open-source universe of 3D community maps.",
+          "say": "Community directories don't have to be flat spreadsheets. Welcome to The Nexus, an open-source universe of interactive 3D maps."
+        },
+        {
+          "id": "flag-02-globe",
+          "clip": "dark-globe",
+          "eyebrow": "3D GLOBE \u00b7 DARK MODE",
+          "headline": "Every logo. Every district. Real connections.",
+          "sub": "54 companies \u00b7 automatic dark-mode logo plates \u00b7 live partnership arcs",
+          "say": "Open any map and every company orbits by industry district, with automatic dark-mode logo plates, documented partnerships, and warm-introduction suggestions."
+        },
+        {
+          "id": "flag-03-walk",
+          "clip": "campus-walk",
+          "eyebrow": "WALKABLE 3D WORLD",
+          "headline": "Walk the campus on foot.",
+          "sub": "Campus Island & Classic Village \u00b7 switch worlds anytime",
+          "say": "Switch to Walk view and step straight onto a sunlit 3D campus island, complete with district landmarks, directional signs, and custom Blender worlds."
+        },
+        {
+          "id": "flag-04-tools",
+          "clip": "directory-menu",
+          "eyebrow": "SEARCH \u00b7 MENU \u00b7 GUIDED TOUR",
+          "headline": "Provider Finder, Coaches & Narrated Tour.",
+          "sub": "Fast directory \u00b7 unified Menu \u00b7 zero-bloat accessibility",
+          "say": "Filter providers by service, explore a separate Coaches globe, browse the fast directory, or launch a narrated guided tour from one clean Menu."
+        },
+        {
+          "id": "flag-05-mcp",
+          "clip": "nexus-landing",
+          "eyebrow": "OPEN SOURCE \u00b7 MIT LICENSE",
+          "headline": "Build yours in minutes with AI.",
+          "sub": "Import from CSV, HubSpot, Airtable, Notion, or Sheets via MCP",
+          "say": "Connect your CRM or spreadsheet through the built-in MCP server, publish on your own domain, and join The Nexus constellation."
+        },
+        {
+          "id": "flag-06-outro",
+          "clip": "nexus-universe",
+          "eyebrow": "WEARENEXUS.XYZ",
+          "headline": "Explore the universe.",
+          "sub": "MIT open source \u00b7 github.com/fritzhand/portfolio-map-3d",
+          "say": "Explore the live network and try the example world today at wearenexus.xyz."
+        }
+      ]
+    },
+    "reel-01-trailer": {
+      "title": "Reel 1 \u2014 The Nexus Trailer",
+      "formats": [
+        "9x16"
+      ],
+      "beats": [
+        {
+          "id": "r1-01",
+          "clip": "nexus-universe",
+          "eyebrow": "THE NEXUS",
+          "headline": "Stop hiding your community in a spreadsheet.",
+          "sub": "7 live maps \u00b7 1,100+ companies",
+          "say": "Stop hiding your startup community inside a boring spreadsheet."
+        },
+        {
+          "id": "r1-02",
+          "clip": "dark-globe",
+          "eyebrow": "PORTFOLIO MAP 3D",
+          "headline": "Turn your roster into a living 3D globe.",
+          "sub": "Dark mode \u00b7 partnership arcs \u00b7 warm intros",
+          "say": "With portfolio-map-3d, every company orbits by district, with glowing dark-mode logos and real partnership arcs."
+        },
+        {
+          "id": "r1-03",
+          "clip": "campus-walk",
+          "eyebrow": "WALKABLE CAMPUS",
+          "headline": "Or walk the entire community on foot.",
+          "sub": "Sunlit 3D island \u00b7 custom landmarks",
+          "say": "Flip one switch to walk the entire community on foot across a 3D campus island."
+        },
+        {
+          "id": "r1-04",
+          "clip": "nexus-universe",
+          "eyebrow": "100% OPEN SOURCE",
+          "headline": "Try the live map at wearenexus.xyz",
+          "sub": "MIT licensed \u00b7 free to fork & join",
+          "say": "It's completely open source. Explore the live network right now at wearenexus.xyz."
+        }
+      ]
+    },
+    "reel-02-three-ways-in": {
+      "title": "Reel 2 \u2014 One Map, Three Ways In",
+      "formats": [
+        "9x16"
+      ],
+      "beats": [
+        {
+          "id": "r2-01",
+          "clip": "dark-globe",
+          "eyebrow": "WAY 1 \u00b7 THE 3D GLOBE",
+          "headline": "One map. Three ways in.",
+          "sub": "Every logo \u00b7 every district \u00b7 light & dark mode",
+          "say": "Every map built with Nexus gives visitors three synchronized ways to explore. First, the 3D globe, where districts and connections come alive in light or dark mode."
+        },
+        {
+          "id": "r2-02",
+          "clip": "campus-walk",
+          "eyebrow": "WAY 2 \u00b7 WALK THE WORLD",
+          "headline": "Step inside on foot.",
+          "sub": "Campus Island \u00b7 Classic Village \u00b7 Expo Halls",
+          "say": "Second, Walk view. Wander a 3D campus island, switch to Classic Village, or even drop in your own custom Blender expo hall."
+        },
+        {
+          "id": "r2-03",
+          "clip": "directory-menu",
+          "eyebrow": "WAY 3 \u00b7 DIRECTORY & MENU",
+          "headline": "Fast search, Provider Finder & Guided Tour.",
+          "sub": "Unified Menu pill on desktop and mobile",
+          "say": "Third, a fast searchable directory with Provider Finder, Coaches, and a narrated guided tour tucked inside one sleek Menu."
+        },
+        {
+          "id": "r2-04",
+          "clip": "nexus-landing",
+          "eyebrow": "TRY IT LIVE",
+          "headline": "wearenexus.xyz/example",
+          "sub": "54 startups \u00b7 10 coaches \u00b7 narrated tour",
+          "say": "Take the interactive tour yourself at wearenexus.xyz slash example."
+        }
+      ]
+    },
+    "reel-03-build-with-ai": {
+      "title": "Reel 3 \u2014 Build Your 3D Map with AI",
+      "formats": [
+        "9x16"
+      ],
+      "beats": [
+        {
+          "id": "r3-01",
+          "clip": "nexus-landing",
+          "eyebrow": "BUILT-IN MCP SERVER",
+          "headline": "Your CRM to a 3D world \u2014 in minutes.",
+          "sub": "HubSpot \u00b7 Airtable \u00b7 Notion \u00b7 Google Sheets \u00b7 CSV",
+          "say": "Already track your companies in HubSpot, Airtable, Notion, or a spreadsheet? Let your AI assistant build your 3D map for you."
+        },
+        {
+          "id": "r3-02",
+          "clip": "provider-finder",
+          "eyebrow": "DATA CONTRACT FIRST",
+          "headline": "Previewed, sourced & verified automatically.",
+          "sub": "Zero private contacts \u00b7 strict open-source schema",
+          "say": "The built-in MCP server checks every single record against a strict schema, keeps private contacts out, and previews changes before writing."
+        },
+        {
+          "id": "r3-03",
+          "clip": "dark-globe",
+          "eyebrow": "SELF-HOSTED \u00b7 FEDERATED",
+          "headline": "Publish on your domain. Join The Nexus.",
+          "sub": "npx degit fritzhand/portfolio-map-3d my-map",
+          "say": "Publish straight to your own domain, generate dark-mode logos with one command, and connect your planet to The Nexus."
+        },
+        {
+          "id": "r3-04",
+          "clip": "nexus-universe",
+          "eyebrow": "MIT OPEN SOURCE",
+          "headline": "Start at wearenexus.xyz",
+          "sub": "github.com/fritzhand/portfolio-map-3d",
+          "say": "Fork the repo and launch your community map today at wearenexus.xyz."
+        }
+      ]
+    }
+  }
+}

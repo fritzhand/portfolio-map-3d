@@ -27,7 +27,12 @@ export interface GlobePalette {
   /** The core's rim and glow (the accent). */
   teal: string;
   ink: string;
+  /** The core's disc behind the publisher logo. */
+  disc: string;
+  /** The stage tone dimmed badges fade toward. */
   paper: string;
+  /** Maximum fade toward paper at emphasis 0 (dimming.ts FADE_MAX). */
+  fadeMax: number;
   /** Atmosphere tint around the globe. */
   atmosphere: string;
   /** Glass tint of the people globe (no regions: one even tint). */
@@ -50,7 +55,9 @@ const FALLBACK: GlobePalette = {
   line: "#9aa9b4",
   teal: "#0c7a8c",
   ink: "#1d1f24",
-  paper: "#ffffff",
+  disc: "#ffffff",
+  paper: "#f7fafb",
+  fadeMax: 0.24,
   atmosphere: "#6db6e6",
   personGlass: "#6db6e6",
   personStem: "#71717a",
@@ -73,10 +80,11 @@ export function globePalette(): GlobePalette {
     provider: v("--mindmap-provider", FALLBACK.provider),
     client: v("--mindmap-client", FALLBACK.client),
     line: v("--mindmap-line", FALLBACK.line),
-    teal: v("--brand-accent", FALLBACK.teal),
-    ink: v("--brand-ink", FALLBACK.ink),
-    // Publisher artwork and badge dimming use a light plate in either interface theme.
-    paper: "#ffffff",
+    teal: v("--accent", v("--brand-accent", FALLBACK.teal)),
+    ink: v("--mindmap-ink", dark ? "#eef2f5" : v("--brand-ink", FALLBACK.ink)),
+    disc: v("--mindmap-disc", dark ? "#151a21" : FALLBACK.disc),
+    paper: v("--mindmap-paper", dark ? "#0d1116" : FALLBACK.paper),
+    fadeMax: Number.parseFloat(v("--mindmap-fade-max", dark ? "0.6" : "0.24")) || (dark ? 0.6 : 0.24),
     // A sky-blue halo by day; a cool moonlit one in the dark theme.
     atmosphere: dark ? "#5b7398" : FALLBACK.atmosphere,
     // The people globe: one even sky-blue tint (a moonlit blue in the dark theme).

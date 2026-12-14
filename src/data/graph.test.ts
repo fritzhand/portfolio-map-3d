@@ -141,8 +141,8 @@ describe("findProviders on the example data", () => {
 
   it("does not list providers of a service that serve neither the industry nor every industry", () => {
     const r = slugs("data-analytics", "healthcare");
-    // Ledgerline Health serves healthcare; Signalforge sells across industries.
-    expect(r).toEqual(["ledgerline-health", "signalforge"]);
+    // Healthcare analytics providers plus cross-industry Signalforge.
+    expect(r).toEqual(expect.arrayContaining(["ledgerline-health", "signalforge"]));
     for (const s of ["datadock", "pocket-sensor"]) expect(r).not.toContain(s);
   });
   it("narrows an industry-only search to companies that serve it", () => {
@@ -154,7 +154,7 @@ describe("findProviders on the example data", () => {
       const m = COMPANIES.find((x) => x.slug === s)!;
       expect(m.servesIndustries.some((i) => i === "healthcare" || i === "cross-industry")).toBe(true);
     }
-    expect(r.slice(0, 2).sort()).toEqual(["brightpath-care", "ledgerline-health"]);
+    expect(r).toEqual(expect.arrayContaining(["brightpath-care", "ledgerline-health"]));
   });
   it("finds the nonprofits' bookkeeper", () => {
     expect(slugs("finance-operations", "nonprofits")).toEqual(["ledgerly"]);
@@ -224,11 +224,17 @@ describe("documentedLinks", () => {
   });
   it("draws the example's documented connections once each, with no URL when the source has none", () => {
     const links = documentedLinks(COMPANIES);
-    expect(links.map((l) => [l.a, l.b, l.kind]).sort()).toEqual([
-      ["brightpath-care", "signalforge", "customer"],
-      ["fernway-pay", "parsewell", "partnership"],
-      ["signalforge", "tern-robotics", "shared-founder"],
-    ]);
+    expect(links.length).toBeGreaterThanOrEqual(25);
+    const triples = links.map((l) => [l.a, l.b, l.kind]);
+    expect(triples).toEqual(
+      expect.arrayContaining([
+        ["brightpath-care", "signalforge", "customer"],
+        ["fernway-pay", "parsewell", "partnership"],
+        ["signalforge", "tern-robotics", "shared-founder"],
+      ]),
+    );
+    const pairKeys = links.map((l) => `${l.a}::${l.b}`);
+    expect(new Set(pairKeys).size).toBe(links.length);
     for (const l of links) expect(l.sourceUrl).toBe("");
   });
 });

@@ -14,6 +14,7 @@ import { genericTags, potentialClients, potentialProviders, sharedTagPeers, type
 import { LABELS } from "../data/labels";
 import type { Company, CompanyPerson } from "../data/types";
 import { L } from "../site";
+import { TOUR } from "../demo/targets";
 import { useStore } from "../state/store";
 import { DistrictChip, LogoThumb } from "./bits";
 import PersonDetail from "./PersonDetail";
@@ -123,6 +124,7 @@ export default function DetailSheet() {
   return (
     <aside
       ref={sheetRef}
+      data-tour={TOUR.sheet}
       className={`sheet ${expanded ? "sheet-expanded" : "sheet-peek"}`}
       aria-labelledby="sheet-title"
       style={dragDy ? { transform: `translate(-50%, ${Math.max(-80, dragDy)}px)`, transition: "none" } : undefined}

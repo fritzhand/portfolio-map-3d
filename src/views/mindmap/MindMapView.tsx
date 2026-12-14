@@ -25,6 +25,7 @@ import { Building2, Globe2, ListTree, Minus, Pause, Play, Plus, UserRound } from
 import { Canvas } from "@react-three/fiber";
 import { Component, Fragment, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { COMPANIES, DISTRICTS, HAS_PEOPLE, PEOPLE, SITE, companyBySlug } from "../../data/catalog";
+import { TOUR } from "../../demo/targets";
 import { L, article } from "../../site";
 import { DistrictIcon } from "../../components/bits";
 import SearchChip from "../../components/SearchChip";
@@ -248,7 +249,7 @@ function GlobeView({ onContextGiveUp }: { onContextGiveUp: () => void }) {
     <div className="view mm-view" data-globe={shown} ref={viewRef}>
       {/* First in the tab order: which globe, then that globe's labels, then its controls. */}
       {HAS_PEOPLE && <GlobeSwitch />}
-      <div className="mm-stage" data-phase={phase}>
+      <div className="mm-stage" data-phase={phase} data-tour={TOUR.globe}>
         <div
           className="mm-shadow"
           aria-hidden="true"
@@ -355,7 +356,7 @@ function GlobeSwitch() {
   const roster = useStore((s) => s.roster);
   const setRoster = useStore((s) => s.setRoster);
   return (
-    <div className="mm-switch" role="group" aria-label="Globe">
+    <div className="mm-switch" role="group" aria-label="Globe" data-tour={TOUR.globeSwitch}>
       <button type="button" className="mm-switch-btn" aria-pressed={roster === "companies"} onClick={() => setRoster("companies")} title={`${L.Companies} (${COMPANIES.length})`}>
         <Building2 size={15} aria-hidden="true" />
         <span>{L.Companies}</span>
@@ -616,7 +617,7 @@ function Hud({ ctl, kind, legend, playing, onTogglePlay }: { ctl: AnyController;
     <>
       <div className="mm-hud mm-hud-left">
         <SearchChip />
-        <div className={`mm-legend${keyOpen ? " is-open" : ""}`} ref={legendRef}>
+        <div className={`mm-legend${keyOpen ? " is-open" : ""}`} ref={legendRef} data-tour={TOUR.key}>
           <button type="button" className="mm-legend-toggle" aria-expanded={keyOpen} aria-controls="mm-legend-list" onClick={() => setKeyOpen((v) => !v)}>
             Key
           </button>
@@ -630,7 +631,7 @@ function Hud({ ctl, kind, legend, playing, onTogglePlay }: { ctl: AnyController;
           </p>
         )}
       </div>
-      <div className="mm-hud mm-hud-right" role="group" aria-label="Globe controls">
+      <div className="mm-hud mm-hud-right" role="group" aria-label="Globe controls" data-tour={TOUR.globeControls}>
         <button type="button" className="mm-hud-btn" onClick={() => ctl.zoomBy(0.72)} aria-label="Zoom in" title="Zoom in">
           <Plus size={18} aria-hidden="true" />
         </button>

@@ -11,7 +11,7 @@
 import { PEOPLE, DISTRICTS, COMPANIES } from "../../data/catalog";
 import type { Link } from "../../data/graph";
 import { useStore, type Roster } from "../../state/store";
-import { BADGE_H, BADGE_W, LABEL_H, personBadge, companyBadge, type Badge } from "../../three/logoTexture";
+import { BADGE_H, BADGE_W, LABEL_H, personBadge, companyBadge, type Badge, type LogoTheme } from "../../three/logoTexture";
 import { personGlobeLayout, type PersonNode } from "./personLayout";
 import { computeGlobeLayout, type GlobeLayoutOf, type GlobeNode, type GlobeNodeBase } from "./globeLayout";
 import type { GlassRegion } from "./materials";
@@ -26,7 +26,8 @@ export interface GlobeContent<N extends GlobeNodeBase> {
   badgeAspect: number;
   /** Angular node spacing a badge's diagonal spans (badge size); the layout's spacing when absent. */
   badgeFit?: number;
-  badge(node: N): Badge;
+  /** The node's badge texture in the theme the scene is being built for. */
+  badge(node: N, theme?: LogoTheme): Badge;
   /** Stem and pin color for a node; also its selection glow unless glow() says otherwise. */
   color(node: N): string;
   /**
@@ -52,13 +53,17 @@ export interface GlobeContent<N extends GlobeNodeBase> {
   pick(node: N): void;
 }
 
+/** Share of node spacing a company badge's diagonal spans (keeps breathing room between neighboring logos). */
+const COMPANY_BADGE_FIT = 0.9;
+
 export function companyGlobeContent(): GlobeContent<GlobeNode> {
   const layout = computeGlobeLayout(DISTRICTS, COMPANIES);
   return {
     roster: "companies",
     layout,
     badgeAspect: BADGE_W / (BADGE_H + LABEL_H),
-    badge: (nd) => companyBadge(nd.company, true),
+    badgeFit: layout.spacing * COMPANY_BADGE_FIT,
+    badge: (nd, theme = "light") => companyBadge(nd.company, true, theme),
     color: (nd) => layout.regions[nd.region].district.color,
     glass: layout.regions.map((r) => ({ center: r.center, radius: r.radius, color: r.district.color })),
     documented: allDocumentedLinks,

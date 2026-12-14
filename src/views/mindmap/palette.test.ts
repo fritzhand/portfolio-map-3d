@@ -19,11 +19,11 @@ describe("mounted globe theme", () => {
     expect(dark.dark).toBe(true);
     expect(dark.surface).not.toBe(light.surface);
     expect(surface.uniforms.uBase.value.getHexString()).toBe("18181b");
-    // The night side's cool light and the tint follow the theme too.
     expect(surface.uniforms.uNight.value.getHexString()).toBe(new THREE.Color(dark.nightLight).getHexString());
     expect(surface.uniforms.uTintScale.value).toBe(dark.tint);
-    // Logo plates retain their artwork contrast while the scene changes around them.
-    expect(dark.paper).toBe(light.paper);
+    expect(dark.paper).not.toBe(light.paper);
+    expect(dark.disc).not.toBe(light.disc);
+    expect(dark.fadeMax).toBeGreaterThan(light.fadeMax);
     expect(surface.transparent).toBe(false);
     expect(surface.depthWrite).toBe(true);
     surface.dispose();

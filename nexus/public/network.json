@@ -1,6 +1,6 @@
 {
   "protocol": "portfolio-map/1",
-  "generated": "2026-10-12",
+  "generated": "2026-12-14",
   "instances": [
     {
       "entry": {
@@ -11,7 +11,7 @@
         "maintainer": "fritzhand"
       },
       "status": "verified",
-      "checked": "2026-10-12",
+      "checked": "2026-12-14",
       "manifest": {
         "protocol": "portfolio-map/1",
         "id": "ambition-accelerated",
@@ -37,7 +37,7 @@
           "people": "coaches"
         },
         "counts": {
-          "companies": 46,
+          "companies": 45,
           "people": 18,
           "districts": 4
         },
@@ -46,7 +46,7 @@
             "slug": "fintech",
             "label": "FinTech",
             "color": "#ffbf00",
-            "count": 12
+            "count": 11
           },
           {
             "slug": "dual-use-defense",
@@ -117,23 +117,6 @@
               "fraud prevention",
               "KYC/AML",
               "cross-border payments"
-            ]
-          },
-          {
-            "slug": "id4us",
-            "name": "ID4US",
-            "district": "fintech",
-            "description": "ID4US is a European deeptech company building the Human Trust Layer: a 4D ultrasound biometric platform that verifies not only identity, but that the legitimate person is physically present and alive.",
-            "website": "https://www.id4us.fr/",
-            "keywords": [
-              "4D ultrasound biometric",
-              "Human Trust Layer",
-              "fingerprint recognition",
-              "sub-surface tissue imaging",
-              "physiological liveness",
-              "anti-spoofing",
-              "high-assurance authentication",
-              "USB-C"
             ]
           },
           {
@@ -816,7 +799,7 @@
             ]
           }
         ],
-        "updated": "2026-10-10"
+        "updated": "2026-10-29"
       },
       "logoFile": "instances/ambition-accelerated.png",
       "proof": "domain",
@@ -831,7 +814,7 @@
         "maintainer": "fritzhand"
       },
       "status": "verified",
-      "checked": "2026-10-12",
+      "checked": "2026-12-14",
       "manifest": {
         "protocol": "portfolio-map/1",
         "id": "embarc-collective",
@@ -857,7 +840,7 @@
           "people": "coaches"
         },
         "counts": {
-          "companies": 127,
+          "companies": 134,
           "people": 18,
           "districts": 15
         },
@@ -866,7 +849,7 @@
             "slug": "health",
             "label": "Health & Life Sciences",
             "color": "#e34948",
-            "count": 29
+            "count": 32
           },
           {
             "slug": "ai-data",
@@ -878,7 +861,7 @@
             "slug": "sports-media",
             "label": "Sports, Media & Entertainment",
             "color": "#eb6834",
-            "count": 8
+            "count": 7
           },
           {
             "slug": "cyber",
@@ -896,7 +879,7 @@
             "slug": "proptech",
             "label": "Real Estate, Construction & Home",
             "color": "#c0602a",
-            "count": 12
+            "count": 13
           },
           {
             "slug": "enterprise-software",
@@ -914,13 +897,13 @@
             "slug": "marketing-cx",
             "label": "Marketing, Sales & Customer Experience",
             "color": "#c2185b",
-            "count": 9
+            "count": 10
           },
           {
             "slug": "commerce",
             "label": "Consumer, Commerce & Marketplaces",
             "color": "#e87ba4",
-            "count": 7
+            "count": 8
           },
           {
             "slug": "climate-energy",
@@ -932,13 +915,13 @@
             "slug": "work-learning",
             "label": "Work, Talent & Learning",
             "color": "#9085e9",
-            "count": 10
+            "count": 11
           },
           {
             "slug": "fintech",
             "label": "Fintech & Financial Services",
             "color": "#1baf7a",
-            "count": 8
+            "count": 9
           },
           {
             "slug": "hardware",
@@ -966,20 +949,6 @@
               "prefab housing",
               "disaster relief shelters",
               "flat-pack construction"
-            ]
-          },
-          {
-            "slug": "aces-nation",
-            "name": "ACES Nation",
-            "district": "sports-media",
-            "description": "ACES Nation offers a sports management platform for youth sports clubs, coaches and athletes covering performance training, development tracking and college recruiting, plus a tuition rewards scholarship program.",
-            "website": "https://www.acesnation.org/",
-            "keywords": [
-              "youth sports management",
-              "athlete performance training",
-              "college recruiting",
-              "coach tools",
-              "sports club software"
             ]
           },
           {
@@ -1242,6 +1211,21 @@
             ]
           },
           {
+            "slug": "chat-radar",
+            "name": "Chat Radar",
+            "district": "marketing-cx",
+            "description": "Chat Radar (formerly Askable) is AI visibility software that shows where a business appears in answers from AI assistants such as ChatGPT, Perplexity, Claude and Gemini, compares it with competitors, scores its visibility and writes articles to improve it, for agencies, dealerships and local businesses.",
+            "website": "https://chatradar.ai/",
+            "keywords": [
+              "AI visibility",
+              "AI search optimization",
+              "ChatGPT recommendations",
+              "AI visibility score",
+              "competitor tracking",
+              "local business marketing"
+            ]
+          },
+          {
             "slug": "ciennar-llc",
             "name": "Ciennar LLC",
             "district": "community",
@@ -1266,6 +1250,21 @@
               "emotional reflection platform",
               "Self-Accountability Intelligence",
               "communication keyboard"
+            ]
+          },
+          {
+            "slug": "clarivue-health-echelon-health-partners",
+            "name": "ClariVue Health (Echelon Health Partners)",
+            "district": "health",
+            "description": "Echelon Health Partners is a healthcare advisory firm that helps infusion providers, physician practices, federally qualified health centers and health systems with revenue cycle performance, operating models and infusion service lines, supported by RevPulse, its AI-enabled revenue cycle diagnostic platform.",
+            "website": "https://www.echelonhealthpartners.com/",
+            "keywords": [
+              "healthcare advisory",
+              "revenue cycle management",
+              "infusion service lines",
+              "RevPulse",
+              "FQHC operations",
+              "denials management"
             ]
           },
           {
@@ -1418,6 +1417,20 @@
               "vessel service history",
               "marina partnerships",
               "Tampa Bay boating"
+            ]
+          },
+          {
+            "slug": "demo-intelligence",
+            "name": "Demo Intelligence",
+            "district": "marketing-cx",
+            "description": "Demo Intelligence is software that turns what a prospect said on a discovery call into a cited, branded evidence brief drawn from a company's app notes, posters, decks and past evaluations, and makes past demo reports searchable so field sales teams can see where demos go wrong.",
+            "website": "https://demointelligence.ai/",
+            "keywords": [
+              "sales demo preparation",
+              "evidence briefs",
+              "discovery calls",
+              "technical sales enablement",
+              "demo insights"
             ]
           },
           {
@@ -1609,6 +1622,20 @@
             ]
           },
           {
+            "slug": "forge-software-llc",
+            "name": "Forge Software LLC",
+            "district": "proptech",
+            "description": "Forge Software LLC develops Forge ERP, an AI-native ERP for construction finance teams, in private beta, whose assistant builds schedules of values, turns won estimates into job budgets, flags subcontractor pay applications blocked from payment and drafts general ledger accruals for review.",
+            "website": "https://www.theerpforge.com/",
+            "keywords": [
+              "construction ERP",
+              "construction accounting",
+              "job costing",
+              "schedule of values",
+              "AI-native ERP"
+            ]
+          },
+          {
             "slug": "fractio",
             "name": "Fractio",
             "district": "enterprise-software",
@@ -1665,6 +1692,21 @@
               "IV therapy",
               "medical weight loss",
               "mobile med spa"
+            ]
+          },
+          {
+            "slug": "greatday",
+            "name": "GreatDay",
+            "district": "health",
+            "description": "GreatDay, from Austria's Ailuna GmbH, is a subscription AI companion app for voice and video conversation, activity ideas and reminders that can also connect users with people who share their interests; GreatDay Care lets care organizations' teams see routine insights clients consent to share between visits.",
+            "website": "https://www.greatday.my/",
+            "keywords": [
+              "AI companion",
+              "voice companion app",
+              "home care support",
+              "social connection",
+              "care team insights",
+              "daily reminders"
             ]
           },
           {
@@ -1739,21 +1781,6 @@
               "passive health monitoring",
               "caregiver alerts",
               "cognitive health"
-            ]
-          },
-          {
-            "slug": "hipstr",
-            "name": "Hipstr",
-            "district": "marketing-cx",
-            "description": "Hipstr provides photo and video booth experiences, including 360-degree video and multi-camera GIF setups, for private parties and brand activations in U.S. markets, with online booking and on-site hosts.",
-            "website": "https://www.hipstr.com/",
-            "keywords": [
-              "photo booth rental",
-              "360 video booth",
-              "brand activations",
-              "experiential marketing",
-              "event photography",
-              "user-generated content"
             ]
           },
           {
@@ -1874,6 +1901,21 @@
               "product verification",
               "THC beverage compliance",
               "regulatory digests"
+            ]
+          },
+          {
+            "slug": "launchlings",
+            "name": "Launchlings",
+            "district": "commerce",
+            "description": "Launchlings makes an iPhone and iPad app for starting and running a small business, built for young founders, side-hustlers, teams and fundraisers. It covers a shareable business card, customers, scheduled activities, quotes, invoices, card payments and earnings, and lets a parent or mentor follow along.",
+            "website": "https://launchlings.com/",
+            "keywords": [
+              "small business app",
+              "young founders",
+              "side hustles",
+              "invoices and card payments",
+              "digital business card",
+              "trusted contact safety"
             ]
           },
           {
@@ -2083,6 +2125,20 @@
             ]
           },
           {
+            "slug": "planpaths",
+            "name": "PlanPaths",
+            "district": "work-learning",
+            "description": "PlanPaths is a course-planning platform for high school students, parents and counselors that lets students search courses, build personalized multi-year course plans tied to college and career goals, and find credit options such as AP, IB, CLEP and dual enrollment, with versions for districts and schools.",
+            "website": "https://planpaths.com/",
+            "keywords": [
+              "high school course planning",
+              "academic pathways",
+              "college and career readiness",
+              "dual enrollment",
+              "K-12 edtech"
+            ]
+          },
+          {
             "slug": "poach-prevent",
             "name": "Poach Prevent",
             "district": "work-learning",
@@ -2098,8 +2154,8 @@
             ]
           },
           {
-            "slug": "px",
-            "name": "PX",
+            "slug": "px-systems",
+            "name": "PX Systems",
             "district": "enterprise-software",
             "description": "PX Systems makes the PX command-line tool, which provisions clusters in a customer's own cloud account, such as AWS, Google Cloud or Azure, and runs existing code in parallel across them without code changes, with a web job dashboard.",
             "website": "https://px.app/",
@@ -2196,6 +2252,21 @@
             ]
           },
           {
+            "slug": "realbooks-io",
+            "name": "RealBooks.io",
+            "district": "fintech",
+            "description": "RealBooks is AI-powered accounting and tax software for real estate investors, combining an automated general ledger with asset, tenant, expense, vendor and project management, cost segregation and tax reporting, run with AI agents for bookkeeping, project budgets and tax strategy.",
+            "website": "https://realbooks.io/",
+            "keywords": [
+              "real estate investor accounting",
+              "rental property bookkeeping",
+              "cost segregation",
+              "real estate tax strategy",
+              "AI bookkeeper",
+              "property portfolio management"
+            ]
+          },
+          {
             "slug": "rehq",
             "name": "REHQ",
             "district": "proptech",
@@ -2208,6 +2279,21 @@
               "AI outreach sequences",
               "deal pipeline management",
               "commercial real estate leads"
+            ]
+          },
+          {
+            "slug": "restfully",
+            "name": "Restfully",
+            "district": "health",
+            "description": "Restfully is an online resource platform for end-of-life planning and grief, with planning checklists, a legacy organizer, funeral and obituary tools, grief support built on its Grief Personas framework, and certifications and a free publication for hospice teams, funeral directors and other end-of-life professionals.",
+            "website": "https://restfullycare.com/",
+            "keywords": [
+              "end-of-life planning",
+              "grief support",
+              "Grief Personas",
+              "funeral planning",
+              "legacy organizer",
+              "hospice resources"
             ]
           },
           {
@@ -2515,18 +2601,18 @@
             ]
           },
           {
-            "slug": "thoragenix-innovations",
-            "name": "Thoragenix Innovations",
+            "slug": "the-redington-group",
+            "name": "The Redington Group",
             "district": "health",
-            "description": "Thoragenix Innovations develops biologic products for cardiothoracic surgery, including ThoraGraft, a sternal bone graft substitute, and ThoraPutty IRM, a synthetic material for bone voids and fractures.",
-            "website": "https://www.thoragenix.com/",
+            "description": "The Redington Group is a healthcare consulting firm that helps hospital systems set up and run physician-led clinically integrated networks (CINs) to lower the cost of care, including for their employee health plans, through assessment, physician engagement, implementation and ongoing optimization.",
+            "website": "https://theredingtongroup.com/",
             "keywords": [
-              "sternal bone graft",
-              "cardiothoracic surgery",
-              "sternal closure",
-              "bone void filler",
-              "rib fracture repair",
-              "surgical hemostasis"
+              "clinically integrated networks",
+              "CIN consulting",
+              "population health",
+              "employee health plan costs",
+              "physician engagement",
+              "value-based care"
             ]
           },
           {
@@ -2809,11 +2895,29 @@
             ]
           }
         ],
-        "updated": "2026-10-10"
+        "updated": "2026-12-01"
       },
       "logoFile": "instances/embarc-collective.png",
       "proof": "domain",
       "problems": []
+    },
+    {
+      "entry": {
+        "id": "emerge-americas-2027",
+        "name": "eMerge Americas",
+        "url": "https://emerge-americas-2027.vercel.app",
+        "joined": "2026-12-14",
+        "maintainer": "fritzhand",
+        "ownerConfirmedBy": "fritzhand"
+      },
+      "status": "unreachable",
+      "checked": null,
+      "manifest": null,
+      "logoFile": null,
+      "proof": null,
+      "problems": [
+        "could not read https://emerge-americas-2027.vercel.app/portfolio-map.json: HTTP 404"
+      ]
     },
     {
       "entry": {
@@ -2825,7 +2929,7 @@
         "ownerConfirmedBy": "fritzhand"
       },
       "status": "verified",
-      "checked": "2026-10-12",
+      "checked": "2026-12-14",
       "manifest": {
         "protocol": "portfolio-map/1",
         "id": "example-collective",
@@ -2851,8 +2955,8 @@
           "people": "coaches"
         },
         "counts": {
-          "companies": 29,
-          "people": 6,
+          "companies": 54,
+          "people": 10,
           "districts": 6
         },
         "districts": [
@@ -2860,40 +2964,88 @@
             "slug": "health",
             "label": "Health & Life Sciences",
             "color": "#e34948",
-            "count": 5
+            "count": 11
           },
           {
             "slug": "ai-data",
             "label": "AI & Data",
             "color": "#00a3b4",
-            "count": 5
+            "count": 9
           },
           {
             "slug": "climate",
             "label": "Climate & Energy",
             "color": "#7a9a01",
-            "count": 5
+            "count": 8
           },
           {
             "slug": "fintech",
             "label": "Fintech",
             "color": "#2a78d6",
-            "count": 5
+            "count": 9
           },
           {
             "slug": "hardware",
             "label": "Hardware & Robotics",
             "color": "#c2185b",
-            "count": 4
+            "count": 9
           },
           {
             "slug": "commerce",
             "label": "Consumer & Commerce",
             "color": "#eda100",
-            "count": 5
+            "count": 8
           }
         ],
         "companies": [
+          {
+            "slug": "ampshare",
+            "name": "Ampshare",
+            "district": "climate",
+            "description": "Ampshare lets apartment residents subscribe to a share of a nearby community solar array.",
+            "website": "https://ampshare.example",
+            "keywords": [
+              "community solar",
+              "renewables",
+              "subscriptions"
+            ]
+          },
+          {
+            "slug": "auricle-speech",
+            "name": "Auricle Speech",
+            "district": "health",
+            "description": "Auricle Speech pairs speech-language therapists with interactive daily voice exercises for stroke recovery at home.",
+            "website": "https://auricle-speech.example",
+            "keywords": [
+              "speech therapy",
+              "rehab",
+              "telehealth"
+            ]
+          },
+          {
+            "slug": "beacon-buoy",
+            "name": "Beacon Buoy",
+            "district": "hardware",
+            "description": "Beacon Buoy builds solar-powered coastal telemetry buoys that report wave height, salinity, and port currents.",
+            "website": "https://beacon-buoy.example",
+            "keywords": [
+              "ocean sensors",
+              "maritime telemetry",
+              "port safety"
+            ]
+          },
+          {
+            "slug": "braidworks-cnc",
+            "name": "Braidworks CNC",
+            "district": "hardware",
+            "description": "Braidworks CNC produces automated carbon-fiber winding cells for short-run aerospace and marine parts.",
+            "website": "https://braidworks-cnc.example",
+            "keywords": [
+              "composites",
+              "cnc",
+              "short-run manufacturing"
+            ]
+          },
           {
             "slug": "brightpath-care",
             "name": "Brightpath Care",
@@ -2904,6 +3056,18 @@
               "home health",
               "care coordination",
               "scheduling"
+            ]
+          },
+          {
+            "slug": "canopy-credits",
+            "name": "Canopy Credits",
+            "district": "climate",
+            "description": "Canopy Credits verifies urban tree-canopy projects with satellite lidar and issues transparent regional climate credits.",
+            "website": "https://canopy-credits.example",
+            "keywords": [
+              "carbon verification",
+              "lidar",
+              "urban forestry"
             ]
           },
           {
@@ -2919,51 +3083,74 @@
             ]
           },
           {
-            "slug": "quietmind",
-            "name": "Quietmind",
+            "slug": "claimcraft",
+            "name": "Claimcraft",
             "district": "health",
-            "description": "Quietmind is a sleep-coaching app that pairs short nightly lessons with a wearable sleep tracker.",
-            "website": "https://quietmind.example",
+            "description": "Claimcraft gives small insurance agencies a portal where clients file and follow their claims.",
+            "website": "https://claimcraft.example",
             "keywords": [
-              "sleep",
-              "wellness",
-              "wearables"
-            ]
-          },
-          {
-            "slug": "tidewater-diagnostics",
-            "name": "Tidewater Diagnostics",
-            "district": "health",
-            "description": "Tidewater Diagnostics makes a rapid saliva test for dehydration in athletes and outdoor workers.",
-            "website": "https://tidewater-diagnostics.example",
-            "keywords": [
-              "diagnostics",
-              "hydration",
-              "occupational health"
-            ]
-          },
-          {
-            "slug": "ledgerline-health",
-            "name": "Ledgerline Health",
-            "district": "health",
-            "description": "Ledgerline Health reconciles insurance claims for independent clinics and flags denials before they are filed.",
-            "website": "https://ledgerline-health.example",
-            "keywords": [
-              "revenue cycle",
+              "insurtech",
               "claims",
-              "billing"
+              "client portal"
             ]
           },
           {
-            "slug": "signalforge",
-            "name": "Signalforge",
-            "district": "ai-data",
-            "description": "Signalforge turns support tickets and call notes into a weekly report of what customers ask for most.",
-            "website": "https://signalforge.example",
+            "slug": "clearledger-ops",
+            "name": "Clearledger Ops",
+            "district": "fintech",
+            "description": "Clearledger Ops turns raw warehouse tables into audit-ready governance lineage for regulated engineering teams.",
+            "website": "https://clearledger-ops.example",
             "keywords": [
-              "customer insights",
-              "text analytics",
-              "support"
+              "data lineage",
+              "governance",
+              "audit"
+            ]
+          },
+          {
+            "slug": "cobalt-grippers",
+            "name": "Cobalt Grippers",
+            "district": "hardware",
+            "description": "Cobalt Grippers designs soft tactile robot fingers that pick mixed produce and fragile parcels without bruising.",
+            "website": "https://cobalt-grippers.example",
+            "keywords": [
+              "soft robotics",
+              "end effectors",
+              "fulfillment"
+            ]
+          },
+          {
+            "slug": "coldchain-zero",
+            "name": "Coldchain Zero",
+            "district": "health",
+            "description": "Coldchain Zero rents battery-powered refrigerated containers to food distributors.",
+            "website": "https://coldchain-zero.example",
+            "keywords": [
+              "cold chain",
+              "refrigeration",
+              "electrification"
+            ]
+          },
+          {
+            "slug": "contextual",
+            "name": "Contextual",
+            "district": "ai-data",
+            "description": "Contextual is a search tool for company wikis that answers questions with links to the pages it read.",
+            "website": "https://contextual.example",
+            "keywords": [
+              "enterprise search",
+              "knowledge management"
+            ]
+          },
+          {
+            "slug": "covenant-check",
+            "name": "Covenant Check",
+            "district": "fintech",
+            "description": "Covenant Check automates vendor due diligence and lending covenant monitoring for regional community banks.",
+            "website": "https://covenant-check.example",
+            "keywords": [
+              "kyb",
+              "bank compliance",
+              "lending covenants"
             ]
           },
           {
@@ -2979,101 +3166,6 @@
             ]
           },
           {
-            "slug": "parsewell",
-            "name": "Parsewell",
-            "district": "ai-data",
-            "description": "Parsewell reads invoices, receipts and contracts and fills in the fields an accounting system needs.",
-            "website": "https://parsewell.example",
-            "keywords": [
-              "document AI",
-              "OCR",
-              "invoices"
-            ]
-          },
-          {
-            "slug": "lumen-grid-ai",
-            "name": "Lumen Grid AI",
-            "district": "ai-data",
-            "description": "Lumen Grid AI forecasts electricity demand for municipal utilities hour by hour, a week ahead.",
-            "website": "https://lumen-grid-ai.example",
-            "keywords": [
-              "forecasting",
-              "utilities",
-              "machine learning"
-            ]
-          },
-          {
-            "slug": "contextual",
-            "name": "Contextual",
-            "district": "ai-data",
-            "description": "Contextual is a search tool for company wikis that answers questions with links to the pages it read.",
-            "website": "https://contextual.example",
-            "keywords": [
-              "enterprise search",
-              "knowledge management"
-            ]
-          },
-          {
-            "slug": "greenrow-farms",
-            "name": "Greenrow Farms",
-            "district": "climate",
-            "description": "Greenrow Farms grows leafy greens in stacked indoor beds lit by solar-charged batteries.",
-            "website": "https://greenrow-farms.example",
-            "keywords": [
-              "vertical farming",
-              "agriculture",
-              "solar"
-            ]
-          },
-          {
-            "slug": "ampshare",
-            "name": "Ampshare",
-            "district": "climate",
-            "description": "Ampshare lets apartment residents subscribe to a share of a nearby community solar array.",
-            "website": "https://ampshare.example",
-            "keywords": [
-              "community solar",
-              "renewables",
-              "subscriptions"
-            ]
-          },
-          {
-            "slug": "retrofit-works",
-            "name": "Retrofit Works",
-            "district": "climate",
-            "description": "Retrofit Works audits small commercial buildings and plans the insulation and heat-pump upgrades that pay back fastest.",
-            "website": "https://retrofit-works.example",
-            "keywords": [
-              "energy audits",
-              "heat pumps",
-              "retrofits"
-            ]
-          },
-          {
-            "slug": "saltmarsh-carbon",
-            "name": "Saltmarsh Carbon",
-            "district": "climate",
-            "description": "Saltmarsh Carbon restores coastal wetlands and measures the carbon they store with drone surveys.",
-            "website": "https://saltmarsh-carbon.example",
-            "keywords": [
-              "blue carbon",
-              "wetlands",
-              "drones"
-            ]
-          },
-          {
-            "slug": "coldchain-zero",
-            "name": "Coldchain Zero",
-            "district": "climate",
-            "description": "Coldchain Zero rents battery-powered refrigerated containers to food distributors.",
-            "website": "https://coldchain-zero.example",
-            "keywords": [
-              "cold chain",
-              "refrigeration",
-              "electrification"
-            ]
-          },
-          {
             "slug": "fernway-pay",
             "name": "Fernway Pay",
             "district": "fintech",
@@ -3083,66 +3175,6 @@
               "payments",
               "invoicing",
               "contractors"
-            ]
-          },
-          {
-            "slug": "keel-capital-tools",
-            "name": "Keel Capital Tools",
-            "district": "fintech",
-            "description": "Keel Capital Tools keeps a startup's cap table, option grants and investor updates in one place.",
-            "website": "https://keel-capital-tools.example",
-            "keywords": [
-              "cap table",
-              "equity management",
-              "investor updates"
-            ]
-          },
-          {
-            "slug": "roundup-savings",
-            "name": "Roundup Savings",
-            "district": "fintech",
-            "description": "Roundup Savings rounds up card purchases and moves the change into a savings goal the user picks.",
-            "website": "https://roundup-savings.example",
-            "keywords": [
-              "savings",
-              "personal finance",
-              "budgeting"
-            ]
-          },
-          {
-            "slug": "claimcraft",
-            "name": "Claimcraft",
-            "district": "fintech",
-            "description": "Claimcraft gives small insurance agencies a portal where clients file and follow their claims.",
-            "website": "https://claimcraft.example",
-            "keywords": [
-              "insurtech",
-              "claims",
-              "client portal"
-            ]
-          },
-          {
-            "slug": "ledgerly",
-            "name": "Ledgerly",
-            "district": "fintech",
-            "description": "Ledgerly is a bookkeeping service for nonprofits that closes the books every month and prepares grant reports.",
-            "website": "https://ledgerly.example",
-            "keywords": [
-              "bookkeeping",
-              "nonprofit accounting",
-              "grant reporting"
-            ]
-          },
-          {
-            "slug": "tern-robotics",
-            "name": "Tern Robotics",
-            "district": "hardware",
-            "description": "Tern Robotics builds a shelf-scanning robot that counts stock in warehouses overnight.",
-            "website": "https://tern-robotics.example",
-            "keywords": [
-              "robotics",
-              "inventory",
-              "computer vision"
             ]
           },
           {
@@ -3158,15 +3190,39 @@
             ]
           },
           {
-            "slug": "pocket-sensor",
-            "name": "Pocket Sensor",
-            "district": "hardware",
-            "description": "Pocket Sensor makes coin-sized wireless sensors that report temperature and humidity in storage rooms.",
-            "website": "https://pocket-sensor.example",
+            "slug": "fieldnote-voice",
+            "name": "Fieldnote Voice",
+            "district": "ai-data",
+            "description": "Fieldnote Voice transcribes multilingual field service inspections into structured work orders and CRM updates.",
+            "website": "https://fieldnote-voice.example",
             "keywords": [
-              "IoT",
-              "sensors",
-              "monitoring"
+              "voice notes",
+              "field service",
+              "inspection"
+            ]
+          },
+          {
+            "slug": "greenrow-farms",
+            "name": "Greenrow Farms",
+            "district": "climate",
+            "description": "Greenrow Farms grows leafy greens in stacked indoor beds lit by solar-charged batteries.",
+            "website": "https://greenrow-farms.example",
+            "keywords": [
+              "vertical farming",
+              "agriculture",
+              "solar"
+            ]
+          },
+          {
+            "slug": "harbor-treasury",
+            "name": "Harbor Treasury",
+            "district": "fintech",
+            "description": "Harbor Treasury sweeps idle operating cash across insured accounts and forecasts weekly liquidity for growing CFO teams.",
+            "website": "https://harbor-treasury.example",
+            "keywords": [
+              "cash management",
+              "treasury",
+              "liquidity"
             ]
           },
           {
@@ -3182,39 +3238,159 @@
             ]
           },
           {
-            "slug": "shelfmate",
-            "name": "Shelfmate",
+            "slug": "hearth-returns",
+            "name": "Hearth Returns",
             "district": "commerce",
-            "description": "Shelfmate helps independent grocers sell online with same-day pickup from their own shelves.",
-            "website": "https://shelfmate.example",
+            "description": "Hearth Returns routes online apparel exchanges through local drop-off shops to cut return shipping costs and waste.",
+            "website": "https://hearth-returns.example",
             "keywords": [
-              "grocery",
-              "e-commerce",
-              "pickup"
+              "returns",
+              "exchanges",
+              "reverse logistics"
             ]
           },
           {
-            "slug": "threadloop",
-            "name": "Threadloop",
-            "district": "commerce",
-            "description": "Threadloop runs resale shops for clothing brands, taking back worn items and selling them again under the brand's name.",
-            "website": "https://threadloop.example",
+            "slug": "helioframe",
+            "name": "Helioframe",
+            "district": "climate",
+            "description": "Helioframe builds snap-fit commercial rooftop solar racking that cuts installation labor in half for warehouse owners.",
+            "website": "https://helioframe.example",
             "keywords": [
-              "resale",
-              "circular fashion",
-              "apparel"
+              "commercial solar",
+              "rooftop racking",
+              "clean energy"
             ]
           },
           {
-            "slug": "tablecraft",
-            "name": "Tablecraft",
-            "district": "commerce",
-            "description": "Tablecraft is an ordering and loyalty app for neighborhood restaurants.",
-            "website": "https://tablecraft.example",
+            "slug": "keel-capital-tools",
+            "name": "Keel Capital Tools",
+            "district": "fintech",
+            "description": "Keel Capital Tools keeps a startup's cap table, option grants and investor updates in one place.",
+            "website": "https://keel-capital-tools.example",
             "keywords": [
-              "restaurants",
-              "loyalty",
-              "online ordering"
+              "cap table",
+              "equity management",
+              "investor updates"
+            ]
+          },
+          {
+            "slug": "kestrel-lidar",
+            "name": "Kestrel Lidar",
+            "district": "hardware",
+            "description": "Kestrel Lidar manufactures solid-state depth cameras sized for indoor delivery carts and warehouse forklifts.",
+            "website": "https://kestrel-lidar.example",
+            "keywords": [
+              "solid-state lidar",
+              "depth camera",
+              "autonomy"
+            ]
+          },
+          {
+            "slug": "kindred-grocer",
+            "name": "Kindred Grocer",
+            "district": "commerce",
+            "description": "Kindred Grocer connects regional specialty farms directly with independent grocers on consolidated cold-truck routes.",
+            "website": "https://kindred-grocer.example",
+            "keywords": [
+              "wholesale produce",
+              "farm direct",
+              "grocers"
+            ]
+          },
+          {
+            "slug": "kinship-rx",
+            "name": "Kinship Rx",
+            "district": "health",
+            "description": "Kinship Rx coordinates specialty medication refills and benefits verification for independent neighborhood pharmacies.",
+            "website": "https://kinship-rx.example",
+            "keywords": [
+              "pharmacy",
+              "refills",
+              "prior authorization"
+            ]
+          },
+          {
+            "slug": "ledgerline-health",
+            "name": "Ledgerline Health",
+            "district": "health",
+            "description": "Ledgerline Health reconciles insurance claims for independent clinics and flags denials before they are filed.",
+            "website": "https://ledgerline-health.example",
+            "keywords": [
+              "revenue cycle",
+              "claims",
+              "billing"
+            ]
+          },
+          {
+            "slug": "ledgerly",
+            "name": "Ledgerly",
+            "district": "fintech",
+            "description": "Ledgerly is a bookkeeping service for nonprofits that closes the books every month and prepares grant reports.",
+            "website": "https://ledgerly.example",
+            "keywords": [
+              "bookkeeping",
+              "nonprofit accounting",
+              "grant reporting"
+            ]
+          },
+          {
+            "slug": "local-loop-events",
+            "name": "Local Loop Events",
+            "district": "commerce",
+            "description": "Local Loop Events organizes weekend makers' markets and sells booth space to local brands.",
+            "website": "https://local-loop-events.example",
+            "keywords": [
+              "markets",
+              "events",
+              "local brands"
+            ]
+          },
+          {
+            "slug": "lumen-grid-ai",
+            "name": "Lumen Grid AI",
+            "district": "ai-data",
+            "description": "Lumen Grid AI forecasts electricity demand for municipal utilities hour by hour, a week ahead.",
+            "website": "https://lumen-grid-ai.example",
+            "keywords": [
+              "forecasting",
+              "utilities",
+              "machine learning"
+            ]
+          },
+          {
+            "slug": "meridian-studio",
+            "name": "Meridian Studio",
+            "district": "ai-data",
+            "description": "Meridian Studio turns single product photos into interactive 3D showroom spins for furniture and home-goods brands.",
+            "website": "https://meridian-studio.example",
+            "keywords": [
+              "3d commerce",
+              "product visualization",
+              "showroom"
+            ]
+          },
+          {
+            "slug": "microforge-pcb",
+            "name": "Microforge PCB",
+            "district": "hardware",
+            "description": "Microforge PCB offers 48-hour domestic prototype board assembly with automated optical testing for hardware startups.",
+            "website": "https://microforge-pcb.example",
+            "keywords": [
+              "pcb assembly",
+              "rapid prototyping",
+              "electronics"
+            ]
+          },
+          {
+            "slug": "parsewell",
+            "name": "Parsewell",
+            "district": "ai-data",
+            "description": "Parsewell reads invoices, receipts and contracts and fills in the fields an accounting system needs.",
+            "website": "https://parsewell.example",
+            "keywords": [
+              "document AI",
+              "OCR",
+              "invoices"
             ]
           },
           {
@@ -3230,19 +3406,247 @@
             ]
           },
           {
-            "slug": "local-loop-events",
-            "name": "Local Loop Events",
-            "district": "commerce",
-            "description": "Local Loop Events organizes weekend makers' markets and sells booth space to local brands.",
-            "website": "https://local-loop-events.example",
+            "slug": "payroll-compass",
+            "name": "Payroll Compass",
+            "district": "fintech",
+            "description": "Payroll Compass handles multi-state contractor payouts, tax filings, and instant shift advances for staffing agencies.",
+            "website": "https://payroll-compass.example",
             "keywords": [
-              "markets",
-              "events",
-              "local brands"
+              "contractor payroll",
+              "instant payouts",
+              "staffing"
+            ]
+          },
+          {
+            "slug": "pocket-sensor",
+            "name": "Pocket Sensor",
+            "district": "hardware",
+            "description": "Pocket Sensor makes coin-sized wireless sensors that report temperature and humidity in storage rooms.",
+            "website": "https://pocket-sensor.example",
+            "keywords": [
+              "IoT",
+              "sensors",
+              "monitoring"
+            ]
+          },
+          {
+            "slug": "pulsebridge-med",
+            "name": "Pulsebridge Med",
+            "district": "health",
+            "description": "Pulsebridge Med streams cardiac recovery vitals from home wearables straight into cardiology clinic dashboards.",
+            "website": "https://pulsebridge-med.example",
+            "keywords": [
+              "cardiology",
+              "remote patient monitoring",
+              "wearables"
+            ]
+          },
+          {
+            "slug": "quietmind",
+            "name": "Quietmind",
+            "district": "health",
+            "description": "Quietmind is a sleep-coaching app that pairs short nightly lessons with a wearable sleep tracker.",
+            "website": "https://quietmind.example",
+            "keywords": [
+              "sleep",
+              "wellness",
+              "wearables"
+            ]
+          },
+          {
+            "slug": "retrofit-works",
+            "name": "Retrofit Works",
+            "district": "climate",
+            "description": "Retrofit Works audits small commercial buildings and plans the insulation and heat-pump upgrades that pay back fastest.",
+            "website": "https://retrofit-works.example",
+            "keywords": [
+              "energy audits",
+              "heat pumps",
+              "retrofits"
+            ]
+          },
+          {
+            "slug": "roundup-savings",
+            "name": "Roundup Savings",
+            "district": "fintech",
+            "description": "Roundup Savings rounds up card purchases and moves the change into a savings goal the user picks.",
+            "website": "https://roundup-savings.example",
+            "keywords": [
+              "savings",
+              "personal finance",
+              "budgeting"
+            ]
+          },
+          {
+            "slug": "saltmarsh-carbon",
+            "name": "Saltmarsh Carbon",
+            "district": "climate",
+            "description": "Saltmarsh Carbon restores coastal wetlands and measures the carbon they store with drone surveys.",
+            "website": "https://saltmarsh-carbon.example",
+            "keywords": [
+              "blue carbon",
+              "wetlands",
+              "drones"
+            ]
+          },
+          {
+            "slug": "sentinel-mesh",
+            "name": "Sentinel Mesh",
+            "district": "ai-data",
+            "description": "Sentinel Mesh monitors API traffic and cloud identities to stop credential abuse and anomalous data exports in real time.",
+            "website": "https://sentinel-mesh.example",
+            "keywords": [
+              "api security",
+              "threat detection",
+              "zero trust"
+            ]
+          },
+          {
+            "slug": "shelfmate",
+            "name": "Shelfmate",
+            "district": "commerce",
+            "description": "Shelfmate helps independent grocers sell online with same-day pickup from their own shelves.",
+            "website": "https://shelfmate.example",
+            "keywords": [
+              "grocery",
+              "e-commerce",
+              "pickup"
+            ]
+          },
+          {
+            "slug": "signalforge",
+            "name": "Signalforge",
+            "district": "ai-data",
+            "description": "Signalforge turns support tickets and call notes into a weekly report of what customers ask for most.",
+            "website": "https://signalforge.example",
+            "keywords": [
+              "customer insights",
+              "text analytics",
+              "support"
+            ]
+          },
+          {
+            "slug": "tablecraft",
+            "name": "Tablecraft",
+            "district": "commerce",
+            "description": "Tablecraft is an ordering and loyalty app for neighborhood restaurants.",
+            "website": "https://tablecraft.example",
+            "keywords": [
+              "restaurants",
+              "loyalty",
+              "online ordering"
+            ]
+          },
+          {
+            "slug": "tern-robotics",
+            "name": "Tern Robotics",
+            "district": "hardware",
+            "description": "Tern Robotics builds a shelf-scanning robot that counts stock in warehouses overnight.",
+            "website": "https://tern-robotics.example",
+            "keywords": [
+              "robotics",
+              "inventory",
+              "computer vision"
+            ]
+          },
+          {
+            "slug": "threadloop",
+            "name": "Threadloop",
+            "district": "commerce",
+            "description": "Threadloop runs resale shops for clothing brands, taking back worn items and selling them again under the brand's name.",
+            "website": "https://threadloop.example",
+            "keywords": [
+              "resale",
+              "circular fashion",
+              "apparel"
+            ]
+          },
+          {
+            "slug": "tideline-storage",
+            "name": "Tideline Storage",
+            "district": "climate",
+            "description": "Tideline Storage deploys modular thermal batteries that store off-peak wind power as industrial process heat.",
+            "website": "https://tideline-storage.example",
+            "keywords": [
+              "thermal battery",
+              "grid storage",
+              "industrial heat"
+            ]
+          },
+          {
+            "slug": "tidewater-diagnostics",
+            "name": "Tidewater Diagnostics",
+            "district": "health",
+            "description": "Tidewater Diagnostics makes a rapid saliva test for dehydration in athletes and outdoor workers.",
+            "website": "https://tidewater-diagnostics.example",
+            "keywords": [
+              "diagnostics",
+              "hydration",
+              "occupational health"
+            ]
+          },
+          {
+            "slug": "underwrite-atlas",
+            "name": "Underwrite Atlas",
+            "district": "fintech",
+            "description": "Underwrite Atlas prices coastal property coverage using parcel-level flood elevation and roof resilience data.",
+            "website": "https://underwrite-atlas.example",
+            "keywords": [
+              "property insurance",
+              "coastal risk",
+              "actuarial"
+            ]
+          },
+          {
+            "slug": "vectorloom",
+            "name": "Vectorloom",
+            "district": "ai-data",
+            "description": "Vectorloom evaluates production LLM pipelines against domain rubrics and flags accuracy regressions before release.",
+            "website": "https://vectorloom.example",
+            "keywords": [
+              "llm evaluation",
+              "testing",
+              "observability"
+            ]
+          },
+          {
+            "slug": "verbena-trials",
+            "name": "Verbena Trials",
+            "district": "health",
+            "description": "Verbena Trials matches regional hospitals to multi-site clinical studies and automates patient eligibility screening.",
+            "website": "https://verbena-trials.example",
+            "keywords": [
+              "clinical trials",
+              "eligibility",
+              "biotech"
+            ]
+          },
+          {
+            "slug": "watershed-iq",
+            "name": "Watershed IQ",
+            "district": "climate",
+            "description": "Watershed IQ detects municipal pipe leaks and industrial cooling losses using acoustic flow models.",
+            "website": "https://watershed-iq.example",
+            "keywords": [
+              "water conservation",
+              "leak detection",
+              "municipal"
+            ]
+          },
+          {
+            "slug": "wayfarer-pass",
+            "name": "Wayfarer Pass",
+            "district": "commerce",
+            "description": "Wayfarer Pass powers unified mobile ticketing and local dining perks for regional museums and boutique hotels.",
+            "website": "https://wayfarer-pass.example",
+            "keywords": [
+              "destination pass",
+              "hospitality",
+              "ticketing"
             ]
           }
         ],
-        "updated": "2026-10-11"
+        "updated": "2026-12-14"
       },
       "logoFile": "instances/example-collective.svg",
       "proof": "maintainer",
@@ -3257,7 +3661,7 @@
         "maintainer": "fritzhand"
       },
       "status": "verified",
-      "checked": "2026-10-12",
+      "checked": "2026-12-14",
       "manifest": {
         "protocol": "portfolio-map/1",
         "id": "florida-ecosystem-map",
@@ -9971,7 +10375,7 @@
         "maintainer": "fritzhand"
       },
       "status": "verified",
-      "checked": "2026-10-12",
+      "checked": "2026-12-14",
       "manifest": {
         "protocol": "portfolio-map/1",
         "id": "india-ecosystem-map",
@@ -13127,10 +13531,977 @@
             ]
           }
         ],
-        "updated": "2026-10-12"
+        "updated": "2026-12-13"
       },
       "logoFile": "instances/india-ecosystem-map.svg",
       "proof": "domain",
+      "problems": []
+    },
+    {
+      "entry": {
+        "id": "startup-usa-guide",
+        "name": "Startup USA Guide",
+        "url": "https://fluteninja.github.io/startup-usa-guide",
+        "joined": "2026-10-12",
+        "maintainer": "Fluteninja"
+      },
+      "status": "verified",
+      "checked": "2026-12-14",
+      "manifest": {
+        "protocol": "portfolio-map/1",
+        "id": "startup-usa-guide",
+        "name": "Startup USA Guide",
+        "publisher": {
+          "name": "Fluteninja",
+          "website": "https://github.com/Fluteninja/startup-usa-guide"
+        },
+        "url": "https://fluteninja.github.io/startup-usa-guide",
+        "tagline": "Federal and state funding for US startups, with every incubator and accelerator mapped.",
+        "logo": "https://fluteninja.github.io/startup-usa-guide/assets/favicon.svg",
+        "accent": "#1f3864",
+        "nexus": "https://wearenexus.xyz",
+        "framework": {
+          "name": "startup-usa-guide",
+          "version": "1.0.0"
+        },
+        "labels": {
+          "company": "incubator",
+          "companies": "incubators",
+          "district": "type",
+          "districts": "types",
+          "people": null
+        },
+        "counts": {
+          "companies": 111,
+          "people": 0,
+          "districts": 5
+        },
+        "districts": [
+          {
+            "slug": "private",
+            "label": "Private accelerators",
+            "color": "#1f3864",
+            "count": 55
+          },
+          {
+            "slug": "academic",
+            "label": "Academic",
+            "color": "#2f5fa8",
+            "count": 26
+          },
+          {
+            "slug": "government",
+            "label": "Government",
+            "color": "#8c1d2b",
+            "count": 20
+          },
+          {
+            "slug": "i-corps",
+            "label": "NSF I-Corps hubs",
+            "color": "#0e6b63",
+            "count": 8
+          },
+          {
+            "slug": "sbdc",
+            "label": "Small Business Development Centers",
+            "color": "#b8860b",
+            "count": 2
+          }
+        ],
+        "companies": [
+          {
+            "slug": "i-corps-hub-southeast-region",
+            "name": "I-Corps Hub: Southeast Region",
+            "district": "i-corps",
+            "description": null,
+            "website": "https://www.nsf.gov/funding/initiatives/i-corps",
+            "keywords": []
+          },
+          {
+            "slug": "i-corps-hub-new-england-region",
+            "name": "I-Corps Hub: New England Region",
+            "district": "i-corps",
+            "description": null,
+            "website": "https://www.nsf.gov/funding/initiatives/i-corps",
+            "keywords": []
+          },
+          {
+            "slug": "i-corps-hub-great-lakes-region",
+            "name": "I-Corps Hub: Great Lakes Region",
+            "district": "i-corps",
+            "description": null,
+            "website": "https://www.nsf.gov/funding/initiatives/i-corps",
+            "keywords": []
+          },
+          {
+            "slug": "i-corps-hub-northeast-region",
+            "name": "I-Corps Hub: Northeast Region",
+            "district": "i-corps",
+            "description": null,
+            "website": "https://www.nsf.gov/funding/initiatives/i-corps",
+            "keywords": []
+          },
+          {
+            "slug": "i-corps-hub-west-region",
+            "name": "I-Corps Hub: West Region",
+            "district": "i-corps",
+            "description": null,
+            "website": "https://www.nsf.gov/funding/initiatives/i-corps",
+            "keywords": []
+          },
+          {
+            "slug": "i-corps-hub-interior-northeast",
+            "name": "I-Corps Hub: Interior Northeast",
+            "district": "i-corps",
+            "description": null,
+            "website": "https://www.nsf.gov/funding/initiatives/i-corps",
+            "keywords": []
+          },
+          {
+            "slug": "i-corps-hub-new-york-region",
+            "name": "I-Corps Hub: New York Region",
+            "district": "i-corps",
+            "description": null,
+            "website": "https://www.nsf.gov/funding/initiatives/i-corps",
+            "keywords": []
+          },
+          {
+            "slug": "i-corps-hub-northwest-region",
+            "name": "I-Corps Hub: Northwest Region",
+            "district": "i-corps",
+            "description": null,
+            "website": "https://www.nsf.gov/funding/initiatives/i-corps",
+            "keywords": []
+          },
+          {
+            "slug": "america-s-sbdc-network",
+            "name": "America's SBDC Network",
+            "district": "sbdc",
+            "description": null,
+            "website": "https://www.sba.gov/local-assistance/resource-partners/small-business-development-centers-sbdc",
+            "keywords": []
+          },
+          {
+            "slug": "y-combinator",
+            "name": "Y Combinator",
+            "district": "private",
+            "description": null,
+            "website": "https://www.ycombinator.com/",
+            "keywords": []
+          },
+          {
+            "slug": "techstars",
+            "name": "Techstars",
+            "district": "private",
+            "description": null,
+            "website": "https://www.techstars.com/",
+            "keywords": []
+          },
+          {
+            "slug": "masschallenge",
+            "name": "MassChallenge",
+            "district": "private",
+            "description": null,
+            "website": "https://masschallenge.org/",
+            "keywords": []
+          },
+          {
+            "slug": "gener8tor",
+            "name": "gener8tor",
+            "district": "private",
+            "description": null,
+            "website": "https://www.gener8tor.com/",
+            "keywords": []
+          },
+          {
+            "slug": "500-global",
+            "name": "500 Global",
+            "district": "private",
+            "description": null,
+            "website": "https://500.co/",
+            "keywords": []
+          },
+          {
+            "slug": "innovation-depot",
+            "name": "Innovation Depot",
+            "district": "private",
+            "description": null,
+            "website": "https://innovationdepot.org/",
+            "keywords": []
+          },
+          {
+            "slug": "arizona-commerce-authority-venture-programs",
+            "name": "Arizona Commerce Authority Venture Programs",
+            "district": "government",
+            "description": null,
+            "website": "https://www.azcommerce.com/start-up/venture-programs/",
+            "keywords": []
+          },
+          {
+            "slug": "the-venture-center",
+            "name": "The Venture Center",
+            "district": "private",
+            "description": null,
+            "website": "https://www.venturecenter.co/",
+            "keywords": []
+          },
+          {
+            "slug": "ctnext",
+            "name": "CTNext",
+            "district": "government",
+            "description": null,
+            "website": "https://ctnext.com/",
+            "keywords": []
+          },
+          {
+            "slug": "startblue",
+            "name": "StartBlue",
+            "district": "sbdc",
+            "description": null,
+            "website": "https://www.delawaresbdc.org/",
+            "keywords": []
+          },
+          {
+            "slug": "tampa-bay-wave",
+            "name": "Tampa Bay Wave",
+            "district": "private",
+            "description": null,
+            "website": "https://www.tampabaywave.org/",
+            "keywords": []
+          },
+          {
+            "slug": "nampa-business-accelerator",
+            "name": "Nampa Business Accelerator",
+            "district": "academic",
+            "description": null,
+            "website": "https://business.idaho.gov/assistance-resources/technology/",
+            "keywords": []
+          },
+          {
+            "slug": "1871",
+            "name": "1871",
+            "district": "private",
+            "description": null,
+            "website": "https://1871.com/",
+            "keywords": []
+          },
+          {
+            "slug": "elevate-ventures",
+            "name": "Elevate Ventures",
+            "district": "government",
+            "description": null,
+            "website": "https://elevateventures.com/",
+            "keywords": []
+          },
+          {
+            "slug": "iowa-startup-accelerator",
+            "name": "Iowa Startup Accelerator",
+            "district": "private",
+            "description": null,
+            "website": "https://newbo.co/entrepreneurship/iowa-startup-accelerator/",
+            "keywords": []
+          },
+          {
+            "slug": "k-state-center-for-entrepreneurship-accelerator",
+            "name": "K-State Center for Entrepreneurship Accelerator",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.k-state.edu/entrepreneurship/",
+            "keywords": []
+          },
+          {
+            "slug": "kentucky-science-and-technology-corporation",
+            "name": "Kentucky Science and Technology Corporation",
+            "district": "private",
+            "description": null,
+            "website": "https://www.kstc.com/",
+            "keywords": []
+          },
+          {
+            "slug": "louisiana-innovation-la-io",
+            "name": "Louisiana Innovation (LA.IO)",
+            "district": "government",
+            "description": null,
+            "website": "https://www.opportunitylouisiana.gov/innovation",
+            "keywords": []
+          },
+          {
+            "slug": "top-gun-accelerator",
+            "name": "Top Gun Accelerator",
+            "district": "private",
+            "description": null,
+            "website": "https://www.mainecenterforentrepreneurs.org/",
+            "keywords": []
+          },
+          {
+            "slug": "tedco-seed-investment-fund",
+            "name": "TEDCO Seed Investment Fund",
+            "district": "government",
+            "description": null,
+            "website": "https://www.tedcomd.com/",
+            "keywords": []
+          },
+          {
+            "slug": "launch-minnesota",
+            "name": "Launch Minnesota",
+            "district": "government",
+            "description": null,
+            "website": "https://mn.gov/deed/launch-minnesota/",
+            "keywords": []
+          },
+          {
+            "slug": "innovate-mississippi",
+            "name": "Innovate Mississippi",
+            "district": "private",
+            "description": null,
+            "website": "https://www.innovate.ms/",
+            "keywords": []
+          },
+          {
+            "slug": "missouri-innovation-center",
+            "name": "Missouri Innovation Center",
+            "district": "academic",
+            "description": null,
+            "website": "https://missouriinnovation.com/",
+            "keywords": []
+          },
+          {
+            "slug": "406-labs",
+            "name": "406 Labs",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.montana.edu/",
+            "keywords": []
+          },
+          {
+            "slug": "nmotion",
+            "name": "NMotion",
+            "district": "private",
+            "description": null,
+            "website": "https://www.nmotion.co/",
+            "keywords": []
+          },
+          {
+            "slug": "startupnv",
+            "name": "StartUpNV",
+            "district": "government",
+            "description": null,
+            "website": "https://startupnv.org/",
+            "keywords": []
+          },
+          {
+            "slug": "alpha-loft",
+            "name": "Alpha Loft",
+            "district": "private",
+            "description": null,
+            "website": "https://nhtechalliance.org/",
+            "keywords": []
+          },
+          {
+            "slug": "arrowhead-center",
+            "name": "Arrowhead Center",
+            "district": "academic",
+            "description": null,
+            "website": "https://arrowheadcenter.nmsu.edu/",
+            "keywords": []
+          },
+          {
+            "slug": "nc-idea-seed",
+            "name": "NC IDEA SEED",
+            "district": "private",
+            "description": null,
+            "website": "https://ncidea.org/",
+            "keywords": []
+          },
+          {
+            "slug": "north-dakota-investment-accelerator",
+            "name": "North Dakota Investment Accelerator",
+            "district": "government",
+            "description": null,
+            "website": "https://www.gener8tor.com/north-dakota",
+            "keywords": []
+          },
+          {
+            "slug": "jumpstart-inc",
+            "name": "JumpStart Inc.",
+            "district": "private",
+            "description": null,
+            "website": "https://www.jumpstartinc.org/",
+            "keywords": []
+          },
+          {
+            "slug": "ocast-state-business-accelerator-program",
+            "name": "OCAST State Business Accelerator Program",
+            "district": "government",
+            "description": null,
+            "website": "https://oklahoma.gov/ocast.html",
+            "keywords": []
+          },
+          {
+            "slug": "portland-state-business-accelerator",
+            "name": "Portland State Business Accelerator",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.pdx.edu/accelerator/",
+            "keywords": []
+          },
+          {
+            "slug": "ben-franklin-technology-partners-southeastern-pa",
+            "name": "Ben Franklin Technology Partners (Southeastern PA)",
+            "district": "government",
+            "description": null,
+            "website": "https://benfranklin.org/",
+            "keywords": []
+          },
+          {
+            "slug": "slater-technology-fund",
+            "name": "Slater Technology Fund",
+            "district": "government",
+            "description": null,
+            "website": "https://www.slaterfund.com/",
+            "keywords": []
+          },
+          {
+            "slug": "south-carolina-research-authority",
+            "name": "South Carolina Research Authority",
+            "district": "government",
+            "description": null,
+            "website": "https://scra.org/",
+            "keywords": []
+          },
+          {
+            "slug": "enterprise-institute",
+            "name": "Enterprise Institute",
+            "district": "private",
+            "description": null,
+            "website": "https://www.sdei.org/",
+            "keywords": []
+          },
+          {
+            "slug": "launch-tennessee",
+            "name": "Launch Tennessee",
+            "district": "government",
+            "description": null,
+            "website": "https://launchtn.org/",
+            "keywords": []
+          },
+          {
+            "slug": "capital-factory",
+            "name": "Capital Factory",
+            "district": "private",
+            "description": null,
+            "website": "https://www.capitalfactory.com/",
+            "keywords": []
+          },
+          {
+            "slug": "ramp-startup-accelerator",
+            "name": "RAMP Startup Accelerator",
+            "district": "government",
+            "description": null,
+            "website": "https://growutah.com/ramp",
+            "keywords": []
+          },
+          {
+            "slug": "launchvt",
+            "name": "LaunchVT",
+            "district": "private",
+            "description": null,
+            "website": "https://www.vcet.co/",
+            "keywords": []
+          },
+          {
+            "slug": "virginia-innovation-partnership-corporation",
+            "name": "Virginia Innovation Partnership Corporation",
+            "district": "government",
+            "description": null,
+            "website": "https://vipc.org/",
+            "keywords": []
+          },
+          {
+            "slug": "comotion-labs",
+            "name": "CoMotion Labs",
+            "district": "academic",
+            "description": null,
+            "website": "https://comotion.uw.edu/",
+            "keywords": []
+          },
+          {
+            "slug": "vantage-ventures",
+            "name": "Vantage Ventures",
+            "district": "academic",
+            "description": null,
+            "website": "https://business.wvu.edu/research-outreach/vantage-ventures",
+            "keywords": []
+          },
+          {
+            "slug": "impact-307",
+            "name": "IMPACT 307",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.uwyo.edu/impact307/",
+            "keywords": []
+          },
+          {
+            "slug": "techstars-alabama-power-energytech-accelerator",
+            "name": "Techstars Alabama Power EnergyTech Accelerator",
+            "district": "private",
+            "description": null,
+            "website": "https://www.techstars.com/",
+            "keywords": []
+          },
+          {
+            "slug": "arizona-center-for-innovation",
+            "name": "Arizona Center for Innovation",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.azci.org/",
+            "keywords": []
+          },
+          {
+            "slug": "healthtech-arkansas",
+            "name": "HealthTech Arkansas",
+            "district": "private",
+            "description": null,
+            "website": "https://healthtecharkansas.com/",
+            "keywords": []
+          },
+          {
+            "slug": "accelerator-for-biosciences-in-connecticut",
+            "name": "Accelerator for Biosciences in Connecticut",
+            "district": "private",
+            "description": null,
+            "website": "https://ctnext.com/",
+            "keywords": []
+          },
+          {
+            "slug": "delaware-innovation-space",
+            "name": "Delaware Innovation Space",
+            "district": "private",
+            "description": null,
+            "website": "https://www.delawareinnovationspace.com/",
+            "keywords": []
+          },
+          {
+            "slug": "venture-hive",
+            "name": "Venture Hive",
+            "district": "private",
+            "description": null,
+            "website": "https://venturehive.com/",
+            "keywords": []
+          },
+          {
+            "slug": "idaho-innovation-center",
+            "name": "Idaho Innovation Center",
+            "district": "government",
+            "description": null,
+            "website": "https://commerce.idaho.gov/",
+            "keywords": []
+          },
+          {
+            "slug": "matter",
+            "name": "MATTER",
+            "district": "private",
+            "description": null,
+            "website": "https://matter.health/",
+            "keywords": []
+          },
+          {
+            "slug": "startup-factory",
+            "name": "Startup Factory",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.isupjcenter.org/",
+            "keywords": []
+          },
+          {
+            "slug": "advanced-science-and-technology-commercializatio",
+            "name": "Advanced Science & Technology Commercialization Center",
+            "district": "academic",
+            "description": null,
+            "website": "https://astecc.com/",
+            "keywords": []
+          },
+          {
+            "slug": "brf-entrepreneurial-accelerator-program",
+            "name": "BRF Entrepreneurial Accelerator Program",
+            "district": "private",
+            "description": null,
+            "website": "https://www.brfla.org/",
+            "keywords": []
+          },
+          {
+            "slug": "dirigo-labs",
+            "name": "Dirigo Labs",
+            "district": "private",
+            "description": null,
+            "website": "https://www.dirigolabs.com/",
+            "keywords": []
+          },
+          {
+            "slug": "university-enterprise-laboratories",
+            "name": "University Enterprise Laboratories",
+            "district": "academic",
+            "description": null,
+            "website": "https://uelabs.org/",
+            "keywords": []
+          },
+          {
+            "slug": "msu-center-for-entrepreneurship-and-outreach",
+            "name": "MSU Center for Entrepreneurship & Outreach",
+            "district": "academic",
+            "description": null,
+            "website": "https://ecenter.msstate.edu/",
+            "keywords": []
+          },
+          {
+            "slug": "jordan-valley-innovation-center",
+            "name": "Jordan Valley Innovation Center",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.missouristate.edu/jvic/",
+            "keywords": []
+          },
+          {
+            "slug": "montec",
+            "name": "Montec",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.umt.edu/",
+            "keywords": []
+          },
+          {
+            "slug": "the-combine",
+            "name": "The Combine",
+            "district": "private",
+            "description": null,
+            "website": "https://investnebraska.com/",
+            "keywords": []
+          },
+          {
+            "slug": "foster-program",
+            "name": "FOSTER Program",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.unh.edu/innovation/",
+            "keywords": []
+          },
+          {
+            "slug": "santa-fe-business-incubator",
+            "name": "Santa Fe Business Incubator",
+            "district": "government",
+            "description": null,
+            "website": "https://sfbi.net/",
+            "keywords": []
+          },
+          {
+            "slug": "und-center-for-innovation",
+            "name": "UND Center for Innovation",
+            "district": "academic",
+            "description": null,
+            "website": "https://und.edu/innovation/",
+            "keywords": []
+          },
+          {
+            "slug": "cincytech",
+            "name": "CincyTech",
+            "district": "private",
+            "description": null,
+            "website": "https://www.cincytech.com/",
+            "keywords": []
+          },
+          {
+            "slug": "startup-ou-idea-accelerator",
+            "name": "Startup OU Idea Accelerator",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.ou.edu/",
+            "keywords": []
+          },
+          {
+            "slug": "oregon-bioscience-incubator",
+            "name": "Oregon Bioscience Incubator",
+            "district": "private",
+            "description": null,
+            "website": "https://www.otradi.org/",
+            "keywords": []
+          },
+          {
+            "slug": "ocean-state-labs",
+            "name": "Ocean State Labs",
+            "district": "private",
+            "description": null,
+            "website": "https://www.brown.edu/",
+            "keywords": []
+          },
+          {
+            "slug": "charles-w-gould-business-incubator",
+            "name": "Charles W. Gould Business Incubator",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.sccommerce.com/",
+            "keywords": []
+          },
+          {
+            "slug": "aglaunch-accelerator",
+            "name": "AgLaunch Accelerator",
+            "district": "private",
+            "description": null,
+            "website": "https://aglaunch.com/",
+            "keywords": []
+          },
+          {
+            "slug": "austin-technology-incubator",
+            "name": "Austin Technology Incubator",
+            "district": "academic",
+            "description": null,
+            "website": "https://ati.utexas.edu/",
+            "keywords": []
+          },
+          {
+            "slug": "black-river-innovation-campus",
+            "name": "Black River Innovation Campus",
+            "district": "private",
+            "description": null,
+            "website": "https://www.bricvt.org/",
+            "keywords": []
+          },
+          {
+            "slug": "washington-maritime-blue-innovation-accelerator",
+            "name": "Washington Maritime Blue Innovation Accelerator",
+            "district": "government",
+            "description": null,
+            "website": "https://maritimeblue.org/",
+            "keywords": []
+          },
+          {
+            "slug": "gbeta-at-marshall-s-icenter",
+            "name": "gBETA at Marshall's iCenter",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.marshall.edu/icenter/",
+            "keywords": []
+          },
+          {
+            "slug": "embarc-collective",
+            "name": "Embarc Collective",
+            "district": "private",
+            "description": null,
+            "website": "https://embarccollective.com/",
+            "keywords": []
+          },
+          {
+            "slug": "plug-and-play-tech-center",
+            "name": "Plug and Play Tech Center",
+            "district": "private",
+            "description": null,
+            "website": "https://www.plugandplaytechcenter.com/",
+            "keywords": []
+          },
+          {
+            "slug": "angelpad",
+            "name": "AngelPad",
+            "district": "private",
+            "description": null,
+            "website": "https://angelpad.com/",
+            "keywords": []
+          },
+          {
+            "slug": "alchemist-accelerator",
+            "name": "Alchemist Accelerator",
+            "district": "private",
+            "description": null,
+            "website": "https://www.alchemistaccelerator.com/",
+            "keywords": []
+          },
+          {
+            "slug": "founder-institute",
+            "name": "Founder Institute",
+            "district": "private",
+            "description": null,
+            "website": "https://fi.co/",
+            "keywords": []
+          },
+          {
+            "slug": "dreamit-ventures",
+            "name": "Dreamit Ventures",
+            "district": "private",
+            "description": null,
+            "website": "https://www.dreamit.com/",
+            "keywords": []
+          },
+          {
+            "slug": "startx",
+            "name": "StartX",
+            "district": "academic",
+            "description": null,
+            "website": "https://startx.com/",
+            "keywords": []
+          },
+          {
+            "slug": "gbeta-alaska",
+            "name": "gBETA Alaska",
+            "district": "private",
+            "description": null,
+            "website": "https://www.gener8tor.com/gbeta-alaska",
+            "keywords": []
+          },
+          {
+            "slug": "htdc-entrepreneurs-sandbox",
+            "name": "HTDC Entrepreneurs Sandbox",
+            "district": "government",
+            "description": null,
+            "website": "https://www.htdc.org/",
+            "keywords": []
+          },
+          {
+            "slug": "greentown-labs",
+            "name": "Greentown Labs",
+            "district": "private",
+            "description": null,
+            "website": "https://greentownlabs.com/",
+            "keywords": []
+          },
+          {
+            "slug": "mhub",
+            "name": "mHUB",
+            "district": "private",
+            "description": null,
+            "website": "https://www.mhubchicago.com/",
+            "keywords": []
+          },
+          {
+            "slug": "atdc-advanced-technology-development-center",
+            "name": "ATDC (Advanced Technology Development Center)",
+            "district": "academic",
+            "description": null,
+            "website": "https://atdc.org/",
+            "keywords": []
+          },
+          {
+            "slug": "american-underground",
+            "name": "American Underground",
+            "district": "private",
+            "description": null,
+            "website": "https://americanunderground.com/",
+            "keywords": []
+          },
+          {
+            "slug": "techtown-detroit",
+            "name": "TechTown Detroit",
+            "district": "academic",
+            "description": null,
+            "website": "https://techtowndetroit.org/",
+            "keywords": []
+          },
+          {
+            "slug": "cortex-innovation-community",
+            "name": "Cortex Innovation Community",
+            "district": "private",
+            "description": null,
+            "website": "https://www.cortexstl.org/",
+            "keywords": []
+          },
+          {
+            "slug": "kickstart-fund",
+            "name": "Kickstart Fund",
+            "district": "private",
+            "description": null,
+            "website": "https://kickstart.com/",
+            "keywords": []
+          },
+          {
+            "slug": "newark-venture-partners-labs",
+            "name": "Newark Venture Partners Labs",
+            "district": "private",
+            "description": null,
+            "website": "https://www.newarkvp.com/",
+            "keywords": []
+          },
+          {
+            "slug": "high-alpha",
+            "name": "High Alpha",
+            "district": "private",
+            "description": null,
+            "website": "https://www.highalpha.com/",
+            "keywords": []
+          },
+          {
+            "slug": "36-degrees-north",
+            "name": "36 Degrees North",
+            "district": "government",
+            "description": null,
+            "website": "https://www.36n.co/",
+            "keywords": []
+          },
+          {
+            "slug": "propeller-a-force-for-social-innovation",
+            "name": "Propeller: A Force for Social Innovation",
+            "district": "private",
+            "description": null,
+            "website": "https://gopropeller.org/",
+            "keywords": []
+          },
+          {
+            "slug": "halcyon-incubator",
+            "name": "Halcyon Incubator",
+            "district": "private",
+            "description": null,
+            "website": "https://www.halcyonhouse.org/",
+            "keywords": []
+          },
+          {
+            "slug": "unr-innevation-center",
+            "name": "UNR Innevation Center",
+            "district": "academic",
+            "description": null,
+            "website": "https://www.unr.edu/innevation",
+            "keywords": []
+          },
+          {
+            "slug": "startup-sioux-falls-zeal-center-for-entrepreneur",
+            "name": "Startup Sioux Falls (Zeal Center for Entrepreneurship)",
+            "district": "private",
+            "description": null,
+            "website": "https://www.startupsiouxfalls.com/",
+            "keywords": []
+          },
+          {
+            "slug": "mach37",
+            "name": "MACH37",
+            "district": "private",
+            "description": null,
+            "website": "https://www.mach37.com/",
+            "keywords": []
+          },
+          {
+            "slug": "capital-entrepreneurs",
+            "name": "Capital Entrepreneurs",
+            "district": "private",
+            "description": null,
+            "website": "https://capitalentrepreneurs.com/",
+            "keywords": []
+          },
+          {
+            "slug": "techstars-nyc",
+            "name": "Techstars NYC",
+            "district": "private",
+            "description": null,
+            "website": "https://www.techstars.com/accelerators/nyc",
+            "keywords": []
+          },
+          {
+            "slug": "divinc",
+            "name": "DivInc",
+            "district": "private",
+            "description": null,
+            "website": "https://divinc.org/",
+            "keywords": []
+          }
+        ],
+        "updated": "2026-10-12"
+      },
+      "logoFile": "instances/startup-usa-guide.svg",
+      "proof": "link",
       "problems": []
     },
     {
@@ -13142,7 +14513,7 @@
         "maintainer": "fritzhand"
       },
       "status": "verified",
-      "checked": "2026-10-12",
+      "checked": "2026-12-14",
       "manifest": {
         "protocol": "portfolio-map/1",
         "id": "venturestudio",

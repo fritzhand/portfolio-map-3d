@@ -34,7 +34,9 @@
     "nexus:build": "node scripts/build-network.mjs --keep-on-error && tsc -p nexus/tsconfig.json && vite build --config nexus/vite.config.ts",
     "nexus:site": "npm run build && node scripts/build-network.mjs --keep-on-error --local example-collective=dist && tsc -p nexus/tsconfig.json && vite build --config nexus/vite.config.ts && rm -rf nexus/dist/example && cp -r dist nexus/dist/example",
     "nexus:preview": "vite preview --config nexus/vite.config.ts",
-    "nexus:e2e": "vite build --config nexus/vite.config.ts && playwright test --config nexus/playwright.config.ts"
+    "nexus:e2e": "vite build --config nexus/vite.config.ts && playwright test --config nexus/playwright.config.ts",
+    "logos:dark": "python3 scripts/dark-logos.py",
+    "tour:voice": "node scripts/tour-voice.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

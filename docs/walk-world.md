@@ -15,6 +15,12 @@ every visit, and changes with your data.
 This guide covers what you can switch in `site/site.json`, how the island is laid out, and how to
 add your own pieces.
 
+
+> **Switching worlds & custom buildings:** Visitors can switch between the **Campus** and
+> **Classic** walk worlds directly in Walk view using the top **Campus | Classic** toggle
+> (or via `?world=campus` / `?world=classic`). To author bespoke Blender landmarks or
+> walkable indoor expo rooms, see [custom-buildings.md](./custom-buildings.md).
+
 ## Turning parts on and off
 
 Every optional part is on unless `site/site.json` turns it off:
